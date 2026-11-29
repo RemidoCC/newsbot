@@ -1,0 +1,149 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T13:54:37+00:00",
+  "stats": {
+    "batches": 1,
+    "onleesbaar": 0,
+    "objecten": 19,
+    "schema_fout": 0,
+    "onbekend_id": 0,
+    "gedropt": 12,
+    "geldig": 7,
+    "ai": 7,
+    "bieb": 0
+  },
+  "sources": [
+    "Hacker News",
+    "NOS Tech",
+    "Simon Willison",
+    "The Verge AI",
+    "Tweakers"
+  ],
+  "items": [
+    {
+      "id": "c1fd97176966c3c6e3753c2095eab08b9297cea0866c374edc113b21dcc28327",
+      "title": "Experts: AI heeft mogelijk cryptografie van banksystemen gekraakt",
+      "summary": "Volgens experts hebben AI-systemen mogelijk de cryptografie achter banksystemen en andere versleuteling gekraakt, of bewezen dat dat niet kan. Ze baseren zich op recente aankondigingen van AI-bedrijven. Dat is nog niet bevestigd, maar de gevolgen voor digitale veiligheid kunnen groot zijn.",
+      "url": "https://tweakers.net/nieuws/255042/experts-ai-heeft-mogelijk-cryptografie-van-banksystemen-gekraakt.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-11-29T12:02:00+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "onderzoek",
+        "ethiek-en-risico"
+      ],
+      "importance": 4,
+      "why_relevant": "Raakt aan digitale veiligheid, een onderwerp voor mediawijsheid en voorlichting aan bezoekers.",
+      "also_covered_by": []
+    },
+    {
+      "id": "e9d4642a1f7c3555a5a6fbde81b844dba6d68f7a2d86340a428e40dfa8435358",
+      "title": "Illustraties uit code zijn nuttiger dan beelden van aparte beeldmodellen",
+      "summary": "Simon Willison laat zien dat nieuwe taalmodellen uit de tweede helft van 2026 veel beter zijn geworden in visueel ontwerp. Hij liet een model een SVG-poster maken, in de stijl van de jaren zeventig. Omdat zo'n afbeelding uit code bestaat, kun je hem achteraf nauwkeurig aanpassen, anders dan bij beeldmodellen.",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-11-28T17:45:40+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "tools"
+      ],
+      "importance": 3,
+      "why_relevant": "Handig voor posters en lesmateriaal in de bieb, eenvoudig aan te passen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "02b30e3c18001a0c40da659204d6e04dbaab7b93763ccb56ce89fef3c24ee873",
+      "title": "Faillissement Character.ai: privégesprekken van 21 miljoen gebruikers geveild",
+      "summary": "Volgens de bron worden bij het faillissement van Character.ai de privégesprekken van 21 miljoen gebruikers geveild. De brontekst ontbreekt, dus details ontbreken. Het onderstreept wat er met persoonlijke data kan gebeuren als een AI-bedrijf failliet gaat.",
+      "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-11-28T20:10:36Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Goed voorbeeld voor workshops over privacy bij chatbots en AI-companions.",
+      "also_covered_by": []
+    },
+    {
+      "id": "91b66f0aef6b967848f8057d1bac14fb5f8681810153eba982077ea63fe8d74a",
+      "title": "Techbazen worden steeds machtiger: wat houdt ze nog in bedwang?",
+      "summary": "De macht van de leiders van grote techbedrijven groeit, en na de ophef rond Nvidia klinkt de roep om beperking luider. Deskundigen zien drie opties: hard optreden bij overtredingen, inzetten op eerlijke Europese AI en de rentmeestervennootschap. Marietje Schaake noemt de recente ontwikkelingen 'next level'.",
+      "url": "https://nos.nl/l/2641502",
+      "source_name": "NOS Tech",
+      "source_type": "rss",
+      "published": "2026-11-29T11:30:02+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "bedrijven",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Geeft context voor gesprekken over Europese AI en afhankelijkheid van Amerikaanse techbedrijven.",
+      "also_covered_by": []
+    },
+    {
+      "id": "a2d076bc663efa7a0f1456f4e7c820242a76f5a0fd44ca9001e5a0bc96aac959",
+      "title": "Als AI alle banen overneemt, wie koopt er dan nog iets?",
+      "summary": "Dit essay stelt de vraag wat er met de economie gebeurt als AI alle banen overneemt en niemand meer inkomen heeft om te kopen. Alleen de titel is beschikbaar, dus de uitwerking is onbekend. Het past in het bredere debat over AI en de arbeidsmarkt.",
+      "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-11-28T16:09:11Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "arbeidsmarkt",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Achtergrond voor bezoekers die zich zorgen maken over AI en hun baan.",
+      "also_covered_by": []
+    },
+    {
+      "id": "8f57e8b29d474fb6bc4b445a5724df2c6fc3eafe2d164370e8418a800e7e1c75",
+      "title": "Samsung test functie die de camerahoek van bestaande foto's aanpast",
+      "summary": "In de bèta van One UI 9.5 vond Android Authority code voor 'Recompose', een functie in de Foto-editor. Daarmee zou je achteraf het perspectief van een foto kunnen veranderen en achtergrondobjecten dichterbij of verder weg laten lijken. Het is nog niet officieel aangekondigd.",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-11-28T13:54:58-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools"
+      ],
+      "importance": 1,
+      "why_relevant": "Voorbeeld van AI-fotobewerking die bezoekers zelf op hun telefoon tegenkomen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "3e17c6c5b1324ba419732c189512ab0ec5e3a3734aeea8292aa29577b7749aaa",
+      "title": "AI is niet zo gevaarlijk",
+      "summary": "Dit opinieartikel betoogt volgens de titel dat de gevaren van AI worden overschat. De brontekst ontbreekt, dus de argumenten zijn niet te beoordelen. Het is een bijdrage aan het debat over risico's van AI.",
+      "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-11-28T14:42:41Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico"
+      ],
+      "importance": 1,
+      "why_relevant": "Een tegengeluid in het risicodebat, bruikbaar voor gesprekken met bezoekers.",
+      "also_covered_by": []
+    }
+  ]
+}
