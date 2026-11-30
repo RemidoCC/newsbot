@@ -1,0 +1,526 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T16:28:06+00:00",
+  "stats": {
+    "batches": 2,
+    "onleesbaar": 0,
+    "objecten": 52,
+    "schema_fout": 0,
+    "onbekend_id": 0,
+    "gedropt": 25,
+    "geldig": 27,
+    "ai": 22,
+    "bieb": 5
+  },
+  "sources": [
+    "Ars Technica AI",
+    "Autoriteit Persoonsgegevens",
+    "Bibliotheekblad",
+    "Bits of Freedom",
+    "Computable",
+    "Hugging Face",
+    "Import AI",
+    "MIT Technology Review — AI",
+    "Nederlandse AI Coalitie",
+    "Probiblio",
+    "Rijnbrink",
+    "Simon Willison",
+    "The Verge AI",
+    "Tweakers",
+    "VentureBeat AI"
+  ],
+  "items": [
+    {
+      "id": "d008764e0254d1c1ec10ce2d214fe7f5627c58f55ab42069dbf128a4f21ba72a",
+      "title": "WaU, wat is dat nou? De voordelen voor bibliotheken en burgers",
+      "summary": "Het Rijksprogramma Werk aan Uitvoering wil publieke dienstverlening verbeteren, en ook bibliotheken doen hieraan mee via vier trajecten. Die zijn Website as a Service, een datavolwassen bibliotheeknetwerk, AI en metadateren, en Authenticatie voor een Leven Lang Ontwikkelen. Rijnbrink legt uit wat dit voor bibliotheken en burgers oplevert.",
+      "url": "https://www.rijnbrink.nl/actueel/nieuws/wau-wat-is-dat-nou-de-voordelen-voor-bibliotheken-en-burgers/",
+      "source_name": "Rijnbrink",
+      "source_type": "rss",
+      "published": "2026-11-30T07:31:36+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek",
+        "subsidie-of-financiering"
+      ],
+      "importance": 4,
+      "why_relevant": "Direct overzicht van landelijke bibliotheektrajecten, inclusief AI en metadateren.",
+      "also_covered_by": []
+    },
+    {
+      "id": "3eecc16da7f2141a41a45076fc8af2bb99337983d332904e0d7188a887e6f6bd",
+      "title": "Chatbot moet klanten en burgers helpen, niet van het kastje naar de muur sturen",
+      "summary": "De ACM en de Autoriteit Persoonsgegevens publiceren een eerste versie van een leidraad voor verantwoorde inzet van chatbots in klantcontact. Kern is dat een chatbot mensen daadwerkelijk moet helpen en geen obstakel mag zijn. De leidraad is van belang voor organisaties die chatbots inzetten richting burgers.",
+      "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/chatbot-moet-klanten-en-burgers-helpen-niet-van-het-kastje-naar-de-muur-sturen",
+      "source_name": "Autoriteit Persoonsgegevens",
+      "source_type": "rss",
+      "published": "2026-11-30T09:30:00+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico"
+      ],
+      "importance": 4,
+      "why_relevant": "Toezichthouders stellen eisen aan chatbots, relevant voor bibliotheken met digitale dienstverlening.",
+      "also_covered_by": []
+    },
+    {
+      "id": "8ad737134cbe563cb73805bcf38f8cac235a699739a9de53400e203822302571",
+      "title": "Anthropic-topman pleit opnieuw voor rem op AI-ontwikkeling",
+      "summary": "Dario Amodei van Anthropic schetst in een lang bericht mogelijke wetgeving voor frontier-AI. Een 'snelheidslimiet' moet voorkomen dat AI-modellen zelfstandig nieuwe modelgeneraties bouwen, onder meer door bedrijven 60 tot 90 dagen te laten wachten. Volgens Amodei kan AI dat nu nog niet, maar het debat over regulering van de voorhoede van de sector wordt hiermee scherper.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-11-30T10:10:04-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico",
+        "bedrijven"
+      ],
+      "importance": 4,
+      "why_relevant": "Voorstellen voor strengere AI-regels sturen het publieke debat waar bibliotheken in meepraten.",
+      "also_covered_by": []
+    },
+    {
+      "id": "8ad691540860c20d030ace79f2772e5dd501091454eb5f1cd714395880e2420b",
+      "title": "ACM en AP publiceren leidraad voor verantwoorde inzet van chatbots",
+      "summary": "De Autoriteit Consument & Markt en de Autoriteit Persoonsgegevens zien dat chatbots in klant- en burgercontact vaak tekortschieten. Ze geven onjuiste informatie, verwerken te veel persoonsgegevens of zijn slecht bruikbaar voor mensen met een beperking of weinig digitale vaardigheden. De nieuwe leidraad moet organisaties houvast geven, met als uitgangspunt dat een chatbot dienstverlening verbetert en geen drempel opwerpt.",
+      "url": "https://www.computable.nl/2026/11/30/chatbots-schieten-tekort-acm-en-ap-komen-met-leidraad/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-11-30T13:00:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "digitale-inclusie",
+        "ethiek-en-risico"
+      ],
+      "importance": 4,
+      "why_relevant": "Bruikbaar kader voor bibliotheekchatbots en voor het helpen van burgers die vastlopen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "c3b7c02a3fb8cbb811b968bd46bf9c448b9bbd26badff141ccbd56386f095d24",
+      "title": "Cyber Security Raad: overheid moet burgers beter beschermen tegen online criminaliteit",
+      "summary": "De Cyber Security Raad vraagt het kabinet minder te leunen op voorlichting en meer te investeren in een standaard veilige digitale omgeving. Jaarlijks worden 2,5 miljoen Nederlanders slachtoffer van online criminaliteit, en AI-gestuurde phishing en nepsites versterken dat. De raad pleit onder meer voor automatische blokkering van phishinglinks en één centraal meldpunt.",
+      "url": "https://www.computable.nl/2026/11/30/kort-overheid-moet-digitale-burger-beter-beschermen-vraag-naar-upsen-stijgt-sterk-onder-thuiswerkers/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-11-30T11:00:00+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "digitale-geletterdheid",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Raakt het bibliotheekwerk rond mediawijsheid en het begeleiden van slachtoffers van online oplichting.",
+      "also_covered_by": []
+    },
+    {
+      "id": "3e7299518f2d406d37861ad89847cc9d7803d68f3a0c453bf01843dc015d8bb4",
+      "title": "Handreiking 'Kwaliteit schoolcollecties' uitgebracht",
+      "summary": "Probiblio presenteert samen met Oberon en DUO adviezen voor de kwaliteit van schoolcollecties in primair onderwijs, voortgezet onderwijs en mbo. De adviezen zijn gebaseerd op onderzoek en helpen bibliotheken en scholen beleidskeuzes te maken. Het draait om het verhogen van de leesvaardigheid.",
+      "url": "https://www.probiblio.nl/handreiking-uitgave-kwaliteit-schoolcollecties/",
+      "source_name": "Probiblio",
+      "source_type": "rss",
+      "published": "2026-11-30T15:01:15+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek",
+        "onderwijs"
+      ],
+      "importance": 3,
+      "why_relevant": "Praktische handreiking voor samenwerking tussen bibliotheek en school.",
+      "also_covered_by": []
+    },
+    {
+      "id": "936f9057064a04ed11e6fc1e846e2d21c935193668afd7c7c6e37858209150ac",
+      "title": "Belgische onderzoekers presenteren prototype van end-to-end versleuteld taalmodel",
+      "summary": "Belfort Labs uit België heeft een prototype online gezet van een taalmodel dat met versleutelde data werkt. De prompt wordt versleuteld voordat het model die ontvangt en de uitvoer wordt pas op het apparaat van de gebruiker ontsleuteld. Dat kan privacy bij AI-gebruik flink verbeteren.",
+      "url": "https://tweakers.net/nieuws/255076/belgische-onderzoekers-presenteren-prototype-van-end-to-end-versleuteld-llm.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-11-30T16:01:27+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "onderzoek",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Privacy bij AI is een terugkerend thema voor bibliotheken en hun bezoekers.",
+      "also_covered_by": []
+    },
+    {
+      "id": "2fb04ffdc0abad7657b9a53b2b481b1eb8de85ea94f80d2723096af3a958c36d",
+      "title": "Amazon daagt Microsoft uit met alternatieven voor Word, Excel en PowerPoint",
+      "summary": "Amazon brengt kantoorsoftware met AI uit onder de namen Quick Docs, Quick Sheets en Quick Slides. Quick Docs is vanaf december als preview beschikbaar, de rest volgt in januari. Daarmee komt er een nieuwe concurrent voor Microsoft 365 met AI-functies.",
+      "url": "https://tweakers.net/nieuws/255060/amazon-daagt-microsoft-uit-met-alternatieven-voor-word-excel-en-powerpoint.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-11-30T17:07:57+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "bedrijven",
+        "tools"
+      ],
+      "importance": 3,
+      "why_relevant": "Nieuwe AI-kantoortools kunnen keuzes voor werkplekken in bibliotheken beïnvloeden.",
+      "also_covered_by": []
+    },
+    {
+      "id": "e079ec726cf17149085dc1128ccc0a23bedc5adffc375d7759d9253996a71b68",
+      "title": "Simon Willison bij Lenny's Podcast: wat doen we als programmeren is opgelost?",
+      "summary": "Simon Willison bespreekt hoe codeeragenten het werk van software-engineers het afgelopen jaar hebben veranderd. Volgens hem verdwijnt vooral het zelf uittypen van code, terwijl inzicht in wat je bouwt en hoe veilig en snel het moet zijn blijft tellen. Hij verwacht dat technische kennis nodig blijft.",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-11-29T23:58:09+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "arbeidsmarkt",
+        "tools"
+      ],
+      "importance": 2,
+      "why_relevant": "Laat zien hoe AI vaardigheden op de werkvloer verschuift.",
+      "also_covered_by": []
+    },
+    {
+      "id": "14fa5cfa5c7a55060f37edd2f9e7fc6e521f0389ad484e26c4df0cbf542a40b7",
+      "title": "AI-teams moeten aantonen dat privacybescherming blijft werken bij wisselende modellen en rechten",
+      "summary": "Volgens VentureBeat-enquêtes heeft 42 tot 52 procent van de bedrijven met evaluaties vóór livegang het afgelopen jaar een AI-agent of LLM-functie uitgerold die interne tests doorstond maar in productie faalde. Het artikel pleit daarom voor continu bewijs dat privacymaatregelen werken wanneer modellen en toegangsrechten veranderen.",
+      "url": "https://venturebeat.com/orchestration/ai-teams-need-to-prove-their-privacy-protections-still-work-as-models-and-permissions-change",
+      "source_name": "VentureBeat AI",
+      "source_type": "rss",
+      "published": "2026-11-30T01:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Nuttig voor wie AI-toepassingen met bezoekersgegevens overweegt in een bibliotheek.",
+      "also_covered_by": []
+    },
+    {
+      "id": "5e0d20ed55f5c7f92836fb2776a30afdb245ab3ab475278d71c64c0d8849f64f",
+      "title": "Stop de sluipwetten",
+      "summary": "Bits of Freedom voert campagne tegen twee wetsvoorstellen die burgemeesters en politie de mogelijkheid geven burgers online te monitoren om verstoringen van de openbare orde te voorkomen. De organisatie ziet een bedreiging voor vrije meningsuiting, privacy en demonstratierecht. Burgers worden opgeroepen hun burgemeester te mailen.",
+      "url": "https://www.bitsoffreedom.nl/2026/11/30/stop-de-sluipwetten/",
+      "source_name": "Bits of Freedom",
+      "source_type": "rss",
+      "published": "2026-11-30T05:05:14+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Raakt privacy en digitale grondrechten, thema's waar bibliotheken over voorlichten.",
+      "also_covered_by": []
+    },
+    {
+      "id": "4cf4c9f3a7f9362bb9ae63d1268a5fb31cb04f2bf0f06c160a52ce2e797c99df",
+      "title": "Procesgericht werken: zo maak je continu verbeteren onderdeel van je werk",
+      "summary": "Bibliotheek West-Achterhoek deelt ervaringen uit een pilot met Rijnbrink over het structureel toepassen van de PDCA-cyclus. Met een jaarplan op basis van het OGSM-model koppelen ze doelen aan acties. Manager Babette Granberg geeft tips voor andere bibliotheken.",
+      "url": "https://www.rijnbrink.nl/actueel/nieuws/procesgericht-werken-zo-maak-je-continu-verbeteren-onderdeel-van-je-werk/",
+      "source_name": "Rijnbrink",
+      "source_type": "rss",
+      "published": "2026-11-30T08:30:21+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 2,
+      "why_relevant": "Praktisch voorbeeld van kwaliteitsverbetering binnen een bibliotheekorganisatie.",
+      "also_covered_by": []
+    },
+    {
+      "id": "72d955ecc6a550bae4c5f6afdc7fc15de7ef79f77a83cf45b591d07e5dadea12",
+      "title": "Lenovo installeert ChatGPT vooraf, OpenAI geeft 100 dollar tegoed",
+      "summary": "Lenovo levert bepaalde zakelijke pc's voortaan met ChatGPT vooraf geïnstalleerd, naast Microsofts Copilot. OpenAI geeft zakelijke gebruikers 100 dollar AI-tegoed per pc. Zo worden AI-assistenten steeds vaker standaard onderdeel van de werkplek.",
+      "url": "https://tweakers.net/nieuws/255050/lenovo-installeert-chatgpt-vooraf-openai-geeft-100-dollar-tegoed.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-11-30T09:16:36+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "bedrijven",
+        "tools"
+      ],
+      "importance": 2,
+      "why_relevant": "AI-assistenten komen standaard op werkplekken, ook bij bibliotheekmedewerkers.",
+      "also_covered_by": []
+    },
+    {
+      "id": "27a852dea63140ed7ceef337647c3c72231dd4676017bb2be88330ce1c8255fe",
+      "title": "AI leert van ons, maar kunnen wij leren van AI?",
+      "summary": "Een fragment uit het boek The Prediction Revolution van Grace Huckins onderzoekt of we ooit echt nieuwe inzichten uit neurale netwerken kunnen halen. Onderzoekers vrezen dat AI-oplossingen in de natuurkunde zo complex kunnen worden dat mensen ze niet meer begrijpen. Dat raakt aan de vraag wat wetenschappelijk begrip nog betekent.",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "source_name": "MIT Technology Review — AI",
+      "source_type": "rss",
+      "published": "2026-11-30T10:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Achtergrond over uitlegbaarheid van AI, handig voor gesprekken met bezoekers.",
+      "also_covered_by": []
+    },
+    {
+      "id": "152a1663d5af325866c7269ed02f575a5a7e3deb303a95cc69342da33edbace1",
+      "title": "Nvidia scherpt naleving van exportregels voor AI-chips aan",
+      "summary": "Topman Jensen Huang kondigt aan dat Nvidia de processen voor compliance, training en operatie versterkt om te voorkomen dat verboden landen de geavanceerdste AI-chips krijgen. Daarvoor komen drie nieuwe functies: een compliance-, een security- en een nationale-veiligheidsfunctionaris. Huang moet volgens het bericht zelf nog vragen beantwoorden over eerdere gebeurtenissen en de distributie van de chips.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-11-30T10:03:11-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 2,
+      "why_relevant": "Geeft context over geopolitiek rond AI-hardware, maar raakt de bibliotheekpraktijk slechts indirect.",
+      "also_covered_by": [
+        "https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill"
+      ]
+    },
+    {
+      "id": "3a46c7d1b1584df9e5c7872fc197dd6c28e186b49a0fbc0650b375d4c3a6b752",
+      "title": "OncoFuture: AI helpt radiologen uitzaaiingen sneller en eenduidiger te volgen",
+      "summary": "Met een AiNed Fellowship Grant ontwikkelt Radboudumc het project OncoFuture, waarin AI uitzaaiingen op CT-scans opspoort, volgt en meet. Zo kunnen radiologen sneller en consistenter oordelen en houden ze meer tijd over voor de patiënt. Het project wordt gefinancierd door het Nationaal Groeifonds.",
+      "url": "https://aic4nl.nl/ai-in-de-praktijk/fellowhsip-grant-oncofuture-helpt-radiologen-uitzaaiingen-sneller-en-eenduidiger-te-volgen-met-ai/",
+      "source_name": "Nederlandse AI Coalitie",
+      "source_type": "rss",
+      "published": "2026-11-30T12:53:38+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "onderzoek",
+        "subsidie-of-financiering"
+      ],
+      "importance": 2,
+      "why_relevant": "Voorbeeld van nuttige AI in Nederland, goed om te noemen in voorlichting.",
+      "also_covered_by": []
+    },
+    {
+      "id": "d16abfb6f4b884a78020d7ce047d2aebb47e420ef9762b517ac19f497e1924a6",
+      "title": "Import AI 483: zelfherstellend datacenter bij Google, autonome elektrotechniek en AI in de wetenschap",
+      "summary": "Deze nieuwsbrief bespreekt onder meer WorldLeague, een benchmark waarmee onderzoekers testen hoe goed AI-systemen robots in simulatie aansturen. Het best presterende model haalt slechts ruim 21 procent succes, wat laat zien dat robotica nog lastig blijft. Open modellen blijven daarbij duidelijk achter op gesloten modellen.",
+      "url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
+      "source_name": "Import AI",
+      "source_type": "rss",
+      "published": "2026-11-30T13:31:36+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "modellen"
+      ],
+      "importance": 2,
+      "why_relevant": "Geeft een nuchter beeld van wat AI nog niet kan.",
+      "also_covered_by": []
+    },
+    {
+      "id": "90afa130b1a563a05115cacb3644c008270156972d8f264a783c9506b6b6abdf",
+      "title": "OpenAI beschuldigt Apple van het dwarsbomen van zijn hardwareplannen",
+      "summary": "OpenAI heeft in Californië een tegenvordering ingediend tegen Apple. Het beschuldigt Apple van diefstal van bedrijfsgeheimen en van het blokkeren van toegang tot hardwareleveranciers. Het is een reactie op Apples eerdere rechtszaak tegen OpenAI en bemoeilijkt de relatie tussen beide bedrijven.",
+      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-11-30T14:40:03+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 2,
+      "why_relevant": "Achtergrond over machtsstrijd tussen techbedrijven die AI-producten bepalen.",
+      "also_covered_by": [
+        "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/ez40dxo4mb1483dzcurcx769yd87oo2upmneswb3.html",
+        "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/0513vxllq89yk8hx9oxzxotaty2ompy1ya9sq534.html"
+      ]
+    },
+    {
+      "id": "e5fc75f98d8dcaab5be6bc8671d893a5fcfe15a6a7ebc0ca7e0fae124ea1997b",
+      "title": "Recente it-storingen komen door complexiteit en uitgesteld onderhoud, zegt Forrester",
+      "summary": "Volgens analistenbureau Forrester liggen niet cyberaanvallen of AI-sabotage aan de recente uitval bij onder meer Microsoft 365, JPMorgan en United Airlines, maar complexe systemen en uitgesteld onderhoud. Elke nieuwe applicatie of AI-toepassing kan een extra afhankelijkheid zijn waarlangs storingen zich verspreiden. Organisaties wordt geadviseerd vooraf te investeren in architectuur die storingen beperkt.",
+      "url": "https://www.computable.nl/2026/11/30/waarom-de-verklaring-van-de-vele-recente-it-storingen-best-saai-is/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-11-30T15:00:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "onderzoek",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Herinnert eraan dat AI-diensten extra afhankelijkheden toevoegen aan bibliotheeksystemen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "d8ce1ccdf4ac4fcbf88f2cde6333f722dbb5a1ae2d5179e249bad0231e194705",
+      "title": "Granite Docling V2: compacte visie-taalmodellen voor documentconversie",
+      "summary": "IBM presenteert Granite Docling V2, compacte modellen die documenten van begin tot eind kunnen omzetten naar gestructureerde digitale tekst. De bron bevat weinig details. Dit soort modellen is nuttig voor het doorzoekbaar maken van documenten.",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source_name": "Hugging Face",
+      "source_type": "rss",
+      "published": "2026-11-30T15:10:01+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "open-source"
+      ],
+      "importance": 2,
+      "why_relevant": "Kan interessant zijn voor digitalisering en metadatering van collecties.",
+      "also_covered_by": []
+    },
+    {
+      "id": "b0781d4fb6cfd1395c8efda7836ba852b2ae784d87cc0a2ec74953a5ff2dab4e",
+      "title": "Olmicro: kleine, efficiënte hybride modellen, openlijk gebouwd",
+      "summary": "Ai2 introduceert Olmicro, een reeks kleine hybride taalmodellen die openlijk worden ontwikkeld. Kleine modellen zijn goedkoper en kunnen eerder lokaal draaien. De bron bevat verder weinig details.",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "source_name": "Hugging Face",
+      "source_type": "rss",
+      "published": "2026-11-30T16:17:39+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "open-source"
+      ],
+      "importance": 2,
+      "why_relevant": "Kleine open modellen maken lokale AI-toepassingen voor bibliotheken haalbaarder.",
+      "also_covered_by": []
+    },
+    {
+      "id": "b02d7a8c17294565847fed9737bd934a3da4449d85ff271b229a47f5f915f039",
+      "title": "Siri AI gaat content van nieuwsuitgevers verwerken in antwoorden",
+      "summary": "Apple sluit licentiedeals met nieuwsorganisaties zoals de BBC, CNN en The Chosun Daily, zodat Siri AI actuele berichtgeving in antwoorden kan gebruiken. Ook lokale uitgevers doen mee. Net als bij andere AI-bedrijven draait het om betrouwbaardere en actuelere antwoorden.",
+      "url": "https://tweakers.net/nieuws/255084/siri-ai-gaat-content-van-lokale-nieuwsuitgevers-verwerken-in-antwoorden.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-11-30T16:45:23+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 2,
+      "why_relevant": "Toont hoe AI-assistenten nieuwsbronnen gebruiken, relevant voor mediawijsheid.",
+      "also_covered_by": []
+    },
+    {
+      "id": "c360edef8f9ad4d1d6ba6dea215d4d8b52b0a53cc53671a76ea62b5d59ce68ca",
+      "title": "Kosten van AI-agents verlagen door dure modellen alleen voor oordeelsvorming te gebruiken",
+      "summary": "Een productie-agent betaalt vooral voor het steeds opnieuw inlezen van systeemprompt, tooldefinities en gespreksgeschiedenis. De eigenlijke beslissing per stap is een klein deel van de rekening. Het artikel adviseert daarom de duurste frontier-modellen te reserveren voor taken die echt oordeelsvermogen vragen.",
+      "url": "https://venturebeat.com/orchestration/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment",
+      "source_name": "VentureBeat AI",
+      "source_type": "rss",
+      "published": "2026-11-29T22:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 1,
+      "why_relevant": "Technisch kostenadvies, vooral nuttig als de bibliotheek zelf AI-agents gaat bouwen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "0dff05aaeeafd28e935ca8787dedc7f87f22f385f644a20313ebe875f63d9630",
+      "title": "Grindr-ceo: hetero-datingapps pakken het verkeerd aan",
+      "summary": "In de podcast Decoder bespreekt Grindr-ceo George Arison onder meer de overname van een telegezondheidsbedrijf voor hiv-preventie en de keuze voor gezondheidszorg. Ook komen de kwaliteit van de app, AI en de rol van Grindr in het opkomen voor homorechten aan bod. Het gesprek gaat vooral over een datingplatform en nauwelijks over AI.",
+      "url": "https://www.theverge.com/podcast/1041806/grindr-ceo-george-arison-gay-dating-lgbt-android-app-privacy-interview",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-11-30T10:00:00-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven"
+      ],
+      "importance": 1,
+      "why_relevant": "Randnieuws over een datingplatform, nauwelijks verband met AI of bibliotheekwerk.",
+      "also_covered_by": []
+    },
+    {
+      "id": "1c607e9d6276bc558b1943c1ac4c7007218be418c64afaabdb2d8e336594df5e",
+      "title": "Groot-Zürich als proeftuin voor fysieke AI",
+      "summary": "Het Zwitserse Enact Intelligence haalde 30 miljoen dollar op om robots tastzin te geven. Het artikel beschrijft hoe de regio rond Zürich onderzoek, simulatie en maakindustrie combineert. Een groot deel van de Zwitserse robotica-bedrijven zit daar.",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "source_name": "MIT Technology Review — AI",
+      "source_type": "rss",
+      "published": "2026-11-30T13:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "onderzoek"
+      ],
+      "importance": 1,
+      "why_relevant": "Randnieuws over robotica, weinig directe relevantie voor bibliotheekwerk.",
+      "also_covered_by": []
+    },
+    {
+      "id": "e2d5c107f0972cf01ce15b7e60f0da9bbe86f82b2b8475ebad8436d3ef9d215b",
+      "title": "Dertig jaar Bibliotheekblad: win een schrijfcursus bij thrillerauteur Jeroen Windmeijer",
+      "summary": "Ter gelegenheid van het dertigjarig bestaan verloot Bibliotheekblad drie plekken voor een schrijfcursus van zes lessen bij thrillerauteur Jeroen Windmeijer. Winnaars krijgen ook persoonlijke tekstbegeleiding. De actie is bedoeld voor bibliotheekmedewerkers die zelf willen schrijven.",
+      "url": "https://bibliotheekblad.nl/dertig-jaar-bibliotheekblad-win-een-exclusieve-schrijfcursus-bij-bestsellerauteur-jeroen-windmeijer/",
+      "source_name": "Bibliotheekblad",
+      "source_type": "rss",
+      "published": "2026-11-30T14:13:05+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "cursus-of-workshop",
+        "bibliotheek"
+      ],
+      "importance": 1,
+      "why_relevant": "Leuke actie voor collega's in de sector, maar niet gerelateerd aan AI.",
+      "also_covered_by": []
+    },
+    {
+      "id": "b8b484e75b7b52e1bc0becf79a765f19cf1e4f03f66a77b9fb534deaa3445f16",
+      "title": "Moto G-telefoons krijgen Lenovo-assistent Qira niet",
+      "summary": "Lenovo's AI-assistent Qira, die informatie tussen telefoon, tablet en laptop deelt, komt niet naar de Motorola moto G-serie. Veel recente edge- en razr-modellen krijgen de software wel.",
+      "url": "https://tweakers.net/nieuws/255080/moto-g-telefoons-krijgen-lenovo-software-voor-samenwerking-met-laptop-niet.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-11-30T16:13:21+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 1,
+      "why_relevant": "Randnieuws over een AI-assistent op consumentenapparaten.",
+      "also_covered_by": []
+    }
+  ]
+}

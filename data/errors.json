@@ -1,24 +1,5 @@
 [
   {
-    "ts": "2026-11-16T13:15:35+00:00",
-    "source": "Emerce",
-    "stage": "collect",
-    "error": "ValueError: HTTP 200 maar 0 items (content-type: text/html)",
-    "url": "https://www.emerce.nl/nieuws/rss"
-  },
-  {
-    "ts": "2026-11-16T13:17:34+00:00",
-    "source": "enriched_01.json",
-    "stage": "validate_schema",
-    "error": "6ea58f6d7ef7: 'Muziekrecensie.' is too short"
-  },
-  {
-    "ts": "2026-11-16T13:17:43+00:00",
-    "source": "enriched_01.json",
-    "stage": "validate_schema",
-    "error": "6ea58f6d7ef7: 'Muziekrecensie.' is too short"
-  },
-  {
     "ts": "2026-11-17T13:59:58+00:00",
     "source": "Emerce",
     "stage": "collect",
@@ -358,6 +339,27 @@
   },
   {
     "ts": "2026-11-29T13:53:50+00:00",
+    "source": "IFLA",
+    "stage": "collect",
+    "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ifla.org/rss.xml'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+    "url": "https://www.ifla.org/news/feed/"
+  },
+  {
+    "ts": "2026-11-30T16:25:37+00:00",
+    "source": "Emerce",
+    "stage": "collect",
+    "error": "ValueError: HTTP 200 maar 0 items (content-type: text/html)",
+    "url": "https://www.emerce.nl/nieuws/rss"
+  },
+  {
+    "ts": "2026-11-30T16:25:45+00:00",
+    "source": "Koninklijke Bibliotheek",
+    "stage": "collect",
+    "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.kb.nl/nieuws/rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+    "url": "https://www.kb.nl/rss.xml"
+  },
+  {
+    "ts": "2026-11-30T16:25:56+00:00",
     "source": "IFLA",
     "stage": "collect",
     "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ifla.org/rss.xml'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
