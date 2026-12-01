@@ -1,0 +1,901 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T23:25:10+00:00",
+  "stats": {
+    "batches": 3,
+    "onleesbaar": 0,
+    "objecten": 102,
+    "schema_fout": 0,
+    "onbekend_id": 0,
+    "gedropt": 55,
+    "geldig": 47,
+    "ai": 29,
+    "bieb": 18
+  },
+  "sources": [
+    "American Libraries",
+    "Ars Technica AI",
+    "Computable",
+    "ECP | Platform voor de InformatieSamenleving",
+    "Google DeepMind",
+    "Hacker News",
+    "Hugging Face",
+    "IFLA",
+    "Infodocket",
+    "MIT Technology Review — AI",
+    "OpenAI",
+    "Probiblio",
+    "Rijnbrink",
+    "Simon Willison",
+    "TLDR AI",
+    "The Verge AI",
+    "Tweakers",
+    "VentureBeat AI"
+  ],
+  "items": [
+    {
+      "id": "f64875c073f8cea3345d7e71af8fd03065cf36a1235f9abdf81326339949b745",
+      "title": "Anthropic trapt op de rem en stelt training volgend AI-model uit tot 2027",
+      "summary": "Anthropic-ceo Dario Amodei zegt dat het bedrijf de ontwikkeling van zijn geavanceerdste modellen bewust vertraagt. De pre-training van het volgende model schuift op van november naar januari 2027, en er komt een wachtperiode voor het trainen van nieuwe modellen met de huidige frontiermodellen. Volgens het bedrijf is de extra tijd nodig voor veiligheid, onder meer het beveiligen van de modelgewichten.",
+      "url": "https://tweakers.net/nieuws/255090/anthropic-trapt-op-de-rem-en-stelt-training-volgend-ai-model-uit-tot-2027.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-11-30T19:04:27+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "ethiek-en-risico",
+        "modellen"
+      ],
+      "importance": 4,
+      "why_relevant": "Een grote AI-ontwikkelaar remt vrijwillig af, wat het tempo van nieuwe tools bepaalt.",
+      "also_covered_by": [
+        "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+        "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers"
+      ]
+    },
+    {
+      "id": "29fbcb43cdc4fbe2d715f02802f249403bf99136af90971c91b712f924084855",
+      "title": "Anthropics cryptografiedoorbraak blijkt minder bedreigend dan gevreesd",
+      "summary": "Anthropic heeft onderzoek gepubliceerd over een algoritme dat een aanval mogelijk maakt op roosterversleuteling (lattice-cryptografie), de basis van twee post-quantumstandaarden. Dagenlang gonsde het van de geruchten over een directe bedreiging voor RSA. De bevindingen zijn echter vooral theoretisch en vormen geen acuut risico voor bestaande systemen.",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "source_name": "MIT Technology Review — AI",
+      "source_type": "rss",
+      "published": "2026-12-01T10:25:16+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "ethiek-en-risico",
+        "bedrijven"
+      ],
+      "importance": 4,
+      "why_relevant": "Laat zien hoe AI beveiliging raakt en hoe je hype van feiten scheidt.",
+      "also_covered_by": [
+        "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+        "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+        "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
+      ]
+    },
+    {
+      "id": "8448671810312d49b9e7d4df909c103fccc407d22a38f4f1da468f9261a14d26",
+      "title": "Anthropic stelt training van volgend model uit; Google Zoeken wordt persoonlijke agent",
+      "summary": "Anthropic zegt de trainingsronde voor zijn volgende model van november naar januari te verschuiven vanwege veiligheids- en alignmentzorgen. Daarnaast wil Google Zoeken in 2027 ombouwen tot een persoonlijke kennisagent die interesses en context kent en uiteindelijk namens gebruikers kan handelen. Beide meldingen komen uit een nieuwsbriefoverzicht.",
+      "url": "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/m0buwruolov82r57o4x0y96u9h0hiexs51mqbgcz.html",
+      "source_name": "TLDR AI",
+      "source_type": "newsletter",
+      "published": "2026-12-01T11:54:56+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "bedrijven",
+        "ethiek-en-risico"
+      ],
+      "importance": 4,
+      "why_relevant": "Verandert hoe bezoekers informatie zoeken en hoe snel AI-modellen zich ontwikkelen.",
+      "also_covered_by": [
+        "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/8emvdazi0khytez1jvfayyvo1g1qhrve8cl6x9yz.html"
+      ]
+    },
+    {
+      "id": "ed36a6f663ddfbb00cf66c5ea155123e0c362fe627cd1ee28cf1d218f61ef9d1",
+      "title": "OpenAI: mensen moeten de toekomst in handen houden",
+      "summary": "OpenAI stelt een uitgangspunt voor gedeelde veiligheidsnormen voor AI, zodat mensen de controle houden naarmate systemen capabeler worden. Het is een standpuntbepaling van een van de grootste AI-bedrijven in het debat over regulering en veiligheid.",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source_name": "OpenAI",
+      "source_type": "rss",
+      "published": "2026-11-30T00:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "beleid-en-regelgeving",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Geeft inzicht in de richting van AI-veiligheidsbeleid waar bibliotheken mee te maken krijgen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "6da2c1cd67f1a4827b37b5454f891071cf915ba33507f87dfeea401777632ed5",
+      "title": "AI hielp het belangrijkste wiskundeprobleem kraken: wat nu?",
+      "summary": "Een wiskundige van Anthropic zou met hulp van Claude de Riemann-hypothese hebben opgelost. Fields-medaillewinnaar Timothy Gowers noemt het een bijzonder moment, maar vraagt zich af wat de volgende stap is nu het bekendste probleem is genomen. Online ontstaat discussie over de vraag of dit betekent dat AGI er is.",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "source_name": "MIT Technology Review — AI",
+      "source_type": "rss",
+      "published": "2026-11-30T18:19:07+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "modellen"
+      ],
+      "importance": 3,
+      "why_relevant": "Context voor vragen van bezoekers over wat AI kan en wat niet.",
+      "also_covered_by": []
+    },
+    {
+      "id": "4b0229ce7de99444ea8d4bf71be25fd88582951ae5d5eec85c7e565d74181ca5",
+      "title": "Van cijfers naar impact: hoe AI de financiële afdeling van bibliotheken versterkt",
+      "summary": "Rijnbrink beschrijft hoe AI financiële afdelingen van bibliotheken kan helpen bij rapportages, scenarioberekeningen en samenvattingen. Er wordt gesproken over 20 tot 40 procent tijdwinst op administratief werk, waarbij het oordeel van de professional belangrijk blijft. Ook worden aandachtspunten genoemd.",
+      "url": "https://www.rijnbrink.nl/actueel/nieuws/van-cijfers-naar-impact-hoe-ai-de-financiele-afdeling-van-bibliotheken-versterkt/",
+      "source_name": "Rijnbrink",
+      "source_type": "rss",
+      "published": "2026-12-01T13:46:32+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek",
+        "tools"
+      ],
+      "importance": 3,
+      "why_relevant": "Concrete toepassing van AI in de eigen bedrijfsvoering van Nederlandse bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "f76836164c6fdd2c151434f5a9929f909449f9ce41f08decb6134e1b3fcc4170",
+      "title": "Terugblik 2026: ALA bestaat 150 jaar, IMLS blijft overeind, wetgeving voor e-books",
+      "summary": "De Amerikaanse bibliotheekvereniging ALA blikt terug op 2026: het 150-jarig jubileum, de rechtszaak waarin het IMLS (federaal bibliotheekagentschap) gered werd van opheffing, en bijna gelijkblijvende financiering voor 2027. Verschillende staten namen wetsvoorstellen aan of dienden ze in om dure en beperkende e-bookcontracten voor bibliotheken aan te pakken.",
+      "url": "https://americanlibrariesmagazine.org/2026/12/01/2026-year-in-review/?utm_source=rss&utm_medium=rss&utm_campaign=2026-year-in-review",
+      "source_name": "American Libraries",
+      "source_type": "rss",
+      "published": "2026-12-01T14:00:52+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 3,
+      "why_relevant": "Toont ontwikkelingen rond e-booklicenties en bibliotheekfinanciering die ook hier spelen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "5739848d223496ba11410bb7da99aa51330befb5c9dbb67fb9f8d94a13274833",
+      "title": "Nieuwe cao-regeling Pluswerk vervangt meeruren en overuren",
+      "summary": "Met de cao Openbare Bibliotheken 2026-2028 vervalt het onderscheid tussen meeruren en overuren. Daarvoor komt Pluswerk in de plaats: extra inzet buiten de vastgestelde werktijden die boven de jaarurennorm uitkomt. Rijnbrink legt uit wat dit betekent voor planning en capaciteit.",
+      "url": "https://www.rijnbrink.nl/actueel/nieuws/hr-actueel-nieuwe-regeling-pluswerk-duidelijke-afspraken-over-extra-inzet/",
+      "source_name": "Rijnbrink",
+      "source_type": "rss",
+      "published": "2026-12-01T14:35:54+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "arbeidsmarkt",
+        "bibliotheek"
+      ],
+      "importance": 3,
+      "why_relevant": "Direct van belang voor personeelsplanning in Nederlandse openbare bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "f84272456636785d80179d1cc072d5ce778d35c22cc1b42a24bed604d07e1966",
+      "title": "Google wil Zoeken met AI ingrijpend veranderen tot persoonlijke kennisassistent",
+      "summary": "Volgens een intern plan voor 2027 en verder, waarover Business Insider schrijft, wil Google Zoeken ombouwen tot een persoonlijke assistent die je interesses kent en namens je handelt. Zoeken wordt daarvoor gecombineerd met een chatbot en AI-agent. Het moet ook persoonlijke vragen over het leven beter beantwoorden.",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-01T15:45:10-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "tools"
+      ],
+      "importance": 3,
+      "why_relevant": "Verandert hoe bezoekers informatie zoeken en welke rol bibliotheken daarbij spelen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "70899e88fb0aa348ee029b119237f5bd6620deee110f74cd6f9dfb24e7a261d9",
+      "title": "Anthropic-onderzoek maakt einde aan geruchten over gekraakte RSA-encryptie",
+      "summary": "Er gingen dagen geruchten dat een intern Anthropic-model 2048-bit RSA had gekraakt. Nieuw onderzoek van het bedrijf zegt dat deze versleuteling voorlopig veilig is. Wel vonden interne modellen een zwakke plek in post-kwantumcryptografie, die als zeer robuust gold.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-01T16:07:43-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Versleuteling beschermt ook bibliotheekdata en uitleenadministratie, dus de ontwikkelingen zijn het volgen waard.",
+      "also_covered_by": []
+    },
+    {
+      "id": "f814cf1c657a83843202a058c20238c454d93c5c763af3c4dc11ee4883d506e9",
+      "title": "Google laat je AI-training weigeren zonder zoekgeschiedenis uit te zetten",
+      "summary": "Google voegt een instelling toe waarmee gebruikers voorkomen dat hun activiteit wordt gebruikt om AI-modellen te trainen, terwijl de zoekgeschiedenis aan kan blijven. Eerder dit jaar moest je daarvoor de geschiedenis van Zoeken, Maps, Nieuws en andere diensten juist uitzetten. Het bedrijf draait dat beleid dus gedeeltelijk terug.",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-01T17:15:33-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Handig praktijkvoorbeeld voor privacyvragen van bezoekers over AI en persoonlijke data.",
+      "also_covered_by": []
+    },
+    {
+      "id": "c10063be01f5ca2d73f64f9dd85183624f729af84c997ee3bf0292f1a15b3aeb",
+      "title": "Amazon introduceert open-weights model Ergo voor Trainium-chips",
+      "summary": "Amazon brengt het open-weights AI-model Ergo uit, dat op de eigen Trainium-chips tot 2.200 tokens per seconde haalt. Daarmee laat het bedrijf zien dat zijn generatieve AI-inspanningen nog meetellen. Open gewichten maken het model ook voor anderen beschikbaar om te gebruiken en aan te passen.",
+      "url": "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips",
+      "source_name": "VentureBeat AI",
+      "source_type": "rss",
+      "published": "2026-12-01T19:48:31+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "open-source",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Open modellen vergroten de keuze voor wie AI zelf wil hosten of testen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "f9f958f31424df7ccbab10d8a2c71b0ca3030daf1ef184ea72d7d3055d47ebed",
+      "title": "Google geeft Family Link een ingebouwde AI-chatbot",
+      "summary": "Google heeft Gemini in Family Link gezet, de software waarmee ouders accounts van kinderen beheren. Ouders kunnen in gewone taal vragen hoeveel schermtijd een kind had of de beheertools aansturen. Het brengt AI in het dagelijkse toezicht op kinderen.",
+      "url": "https://tweakers.net/nieuws/255158/google-geeft-kinderaccountbeheersoftware-family-link-ingebouwde-ai-chatbot.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-01T20:12:00+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Relevant voor ouderavonden en mediawijsheidsvragen over kinderen en AI.",
+      "also_covered_by": []
+    },
+    {
+      "id": "0e36ee6b66bf435c7e273ed8e450bf4f060577293ea19c7268a0fdbe9898bd8e",
+      "title": "IFLA-regiocommissie op Libanese bibliotheekconferentie over AI",
+      "summary": "De IFLA-commissie voor het Midden-Oosten en Noord-Afrika nam deel aan de zevende conferentie van de Libanese bibliotheekvereniging in Beiroet. Thema was de leidende rol van bibliotheken in digitale en AI-gedreven transformatie. De IFLA-keynote benadrukte mensen en ethische waarden als uitgangspunt.",
+      "url": "https://www.ifla.org/news/mena-regional-division-committee-participates-in-the-7th-lebanese-library-association-conference/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-11-29T04:16:12+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "evenement",
+        "bibliotheek",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Toont internationale koers van bibliotheken rond AI en ethiek.",
+      "also_covered_by": []
+    },
+    {
+      "id": "ca0c2ff71fe8314fee1c1d1b0d729e2fb1d18b7bacc52757c943a1b254c5f08e",
+      "title": "AWS lanceert Quick Docs, Sheets en Slides",
+      "summary": "Amazon Web Services brengt met Quick Docs, Sheets en Slides AI-gestuurde kantoortoepassingen uit onder de naam Quick. Het gaat om een aanbod voor documenten, spreadsheets en presentaties met AI-ondersteuning. Daarmee betreedt AWS het terrein van Microsoft en Google in werkplek-AI.",
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-11-30T09:02:38Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Nieuwe AI-kantoortools kunnen interessant zijn voor wie AI op de werkvloer vergelijkt.",
+      "also_covered_by": []
+    },
+    {
+      "id": "5f9a3ccc8aa566018f1003386a4ee0dd406a8c1b3f94551b7ba9393e57555841",
+      "title": "Marjolijn Bonthuis nieuwe directeur-bestuurder van ECP",
+      "summary": "ECP, het Platform voor de InformatieSamenleving, heeft Marjolijn Bonthuis per 1 januari 2027 benoemd tot directeur-bestuurder. Zij werkt sinds 2000 bij ECP en leidde de programma's rond veiligheid, vertrouwen en internet governance. De oprichter Arie van Bellen en directeur Daniël Frijters nemen afscheid.",
+      "url": "https://ecp.nl/marjolijn-bonthuis-nieuwe-directeur-bestuurder-van-ecp/",
+      "source_name": "ECP | Platform voor de InformatieSamenleving",
+      "source_type": "rss",
+      "published": "2026-11-30T14:55:09+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "digitale-geletterdheid"
+      ],
+      "importance": 2,
+      "why_relevant": "ECP is een vaste partner rond digitale samenleving en vaardigheden voor bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "e85229ed0a085cf4d4dd7ee2f6c5d8c006346131da04631d679163e9d6a03a2c",
+      "title": "Van AI-pilot naar dagelijkse praktijk in vijf lessen",
+      "summary": "Pakketdienst Ampère gebruikt sinds september 2024 een AI-model, ontwikkeld met KickstartAI, om het volume van pakketten per verkooppartner te voorspellen. Het model wordt dagelijks gebruikt voor de planning en is toegepast op miljoenen pakketten. Het artikel trekt er vijf lessen uit, waaronder een concreet startprobleem, menselijke controle en goed onderhoud.",
+      "url": "https://www.computable.nl/2026/11/30/van-ai-pilot-naar-dagelijkse-praktijk-in-5-lessen/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-11-30T16:00:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "bedrijven",
+        "tools"
+      ],
+      "importance": 2,
+      "why_relevant": "De lessen over pilots en menselijke controle zijn ook bruikbaar voor AI-projecten in de bieb.",
+      "also_covered_by": []
+    },
+    {
+      "id": "86dc891a3f6b45fe133a5e0124d8f73d03271984bf21887da979ceddef13120e",
+      "title": "Nvidia onder druk om transcript van Trump vrij te geven voor verhoor van Jensen Huang door het Congres",
+      "summary": "Nvidia-topman Jensen Huang moet voor het eerst voor het Amerikaanse Congres verschijnen. Het bedrijf kampt met bewijs dat geavanceerde chips illegaal naar China zijn doorgesluisd, onder meer naar een datacenter dat gelinkt wordt aan een verdachte van spionage. Ook de rol van de regering-Trump bij Huangs terugkeer als ceo staat ter discussie.",
+      "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-11-30T18:28:09+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 2,
+      "why_relevant": "Exportcontrole op AI-chips raakt de Amerikaanse AI-industrie waar bibliotheken indirect van afhankelijk zijn.",
+      "also_covered_by": [
+        "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill"
+      ]
+    },
+    {
+      "id": "5390c0ef279175291f192c3516bad475ab2b7e658eaebe5130586e031f6fc5cc",
+      "title": "Amazon lanceert kantoorapps met AI-agents: Quick Docs, Sheets en Slides",
+      "summary": "Amazon introduceert Quick Docs, Quick Sheets en Quick Slides als onderdeel van AWS Quick, zijn AI-assistent voor bedrijven. AI-agents kunnen in de documenten gegevens bijhouden, reageren op opmerkingen en bijgehouden wijzigingen doorvoeren. Amazon probeert daarmee opnieuw een plek te veroveren naast Microsoft en Google.",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-11-30T20:13:36+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Toont de trend van AI-agents in kantoorsoftware die ook medewerkers gaan gebruiken.",
+      "also_covered_by": [
+        "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/8emvdazi0khytez1jvfayyvo1g1qhrve8cl6x9yz.html"
+      ]
+    },
+    {
+      "id": "7aadc3b33890a245a1ab430f063de5851c2eac3724d9bb3a4183685f313006dd",
+      "title": "Valve schrapt Steam Next Fest van februari vanwege toestroom aan games",
+      "summary": "Valve annuleert de Steam Next Fest van februari 2027, omdat het aantal games op Steam sterk is gestegen en de reviewprocedure daardoor weken vertraging oploopt. De titel koppelt dit aan een stroom AI-ondersteunde demo's. Valve werkt aan verbeteringen en wil extra personeel aannemen.",
+      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-11-30T22:19:21+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Voorbeeld van hoe massaal door AI gemaakte content platforms onder druk zet.",
+      "also_covered_by": []
+    },
+    {
+      "id": "4675efdce708fe1a0eede228b83811f5687ad3350fbe5a9bdbbfcae0fe5c911c",
+      "title": "Anthropic publiceert papers over postquantumcryptografie: geen gevolgen voor veiligheid",
+      "summary": "Anthropic publiceerde vrijdagnacht wiskundige papers over lattice-cryptografie met nieuwe strategieën die mogelijk kunnen helpen bij het kraken van bepaalde postquantumcryptografie. In de praktijk zijn die strategieën echter onuitvoerbaar, dus de veiligheid komt niet in gevaar.",
+      "url": "https://tweakers.net/nieuws/255096/anthropic-deelt-paper-over-postquantumencryptie-geen-gevolgen-voor-veiligheid.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-01T09:22:56+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "onderzoek",
+        "bedrijven",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Laat zien dat AI-labs wiskundig onderzoek doen dat de digitale beveiliging raakt.",
+      "also_covered_by": []
+    },
+    {
+      "id": "b24ccdb3648d5d487ebcaee6707336488f727d1c63520813541892fc694e15f9",
+      "title": "Kort: FBI start campagne tegen AI-aanvallen, nieuwe directeur Netcompany Nederland",
+      "summary": "De FBI lanceert Countershift, een campagne van negentig dagen om organisaties te helpen tegen AI-gestuurde cyberaanvallen. Zes maatregelen staan centraal, zoals geautomatiseerde beveiligingsreacties en sterkere identiteitscontroles. De adviezen sluiten aan bij de Europese NIS2-eisen en zijn ook voor Nederlandse organisaties bruikbaar.",
+      "url": "https://www.computable.nl/2026/12/01/kort-fbi-start-campagne-tegen-ai-aanvallen-nieuwe-groeibaas-voor-netcompany-en-meer/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-01T11:22:36+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "ethiek-en-risico",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 2,
+      "why_relevant": "De maatregelen helpen bibliotheken hun digitale veiligheid tegen AI-aanvallen te toetsen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "9568380479badf6bd93db9ee0551de6df090c3665dc57341c07d1482f2393f3f",
+      "title": "State of Open Data 2026: delen van data hangt af van community's",
+      "summary": "Een analyse van ruim 44.000 artikelen in Nature Communications laat zien dat onderzoekers twee keer zo vaak data delen waar de gemeenschap duidelijke gewoonten en vertrouwde repositories heeft. Daar wordt in 77 procent van de gevallen data gedeeld, tegen 37 procent elders.",
+      "url": "https://www.infodocket.com/2026/12/01/the-state-of-open-data-2026-turning-progress-into-community-practice-new-report-from-springer-nature-and-digital-science/",
+      "source_name": "Infodocket",
+      "source_type": "rss",
+      "published": "2026-12-01T12:21:59+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "bibliotheek"
+      ],
+      "importance": 2,
+      "why_relevant": "Inzicht in open data en infrastructuur waar bibliotheken aan bijdragen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "2a409be45dc96f9e128e7056f21cc54c95b2b321b4cb7f93e8feefe74690777e",
+      "title": "Sociale veiligheid: wat speelt er in jouw bibliotheek?",
+      "summary": "Onderzoeksbureau DSP-groep onderzoekt in opdracht van Gelderse bibliotheken en Rijnbrink hoe het zit met ongewenst gedrag in bibliotheken. Uit de eerste enquête blijkt dat 42 procent van de 644 respondenten het afgelopen jaar een veiligheidsincident meemaakte, vaker medewerkers in loondienst dan vrijwilligers.",
+      "url": "https://www.rijnbrink.nl/actueel/nieuws/sociale-veiligheid-wat-speelt-er-in-jouw-bibliotheek/",
+      "source_name": "Rijnbrink",
+      "source_type": "rss",
+      "published": "2026-12-01T13:44:50+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "onderzoek",
+        "bibliotheek"
+      ],
+      "importance": 2,
+      "why_relevant": "Cijfers over veiligheid op de werkvloer van Nederlandse bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "9136b97d5a8c7d6abdf5f14aa5a451237ac06f1202fa5ffd8db1838904e680d0",
+      "title": "Auteurs over verboden boeken, deel 1: Patricia McCormick en Stephen Chbosky",
+      "summary": "In 2025 werden in de VS 4.235 titels in bibliotheken verboden of aangevochten, het op één na hoogste aantal sinds 1990. American Libraries spreekt auteurs van de meest aangevochten boeken, onder wie Patricia McCormick, wier roman Sold op nummer één stond. Zij vertellen wat de aanvallen met hen doen.",
+      "url": "https://americanlibrariesmagazine.org/2026/12/01/authors-discuss-being-banned-part-1-patricia-mccormick-and-stephen-chbosky/?utm_source=rss&utm_medium=rss&utm_campaign=authors-discuss-being-banned-part-1-patricia-mccormick-and-stephen-chbosky",
+      "source_name": "American Libraries",
+      "source_type": "rss",
+      "published": "2026-12-01T13:59:07+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Illustreert de druk op intellectuele vrijheid in bibliotheken, relevant voor collectiebeleid.",
+      "also_covered_by": [
+        "https://americanlibrariesmagazine.org/2026/12/01/on-being-banned-part-2-malinda-lo-ellen-hopkins-jennifer-armentrout/?utm_source=rss&utm_medium=rss&utm_campaign=on-being-banned-part-2-malinda-lo-ellen-hopkins-jennifer-armentrout"
+      ]
+    },
+    {
+      "id": "528c227dd29f199d76e75d5667385aae6302b88fddec3fae9b84f78754be17b4",
+      "title": "De Bieb Zaanstad: samen in 11 stappen naar beter leesonderwijs",
+      "summary": "De Bieb Zaanstad werkt met Agora en Zaan Primair aan Zaanstad Leest, een gezamenlijk stappenplan met 11 stappen voor leesbevordering op scholen. Het draagvlak bij schoolbesturen maakt leesbevordering structureel in plaats van afhankelijk van enkele enthousiastelingen. Voorlezen en vrij lezen blijken in de praktijk het makkelijkst in te voeren.",
+      "url": "https://www.probiblio.nl/de-bieb-zaanstad-samen-in-11-stappen-naar-beter-leesonderwijs/",
+      "source_name": "Probiblio",
+      "source_type": "rss",
+      "published": "2026-12-01T14:09:19+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek",
+        "onderwijs"
+      ],
+      "importance": 2,
+      "why_relevant": "Praktijkvoorbeeld van structurele samenwerking tussen bibliotheek en scholen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "4429878c784dc5cc2cd1ea664f8280d6f6bcd1125fcd9140752ada7f509dcda7",
+      "title": "DR Tulu 2: open onderzoeksagent getraind in gesimuleerde omgevingen",
+      "summary": "Het Allen Institute for AI introduceert DR Tulu 2, een open agent voor diepgaand onderzoek, getraind in uiteenlopende gesimuleerde omgevingen. Het artikel zelf bevatte weinig detail, dus de prestaties zijn nog onduidelijk.",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "source_name": "Hugging Face",
+      "source_type": "rss",
+      "published": "2026-12-01T15:56:55+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "open-source",
+        "modellen",
+        "onderzoek"
+      ],
+      "importance": 2,
+      "why_relevant": "Open onderzoeksagents kunnen straks bij zoeken en informatievaardigheden een rol spelen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "0578a492dd719d53474689d402ba623e79d85df83188781961e71fd8f4015862",
+      "title": "OpenAI en AWS breiden hun samenwerking uit",
+      "summary": "OpenAI en Amazon Web Services verdiepen hun partnerschap, aangekondigd rond re:Invent. De focus ligt op bedrijven die hun cyberverdediging willen versterken en AI in productie willen brengen.",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source_name": "OpenAI",
+      "source_type": "rss",
+      "published": "2026-12-01T16:30:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "tools"
+      ],
+      "importance": 2,
+      "why_relevant": "Toont hoe AI-aanbod via grote cloudpartijen bij organisaties terechtkomt.",
+      "also_covered_by": []
+    },
+    {
+      "id": "8a3a6b050a30c2ccbf1c104c77d183c4f212b6809b09eed49d8569d40b087a90",
+      "title": "Google Antigravity helpt bij datacuratie en controle van citaten",
+      "summary": "Google DeepMind presenteert nieuwe aanpassingen voor wetenschappelijke literatuur in Antigravity. Daarmee kunnen artikelen worden omgezet in datasets en manuscripten met geverifieerde citaten.",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "source_name": "Google DeepMind",
+      "source_type": "rss",
+      "published": "2026-12-01T16:58:29+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "onderzoek"
+      ],
+      "importance": 2,
+      "why_relevant": "Raakt aan citatiecontrole en betrouwbare bronnen, kernthema's voor bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "a65a484546ff728e74a1be1e4e6abb4b2ea81305ad6e76dc4b027b50543202b2",
+      "title": "CellGemma voorspelt celreacties voor kankeronderzoek",
+      "summary": "Google DeepMind presenteert CellGemma, een model dat voorspelt hoe cellen reageren, bedoeld om kankeronderzoek te versnellen. De bronpagina bevatte weinig tekst, dus details ontbreken.",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source_name": "Google DeepMind",
+      "source_type": "rss",
+      "published": "2026-12-01T17:01:46+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "onderzoek"
+      ],
+      "importance": 2,
+      "why_relevant": "Voorbeeld van AI in de wetenschap, handig als gespreksonderwerp.",
+      "also_covered_by": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+      ]
+    },
+    {
+      "id": "f2ff1e1f40d9480d755679e76da9e767643db976f81228b3c36718dd7ba7375b",
+      "title": "Ithaka S+R-rapport over bibliodiversiteit in bibliotheekcollecties",
+      "summary": "Ithaka S+R liet een groep academische bibliotheken in de VS en Canada twee jaar onderzoeken hoe je bibliodiverse collecties opbouwt, meet en volhoudt. Het rapport behandelt definities, meetmethoden en beperkte personele capaciteit.",
+      "url": "https://www.infodocket.com/2026/12/01/assessing-collections-for-bibliodiversity-new-report-from-ithaka-sr/",
+      "source_name": "Infodocket",
+      "source_type": "rss",
+      "published": "2026-12-01T17:30:59+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "onderzoek"
+      ],
+      "importance": 2,
+      "why_relevant": "Bruikbare aanpak voor collectiebeoordeling, al gaat het om academische bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "4ed2a35bbb98e03210895a77ab951820a32a1feb4baa10d975555ca8b90b4498",
+      "title": "Apple: OpenAI-topman kopieerde voor vertrek tienduizenden documenten",
+      "summary": "Apple stelt in een aangepaste aanklacht tegen OpenAI dat de hardwarebaas van OpenAI in 2024 voor zijn vertrek tienduizenden documenten naar een persoonlijke MacBook Air kopieerde. Dit detail was nog niet bekend en verscherpt de rechtszaak.",
+      "url": "https://tweakers.net/nieuws/255146/topman-openai-kopieerde-volgens-apple-voor-vertrek-tienduizenden-documenten.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-01T17:32:42+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Achtergrond bij de concurrentiestrijd tussen grote techbedrijven om AI-hardware.",
+      "also_covered_by": []
+    },
+    {
+      "id": "72388793cd73e33ebf70f055cb8f39a2a61624b1f230386ec90af8d595713481",
+      "title": "Amerikaans Congres neemt grote energie-infrastructuurwet aan",
+      "summary": "Het Huis keurde de Bipartisan American Affordability and Jobs Act goed, die de bouw van energieprojecten versnelt, ook voor energie-hongerige AI-datacenters. Daarvoor worden decennia oude milieutoetsen versoepeld, wat op felle kritiek stuit. President Trump zal de wet naar verwachting ondertekenen.",
+      "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-01T17:59:01-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Het laat zien welke maatschappelijke prijs de groei van AI-datacenters kan hebben.",
+      "also_covered_by": []
+    },
+    {
+      "id": "64486b9f20507ec7134afedaaf3ed20370522803b641db28d4f7cbd1cc93f088",
+      "title": "IFLA/ARL-subsidieontvanger over bibliotheekadvocacy in Busan",
+      "summary": "Een vrijwilliger van One Book One Community uit Cambodja deelt haar ervaringen op de IFLA-conferentie in Busan. Ze noemt een sessie over de toekomst van bibliotheken in relatie tot AI en maatschappelijke verandering als hoogtepunt.",
+      "url": "https://www.ifla.org/news/an-unexpected-global-connection-through-library-advocacy-my-experience-as-an-ifla-arl-grantee-2026-in-busan/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-11-30T14:15:43+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "evenement",
+        "bibliotheek"
+      ],
+      "importance": 1,
+      "why_relevant": "Persoonlijk verslag, alleen een vleugje AI-visie voor bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "e7c7657d2dd372b83949dd5ecef13fe2560d161a56835e4bb2a22e9586609965",
+      "title": "AI-agents maken het sterkste pleidooi voor hybride cloud",
+      "summary": "Een gesprek met Carsten Thoma van Celonis gaat over de keuzes voor agent-gebaseerde AI. Het draait om wat je automatiseert, welke modellen je gebruikt en waar die draaien. Een kernvraag is of organisaties hun processen goed genoeg begrijpen om een agent verantwoordelijk te maken.",
+      "url": "https://venturebeat.com/infrastructure/ai-agents-make-the-strongest-case-yet-for-hybrid-cloud",
+      "source_name": "VentureBeat AI",
+      "source_type": "rss",
+      "published": "2026-12-01T00:44:26+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "tools"
+      ],
+      "importance": 1,
+      "why_relevant": "Bedrijfsgericht achtergrondverhaal, weinig direct bruikbaar voor bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "8ad0853aa69281ae05897f8a9c237eecf03bb6a49238e7fc6de3882d9a419dcc",
+      "title": "Een sterker financieel netwerk in bibliotheekland? Meer sparren",
+      "summary": "Gaby Erckens van Rijnbrink pleit in een column voor meer onderlinge kennisdeling tussen financials in bibliotheken. Wanneer één financiële specialist uitvalt, ontstaat snel een probleem. Samen sparren levert snellere en beter onderbouwde keuzes op.",
+      "url": "https://www.rijnbrink.nl/actueel/nieuws/een-sterker-financieel-netwerk-in-bibliotheekland-meer-sparren/",
+      "source_name": "Rijnbrink",
+      "source_type": "rss",
+      "published": "2026-12-01T13:37:40+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 1,
+      "why_relevant": "Gaat over samenwerking in de sector, niet over AI.",
+      "also_covered_by": []
+    },
+    {
+      "id": "f45b3607f3d6bbc31bcc993a11ff63155e9f7133848df870046829b66d065134",
+      "title": "Het financiële plan van ALA na jaren van tekorten",
+      "summary": "De Amerikaanse bibliotheekvereniging ALA kwam in FY2025 uit op een tekort van 15 miljoen dollar, waarvan 10 miljoen structureel. Door betere rapportage en realistischer begroten is het tekort over 2026 verlaagd tot 6,9 miljoen dollar. Ook wordt achterstallige IT vernieuwd.",
+      "url": "https://americanlibrariesmagazine.org/2026/12/01/our-fiscal-road-map/?utm_source=rss&utm_medium=rss&utm_campaign=our-fiscal-road-map",
+      "source_name": "American Libraries",
+      "source_type": "rss",
+      "published": "2026-12-01T13:44:43+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "subsidie-of-financiering"
+      ],
+      "importance": 1,
+      "why_relevant": "Interne financiële situatie van ALA; beperkt belang voor Nederlandse bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "d142499b544a873bd059275bd429affdb6b6d74f13c57d3d27d38f08042f7641",
+      "title": "Tijd voor vernieuwing: column van de ALA-voorzitter",
+      "summary": "De nieuwe ALA-voorzitter blikt vooruit op 2027 en roept bibliotheken op een brug te blijven voor immigranten en kwetsbare groepen. Ze noemt het versterken van informatie- en technologiegeletterdheid als aandachtspunt en stelt reflectievragen aan collega's.",
+      "url": "https://americanlibrariesmagazine.org/2026/12/01/a-time-for-renewal/?utm_source=rss&utm_medium=rss&utm_campaign=a-time-for-renewal",
+      "source_name": "American Libraries",
+      "source_type": "rss",
+      "published": "2026-12-01T13:46:14+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "digitale-geletterdheid"
+      ],
+      "importance": 1,
+      "why_relevant": "Beknopte visie op prioriteiten van de Amerikaanse bibliotheeksector, inclusief digitale geletterdheid.",
+      "also_covered_by": []
+    },
+    {
+      "id": "f65f3914696aafb28de2febf786722d5f6a0e554468874f0d3e8a0fc22fe8cb8",
+      "title": "Boeken over collectiebeheer",
+      "summary": "American Libraries bespreekt vakliteratuur over collectieontwikkeling, -beheer en -analyse. De nieuwe achtste editie van Collection Management Basics behandelt nu ook digitale conservering en open access, en een bundel biedt tools voor collectieanalyse.",
+      "url": "https://americanlibrariesmagazine.org/2026/12/01/collection-direction/?utm_source=rss&utm_medium=rss&utm_campaign=collection-direction",
+      "source_name": "American Libraries",
+      "source_type": "rss",
+      "published": "2026-12-01T13:48:40+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 1,
+      "why_relevant": "Leeslijst voor collectiebeheer; AI speelt hier geen rol.",
+      "also_covered_by": []
+    },
+    {
+      "id": "491d3576bf41688168084fedac894392af2423aa724c028aac3baff3aedea940",
+      "title": "Medische bibliotheken in cijfers",
+      "summary": "Een cijferoverzicht over medische bibliotheken, met onder meer 440 miljoen jaarlijkse gebruikers van MedlinePlus. Ook staat erin dat 95 procent van de zorgmedewerkers aangeeft betere beslissingen te nemen met hulp van een medisch bibliothecaris.",
+      "url": "https://americanlibrariesmagazine.org/2026/12/01/by-the-numbers-medical-libraries/?utm_source=rss&utm_medium=rss&utm_campaign=by-the-numbers-medical-libraries",
+      "source_name": "American Libraries",
+      "source_type": "rss",
+      "published": "2026-12-01T13:50:59+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 1,
+      "why_relevant": "Laat de waarde van bibliothecaire expertise zien, maar is vooral wetenswaardigheid.",
+      "also_covered_by": []
+    },
+    {
+      "id": "85163f4269bd1f66bd9fe16e5584bc038e234f536dd900f80b9a4073149b20af",
+      "title": "Pokémonclubs in schoolbibliotheken",
+      "summary": "Sinds oktober 2025 zijn meer dan 1.000 Pokémonclubs gestart via een samenwerking van The Pokémon Company, AASL en ALSC. Schoolbibliothecarissen krijgen een pakket met materiaal om kinderen van 5 tot 14 jaar via het kaartspel te betrekken en vaardigheden te laten opdoen.",
+      "url": "https://americanlibrariesmagazine.org/2026/12/01/pokemon-evolves/?utm_source=rss&utm_medium=rss&utm_campaign=pokemon-evolves",
+      "source_name": "American Libraries",
+      "source_type": "rss",
+      "published": "2026-12-01T13:54:15+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "onderwijs"
+      ],
+      "importance": 1,
+      "why_relevant": "Voorbeeld van laagdrempelige jeugdprogrammering, al zonder AI-link.",
+      "also_covered_by": []
+    },
+    {
+      "id": "b3f23769afa47117ebe07b50d55f3d81c714cab0cb44f26558a2d390c6faa1eb",
+      "title": "Een leven overzee: bibliothecaris in het buitenland",
+      "summary": "Twee bibliothecarissen vertellen in een webinar van ALA hoe zij een carrière in het buitenland opbouwden, onder meer in Qatar en Abu Dhabi. Ze bespreken wat hen dreef, wat ze aantroffen en wat het vak kan leren van andere culturele contexten.",
+      "url": "https://americanlibrariesmagazine.org/2026/12/01/a-life-overseas/?utm_source=rss&utm_medium=rss&utm_campaign=a-life-overseas",
+      "source_name": "American Libraries",
+      "source_type": "rss",
+      "published": "2026-12-01T13:56:40+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 1,
+      "why_relevant": "Randnieuws over loopbanen in het bibliotheekvak, zonder AI-component.",
+      "also_covered_by": []
+    },
+    {
+      "id": "6654c81a11bb9c90b9bbac2a044bad9c23a202bc588880b6673c6127b54fed29",
+      "title": "GoModel: open-source AI-gateway als alternatief voor LiteLLM",
+      "summary": "De maker van GoModel meldt dat de open-source AI-gateway sinds april ruim 145.000 Docker-pulls en meer dan 45 bijdragers heeft. Zo'n gateway stuurt al het AI-verkeer via één punt, met kostenmeting, limieten en guardrails. Volgens de maker is GoModel kleiner en sneller dan LiteLLM, al komt dat uit eigen benchmarks.",
+      "url": "https://gomodel.enterpilot.io/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-01T14:24:52Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 1,
+      "why_relevant": "Technisch hulpmiddel voor wie AI-diensten centraal wil beheren; weinig direct nut voor bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "0c74d6d1057f26d59ded2a8c0619ab680bb6fcb2db662e58d88bb4ea71275b45",
+      "title": "Data-logistiek: verboden te bewegen",
+      "summary": "In deze opinie betoogt de schrijver dat taal centraal staat in ict en dat de AI-revolutie dat bevestigt, omdat taalmodellen nu ook in wiskunde en natuurkunde sterk zijn. Wie goed is in taal, presteert volgens de auteur ook beter in ict. Het stuk gaat verder over taalgebruik en datamodellering.",
+      "url": "https://www.computable.nl/2026/12/01/data-logistiek-verboden-te-bewegen/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-01T16:00:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "modellen"
+      ],
+      "importance": 1,
+      "why_relevant": "Opiniestuk over taal en taalmodellen, vooral achtergrond.",
+      "also_covered_by": []
+    },
+    {
+      "id": "8e10397625ac3e5c5bbdec1ef62568f1ad18e7d33c60f9068925c1e14a0f92db",
+      "title": "Bedrijven betalen voor ongebruikte AI-rekenkracht",
+      "summary": "Veel bedrijven betalen voor AI-capaciteit die ze niet benutten. Bij de volgende verlenging van die contracten kunnen IT-leiders heroverwegen waar AI draait en op welke processoren. Dat kan de verdeling van AI-infrastructuur veranderen.",
+      "url": "https://venturebeat.com/infrastructure/companies-are-paying-for-ai-compute-they-dont-use-their-next-capacity-renewal-could-change-where-ai-runs",
+      "source_name": "VentureBeat AI",
+      "source_type": "rss",
+      "published": "2026-12-01T19:37:48+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven"
+      ],
+      "importance": 1,
+      "why_relevant": "Randnieuws over bedrijfsinfrastructuur, beperkt van belang voor bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "0d7d2ed84f91dc41f3362493e163b59c29239b75beb7385431387e5f3c2a4d07",
+      "title": "AT Protocol krijgt Spaces voor privé en gedeelde data",
+      "summary": "Het protocol achter Bluesky introduceert Spaces in openbare bèta. Daarmee kan data binnen een groep worden gedeeld in plaats van met het hele internet. Het is vooral een bouwplatform voor ontwikkelaars.",
+      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-01T20:48:54+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 1,
+      "why_relevant": "Randnieuws over open sociale platforms, weinig directe impact op AI in bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "d55d33eb3a8140974d12253209fbc1fa36825ac9e7e09e2e35668a2bc58112c8",
+      "title": "ty 1.0: snelle Python-typechecker is productierijp",
+      "summary": "Astral heeft versie 1.0 uitgebracht van ty, een snelle typechecker voor Python. Bij OpenAI is het inmiddels de standaard, met een mediane versnelling van 24 keer en 73 procent minder geheugengebruik.",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-01T21:53:09+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 1,
+      "why_relevant": "Alleen interessant als je zelf Python-code onderhoudt.",
+      "also_covered_by": []
+    }
+  ]
+}
