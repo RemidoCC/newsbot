@@ -1,0 +1,598 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T04:31:41+00:00",
+  "stats": {
+    "batches": 2,
+    "onleesbaar": 0,
+    "objecten": 70,
+    "schema_fout": 0,
+    "onbekend_id": 0,
+    "gedropt": 39,
+    "geldig": 31,
+    "ai": 27,
+    "bieb": 4
+  },
+  "sources": [
+    "Ars Technica AI",
+    "Bibliotheekblad",
+    "Computable",
+    "ECP | Platform voor de InformatieSamenleving",
+    "Hugging Face",
+    "Infodocket",
+    "Kennisnet",
+    "MIT Technology Review — AI",
+    "OpenAI",
+    "Simon Willison",
+    "TLDR AI",
+    "The Verge AI",
+    "Tweakers",
+    "VentureBeat AI"
+  ],
+  "items": [
+    {
+      "id": "db76600ecff19f39ab59758781be0470bb6f1b203ea12696f68c1eb32e87134c",
+      "title": "Verenigde Staten zetten EU onder druk om Europese cloudwet te stoppen",
+      "summary": "De Amerikaanse regering wil dat de EU de Cloud and AI Development Act (Cada) laat vallen en geeft diplomaten tot 19 december om verzet te organiseren. Europarlementariër Reinier van Lanschot, hoofdonderhandelaar van het Parlement, noemt dit politieke druk en benadrukt Europese digitale onafhankelijkheid. De wet maakt deel uit van een breder pakket om die onafhankelijkheid te vergroten.",
+      "url": "https://www.computable.nl/2026/12/02/vs-openen-aanval-op-europese-cloudwet/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-02T13:00:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving"
+      ],
+      "importance": 4,
+      "why_relevant": "Bepaalt welke cloud- en AI-diensten Europese publieke instellingen, ook bibliotheken, straks kunnen gebruiken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "3bd2ef74fe6a57875e63350e27207f821cb597a1729d4d994383b98bab127d07",
+      "title": "Google dicht recordaantal van 229 lekken in Chrome, waarvan 21 kritiek",
+      "summary": "Google heeft in één update 229 beveiligingslekken in Chrome gedicht, waarvan 21 als kritiek zijn geclassificeerd. Beide aantallen zijn een record. Het merendeel van de lekken is gevonden door onderzoekers van Anthropic, wat laat zien hoe AI wordt ingezet bij het opsporen van softwarefouten.",
+      "url": "https://tweakers.net/nieuws/255184/google-dicht-recordaantal-van-229-lekken-in-chrome-waarvan-21-kritiek.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-02T14:02:59+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "onderzoek",
+        "ethiek-en-risico"
+      ],
+      "importance": 4,
+      "why_relevant": "Toont dat AI beveiligingsonderzoek versnelt; update de browsers op bibliotheekcomputers.",
+      "also_covered_by": []
+    },
+    {
+      "id": "b4c852f04f6c972fe1e34d4eda53e3542dda7c77b6fae08949c0c5b3caf3f282",
+      "title": "Icecat daagt OpenAI voor de rechter in eerste Nederlandse scrapingzaak",
+      "summary": "Het Nederlandse bedrijf Icecat, dat productinformatie verkoopt, klaagt OpenAI aan voor het scrapen van zijn database en auteursrechtinbreuk. Voor zover bekend is dit de eerste keer dat een Nederlands bedrijf dit doet. Icecat eist onder meer 155 miljoen euro.",
+      "url": "https://tweakers.net/nieuws/255186/icecat-sleept-openai-voor-de-rechter-in-eerste-nederlandse-scrapingzaak.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-02T14:49:13+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico"
+      ],
+      "importance": 4,
+      "why_relevant": "Kan bepalend worden voor auteursrecht en databankrecht bij AI-training in Nederland.",
+      "also_covered_by": []
+    },
+    {
+      "id": "02aec8b53abe4b2322f6e84cf3beb16ab4a8484d81fea958fd4b652c70698d3b",
+      "title": "Dots nu wereldwijd beschikbaar voor ChatGPT Plus",
+      "summary": "OpenAI maakt dots beschikbaar voor ChatGPT Plus-gebruikers wereldwijd. Het is een proactieve assistent die dagelijkse taken uitvoert en over apps heen werkt, thuis en op het werk. Daarmee komt deze functie bij veel meer gewone gebruikers.",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source_name": "OpenAI",
+      "source_type": "rss",
+      "published": "2026-12-02T00:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Bezoekers kunnen hier vragen over krijgen, dus goed om te kennen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "0c1b9acb4dad09e0b6fbcd53721d8938c089e6ffeaef9309486e20e166cbb3a6",
+      "title": "Onbekende partij biedt 10 miljoen dollar voor chatdata van Character.AI-gebruikers",
+      "summary": "Een anonieme bieder wil via een tussenpartij 10 miljoen dollar betalen voor de gebruikersdata van Character.AI. Het bedrijf vroeg in oktober faillissement aan en heeft blijkbaar geen koper gevonden. De data van 21 miljoen Amerikaanse accounts blijkt wel interessant.",
+      "url": "https://tweakers.net/nieuws/255166/onbekende-partij-biedt-10-miljoen-dollar-voor-chatdata-character-punt-ai-gebruikers.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-02T10:13:43+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Illustreert privacyrisico's van chatbots; handig voor voorlichting over delen van persoonlijke gegevens.",
+      "also_covered_by": []
+    },
+    {
+      "id": "9346b5187552872ddb4822cfe5faf46f3e4095d191402f0f86c20c76fdb59cd2",
+      "title": "Amazon lanceert Ergo, een open-weight model voor code en professioneel werk",
+      "summary": "Amazon presenteert Ergo, een nieuw open-weight taalmodel voor programmeren en professionele taken. Het is de eerste grote AI-release sinds Peter DeSantis bijna een jaar geleden de AI-tak overnam. Daarbij komt een gespecialiseerde Trainium-chip die modellen sneller antwoorden laat genereren.",
+      "url": "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/r0ivigl9xpxdo4s7r984jabnxw8vegj1oajxjnd8.html",
+      "source_name": "TLDR AI",
+      "source_type": "newsletter",
+      "published": "2026-12-02T11:53:41+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "open-source",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Een nieuw open-weight model vergroot de keuze voor zelf te draaien AI-diensten.",
+      "also_covered_by": [
+        "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/ly3mbx5cqdraymqqihj54r6ry5rj2n5zfja1s89a.html"
+      ]
+    },
+    {
+      "id": "193a1d20cd8131ff707ba87c6c3f45a6cdd0e39c22f39ba6c0856a4ab59192a5",
+      "title": "Google lanceert Gemini 4 Live: een snellere spraakmodel dat zelf het woord kan nemen",
+      "summary": "Google brengt Gemini 4 Live uit, een spraakmodel dat volgens het bedrijf drie keer sneller reageert dan de vorige generatie. Ontwikkelaars krijgen ook proactieve video, waarbij de AI een live camerabeeld of scherm volgt en meldt wat er verandert. Aira, een dienst voor blinden en slechtzienden, test dit om omgevingen te beschrijven.",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-02T14:01:43-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "tools"
+      ],
+      "importance": 3,
+      "why_relevant": "Spraak-AI met toegankelijkheidstoepassingen kan relevant zijn voor visueel beperkte bibliotheekgebruikers.",
+      "also_covered_by": [
+        "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x"
+      ]
+    },
+    {
+      "id": "f3c88a50415f40bb1864d8709436839590a4d21de627aa1187575b451b76603b",
+      "title": "Amazon lanceert Ergo, zijn eerste open-weightsmodel",
+      "summary": "Amazon brengt Ergo uit, een model met 1,1 biljoen parameters voor code en AI-agenten. De gewichten staan op Hugging Face en gebruik via Bedrock kost 1 dollar per miljoen invoertokens en 3 dollar per miljoen uitvoertokens. Nvidia kondigde dezelfde dag Nemotron 4 aan, een open modelfamilie voor agenten.",
+      "url": "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/lzqesalk9kjkjnd7ji0t0j9o3v9p6hbm59jbk6g7.html",
+      "source_name": "TLDR AI",
+      "source_type": "newsletter",
+      "published": "2026-12-02T15:00:26+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "open-source",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Open modellen van grote spelers vergroten de keuze buiten gesloten aanbieders.",
+      "also_covered_by": []
+    },
+    {
+      "id": "66a06c37ae9835a37a1cf0d42c69ebefbb64d5996cfbd16d7e9f1c7133f6642d",
+      "title": "Google presenteert Gemini 4 Live en Gemini 4 Live Translate",
+      "summary": "Google brengt nieuwe audiomodellen uit die Gemini 3.8 Live en 3.5 Live Translate vervangen, ook in de aankomende slimme bril. Gemini 4 Live is ruim drie keer sneller en reageert na 0,39 seconde. Het is beschikbaar in de Gemini-app en Antigravity.",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-02T19:21:36+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "tools"
+      ],
+      "importance": 3,
+      "why_relevant": "Snelle live-vertaling en spraakassistentie kunnen de dienstverlening aan bezoekers raken.",
+      "also_covered_by": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      ]
+    },
+    {
+      "id": "ad61a494443379fb921469563e2c97b6f71b0b981f0aeaa80b3302d4031bcce5",
+      "title": "Urban Libraries Council publiceert Library Insights Report 2026",
+      "summary": "De Urban Libraries Council baseert het rapport op 2025-data van 126 bibliotheken, met samen bijna 248 miljoen bezoeken. Fysiek bezoek en vraag naar vergaderruimte groeien, digitaal gebruik stijgt verder en de financiering houdt geen gelijke tel met de inflatie. Veel bibliotheken experimenteren met AI en richten hun ruimtes opnieuw in.",
+      "url": "https://www.infodocket.com/2026/12/02/urban-libraries-council-ulc-releases-2026-library-insights-report/",
+      "source_name": "Infodocket",
+      "source_type": "rss",
+      "published": "2026-12-02T20:32:32+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "onderzoek"
+      ],
+      "importance": 3,
+      "why_relevant": "Biedt benchmarkcijfers en inzicht in hoe andere bibliotheken met AI omgaan.",
+      "also_covered_by": []
+    },
+    {
+      "id": "02ae01c4d4fb601d1150f4bf8a7cf93eba8c884660395afa92fcbf910a69e653",
+      "title": "NSA wijst op AI-ontdekkingen in waarschuwing over encryptie",
+      "summary": "De Amerikaanse NSA roept beheerders en leveranciers van nationale veiligheidssystemen op om sneller over te stappen op post-quantumcryptografie. Een cryptograaf stelt dat de dreiging mogelijk niet eens quantumcomputers nodig heeft, omdat AI zelf zwakke plekken in encryptie kan vinden.",
+      "url": "https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers",
+      "source_name": "VentureBeat AI",
+      "source_type": "rss",
+      "published": "2026-12-03T00:25:23+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 3,
+      "why_relevant": "Raakt de veiligheid van gebruikersdata en systemen waar bibliotheken op vertrouwen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "5bd1befd09e03063d77ca0e1ad7f19077b0e3f78c3957ff50d7bbaa9b7ad3cc4",
+      "title": "Techbedrijven steunen snellere overstap naar post-quantumcryptografie",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI en Oracle ondersteunen in een gezamenlijke verklaring de Amerikaanse oproep om de NIST-standaarden voor post-quantumcryptografie sneller in te voeren. Het gaat om toekomstbestendige beveiliging van data en communicatie.",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "source_name": "OpenAI",
+      "source_type": "rss",
+      "published": "2026-12-02T08:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Raakt de lange-termijnbeveiliging van data die bibliotheken beheren.",
+      "also_covered_by": []
+    },
+    {
+      "id": "274de94e14be595fe79d679b70971da7cb1e13a4c673e9300d9b3b83716aacc9",
+      "title": "Verandering komt van binnenuit: naar een overheid die anders samenwerkt",
+      "summary": "ECP en het ministerie van BZK laten in een reeks veranderverhalen zien hoe professionals werken aan de Nederlandse Digitaliseringsstrategie. In dit verhaal vertellen twee beleidsmedewerkers hoe dienstverlening meer vanuit de behoefte van burgers moet worden georganiseerd, als één overheid.",
+      "url": "https://ecp.nl/verandering-komt-van-binnenuit/",
+      "source_name": "ECP | Platform voor de InformatieSamenleving",
+      "source_type": "rss",
+      "published": "2026-12-02T09:44:02+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "digitale-inclusie"
+      ],
+      "importance": 2,
+      "why_relevant": "Bibliotheken helpen burgers met overheidsdienstverlening, dus deze beleidsrichting raakt hun werk.",
+      "also_covered_by": []
+    },
+    {
+      "id": "6fc55efcd576e1c72bfeb0b9645ddc0e25a0839e22837503e4037b2bde718bac",
+      "title": "Kort: boost voor Europese AI-startups en een Europees compliance-platform",
+      "summary": "Het Nederlandse Aptly en het Belgisch-Nederlandse FizzyLemon halen samen 1,1 miljoen euro op voor hun AI-platforms. Aptly valideert de veiligheid van autonome voertuigen, FizzyLemon biedt gepersonaliseerd leren met AI-avatars. Verder lanceert Euraika een Europees alternatief voor Vanta en Drata en daalt de vraag naar it-personeel.",
+      "url": "https://www.computable.nl/2026/12/02/kort-boost-voor-europese-ai-startups-eu-krijgt-compliance-platform-en-meer/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-02T11:05:40+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "bedrijven",
+        "subsidie-of-financiering",
+        "arbeidsmarkt"
+      ],
+      "importance": 2,
+      "why_relevant": "Geeft een beeld van de Europese AI-sector en de it-arbeidsmarkt.",
+      "also_covered_by": []
+    },
+    {
+      "id": "874579d1a22b35dd6177a25d495c31dbebea831b5c1f385a9fba27dbb5a50807",
+      "title": "Nvidia-topman erkent dat chips naar China zijn gesmokkeld",
+      "summary": "Jensen Huang gaf voor het eerst toe dat Nvidia-chips illegaal in China terecht zijn gekomen, nadat hij dat eerder afdeed. Dat vergroot de druk op open AI-ontwikkeling door een nieuwe regel van het Amerikaanse ministerie van Handel. Het wijst ook op de kwetsbaarheid van de AI-toeleveringsketen rond Taiwan.",
+      "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "source_name": "MIT Technology Review — AI",
+      "source_type": "rss",
+      "published": "2026-12-02T13:10:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Geopolitiek rond chips bepaalt mede welke AI-modellen straks beschikbaar blijven.",
+      "also_covered_by": []
+    },
+    {
+      "id": "f8351ad989f79c23aee0703b27db96c981552413337e29f0f99f90183bad609f",
+      "title": "Canva opent MCP-server en API voor alle ontwikkelaars",
+      "summary": "Canva stelt zijn MCP-server, REST API en CLI zonder wachtlijst open voor alle ontwikkelaars. Zo kunnen Claude, ChatGPT en Gemini context doorgeven aan Canva's ontwerpmodellen. Het bedrijf gokt erop dat ontwerpsmaak het wint van algemene AI.",
+      "url": "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/yfmxw949luv9y6c0r4q90xc57ria9pjvckpjspe8.html",
+      "source_name": "TLDR AI",
+      "source_type": "newsletter",
+      "published": "2026-12-02T13:31:03+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Ontwerptools koppelen aan chatassistenten kan helpen bij het maken van voorlichtingsmateriaal.",
+      "also_covered_by": []
+    },
+    {
+      "id": "79d26d2b91c3eabe3b3de6d06084a9dae94415f38e5e6a8f9511e479acba02b2",
+      "title": "AWS Greenlight beperkt wat AI-agenten mogen doen",
+      "summary": "AWS test Greenlight in publieke preview, een dienst die beleidsregels en geautomatiseerd redeneren combineert om AI-agenten te begrenzen. Agenten kunnen zelfstandig taken uitvoeren terwijl gevoelige data en transacties afgeschermd blijven. De nieuwsbrief meldt ook dat CISA AI-ondersteunde aanvallen op overheid en infrastructuur ziet.",
+      "url": "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/9rfhomuvbqr68o5a2yghkadqyeifz7czlobejkhk.html",
+      "source_name": "TLDR AI",
+      "source_type": "newsletter",
+      "published": "2026-12-02T13:49:02+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Laat zien hoe controle op AI-agenten praktisch wordt ingericht.",
+      "also_covered_by": []
+    },
+    {
+      "id": "8d911eb36001a8ea18e116eab202ccc80e9e16c00bb42904388bfb67c822038a",
+      "title": "EVA-Bench wordt meertalig: wat Engelse scores verhullen",
+      "summary": "ServiceNow AI breidt de EVA-benchmark uit naar meerdere talen. Het blogbericht benadrukt dat scores in het Engels weinig zeggen over prestaties in andere talen. Verdere details ontbreken in de bron.",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source_name": "Hugging Face",
+      "source_type": "rss",
+      "published": "2026-12-02T15:06:47+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "modellen"
+      ],
+      "importance": 2,
+      "why_relevant": "Prestaties in het Nederlands blijven vaak achter; let op bij keuze van tools.",
+      "also_covered_by": []
+    },
+    {
+      "id": "b63be8ae138dbd99f726b2adb8ca8c2a01966b090888b4fb02fe5f3afb6aca2d",
+      "title": "MolmoWeb 2: open visuele webagenten met reinforcement learning",
+      "summary": "Het Allen Institute for AI presenteert MolmoWeb 2, een open model dat webpagina's visueel begrijpt en bedient. Het is verbeterd met reinforcement learning. De bron bevat verder weinig detail.",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source_name": "Hugging Face",
+      "source_type": "rss",
+      "published": "2026-12-02T15:59:23+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "open-source"
+      ],
+      "importance": 2,
+      "why_relevant": "Open webagenten laten zien waar geautomatiseerd zoeken en invullen naartoe gaat.",
+      "also_covered_by": []
+    },
+    {
+      "id": "911d0d7a5f8e5bf7c43e7d2249aaefb178c007863ef39265f58d1bc57b817c51",
+      "title": "Google Meet toont voortaan een 'Capturing'-label als een gesprek wordt opgenomen",
+      "summary": "Google voegt in Meet één samengevoegd label toe dat laat zien wanneer opname, transcriptie of AI-notities actief zijn. Eerder verschenen daarvoor losse labels. Deelnemers kunnen via het label zien wat er precies wordt vastgelegd.",
+      "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-02T17:02:39-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Meer transparantie over AI-notulen bij online bijeenkomsten en workshops die bibliotheken organiseren.",
+      "also_covered_by": []
+    },
+    {
+      "id": "b29cd02dde08de0185ebe86362fc84a82688c9b09094687ddda67ea37241ce12",
+      "title": "OpenAI onderzoekt de vraag naar frontier-intelligentie",
+      "summary": "OpenAI Economic Research kijkt naar de groei van zakelijk gebruik van geavanceerde redeneermodellen. Het onderzoek laat zien hoe het gebruik verschilt per functie en capaciteit. Het is een bedrijfsbron, dus de cijfers zijn niet onafhankelijk getoetst.",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source_name": "OpenAI",
+      "source_type": "rss",
+      "published": "2026-12-02T20:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Geeft een beeld van hoe organisaties AI-modellen inzetten, al is de bron partijdig.",
+      "also_covered_by": []
+    },
+    {
+      "id": "675c26ded30521bf3dd332812c6444902b1b97d29dbd02f4a25ddb28505675da",
+      "title": "Datasette Charts: automatische grafieken bij je data",
+      "summary": "Simon Willison presenteert Datasette Charts, een nieuwe plugin voor Datasette die zelf grafieken voorstelt op basis van de vorm van je data. In een video verkent hij waarnemingen van bruine pelikanen met kaarten, lijn- en staafdiagrammen en kalenderheatmaps. Handig voor wie open data snel visueel wil verkennen.",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-02T23:59:03+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 2,
+      "why_relevant": "Handig voor visualiseren van open data en collectiegegevens zonder programmeerwerk.",
+      "also_covered_by": []
+    },
+    {
+      "id": "62e8e92eeec2c78afa97ca4faae7d17364d5c795b40764c61b06dd40a65d331e",
+      "title": "Grote CSV-bestanden importeren in Datasette",
+      "summary": "Simon Willison start een adventskalender met video's over Datasette. De eerste laat zien hoe je met Datasette 1.0a46 CSV- of TSV-bestanden van elke omvang in de browser importeert, in batches. Hij laadt 26.000 rijen in enkele seconden en laat daarna facetten en kolomselectie zien.",
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-01T23:59:01+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 1,
+      "why_relevant": "Praktische tool om open data en collectiebestanden snel te laden en verkennen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "1e64b36b869d8d72f4a236f7fb42e5a23aafe91926bf8e687db3eee8e069fa2d",
+      "title": "OpenAI en Salesforce breiden samenwerking uit",
+      "summary": "OpenAI en Salesforce brengen via een vernieuwde plug-in workflows voor verkoop, marketing en revenue operations naar ChatGPT en dots. Het is een uitbreiding van een bestaand partnerschap.",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source_name": "OpenAI",
+      "source_type": "rss",
+      "published": "2026-12-02T01:05:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "tools"
+      ],
+      "importance": 1,
+      "why_relevant": "Vooral zakelijk nieuws, weinig directe gevolgen voor bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "697b1aaee633703fb199bb72f47ad1c407fe9aa4bb93e0a6c909bcd9b72126b5",
+      "title": "Online rondetafel: terugblik op AI en klimaattech, vooruitblik op 2027",
+      "summary": "MIT Technology Review organiseert op 10 december 2026 een livegesprek over de belangrijkste verhalen van het jaar in AI en klimaattechnologie. Redacteuren blikken ook vooruit op 2027. Het gesprek begint om 17:30 GMT.",
+      "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "source_name": "MIT Technology Review — AI",
+      "source_type": "rss",
+      "published": "2026-12-02T10:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "evenement"
+      ],
+      "importance": 1,
+      "why_relevant": "Gratis jaaroverzicht van AI-ontwikkelingen, mogelijk handig als bron voor eigen voorlichting.",
+      "also_covered_by": []
+    },
+    {
+      "id": "2cfb4c616b79a1d3c7e9f92f10a8c3fcf7e4fdcb09e7108d74e8c8473e9ad53b",
+      "title": "Het Normenkader IBP bij Lucas Onderwijs: in één jaar naar volwassenheidsniveau 3",
+      "summary": "Lucas Onderwijs bereikte in één jaar volwassenheidsniveau 3 van het Normenkader voor informatiebeveiliging en privacy. Het vastleggen van de werkwijze gaf inzicht in knelpunten en verbeterkansen. Wat eerst als last voelde, bleek veel meerwaarde te bieden.",
+      "url": "https://www.kennisnet.nl/informatiebeveiliging-en-privacy/het-normenkader-ibp-bij-lucas-onderwijs-in-een-jaar-naar-volwassenheidsniveau-3/",
+      "source_name": "Kennisnet",
+      "source_type": "rss",
+      "published": "2026-12-02T10:04:45+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "onderwijs",
+        "ethiek-en-risico"
+      ],
+      "importance": 1,
+      "why_relevant": "Praktijkvoorbeeld van privacy- en informatiebeveiliging die ook bibliotheken kunnen toepassen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "e079fb74be40e0bb9d0f6ede33d4444f7341c8b92bb2a63e910027e952b6963f",
+      "title": "Bibliotheek Landgraaf-Beekdaelen verwelkomt nieuwe directeur",
+      "summary": "Benoît Mater wordt per 1 maart 2027 directeur van Bibliotheek Landgraaf-Beekdaelen en volgt interim-directeur Fred Geelen op. Ze komt uit de cultuursector en werkte onder meer bij Het Romeins Museum in Heerlen. Ze heeft ervaring met verandermanagement en samenwerking met gemeenten.",
+      "url": "https://bibliotheekblad.nl/bibliotheek-landgraaf-beekdaelen-verwelkomt-nieuwe-directeur/",
+      "source_name": "Bibliotheekblad",
+      "source_type": "rss",
+      "published": "2026-12-02T10:31:17+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 1,
+      "why_relevant": "Personeelsnieuws uit de Nederlandse bibliotheeksector, zonder directe link met AI.",
+      "also_covered_by": []
+    },
+    {
+      "id": "4ec4e71d7aadc6efbc937476c9898f9fa7d2ed76803e5be578d0002f4fffd0aa",
+      "title": "Spoelstra Spreekt: Superintelligent",
+      "summary": "In deze column kijkt Computable met een knipoog naar Trumps wens om 'AI' voortaan 'superintelligence' te noemen. De schrijver vindt hernoemen meestal een teken van een imagoprobleem en de nieuwe naam geen verbetering. Het is een opiniestuk, geen nieuwsbericht.",
+      "url": "https://www.computable.nl/2026/12/02/spoelstra-spreekt-superintelligent/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-02T12:00:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "ethiek-en-risico"
+      ],
+      "importance": 1,
+      "why_relevant": "Luchtige blik op AI-hype en terminologie, handig als gespreksstof.",
+      "also_covered_by": []
+    },
+    {
+      "id": "2c245eb5146e3e6e0ae45a80d08136d8eaafd267ee95a4e60c75c7f37a6d9caa",
+      "title": "Robotaxi's van Motional nu te bestellen via Uber in Las Vegas",
+      "summary": "Uber biedt in Las Vegas voortaan ook volledig zelfrijdende Hyundai Ioniq 5's van Motional aan. Ze rijden naast de robotaxi's van Waymo en Zoox. Las Vegas groeit zo uit tot een proefgebied voor autonoom vervoer.",
+      "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-02T13:00:22+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "tools"
+      ],
+      "importance": 1,
+      "why_relevant": "Randnieuws over AI in het dagelijks leven, nuttig als gespreksvoorbeeld.",
+      "also_covered_by": []
+    },
+    {
+      "id": "9fcc5748ec26c1b3bba2513b6625c7eac7243fa156cd87591d912a60cc5ba2b3",
+      "title": "Datasette 1.0a47 uitgebracht met slepen van kolommen",
+      "summary": "De nieuwe alpha van Datasette toont inkomende veel-op-één-relaties op de tabelpagina en laat je kolommen slepen, ook gemengd met relatiekolommen. De volgorde wordt onthouden in de browser. Labels van gerelateerde rijen kun je nu met een sjabloon over meerdere kolommen instellen.",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-02T20:09:05+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 1,
+      "why_relevant": "Randnieuws over een opensourcetool voor het verkennen van data.",
+      "also_covered_by": []
+    },
+    {
+      "id": "bbcb381911298277558934a5cde1eafbf8a96a76ed8afd8c2c10da2f8a1cb838",
+      "title": "Juridisch directeur van Nvidia laat vragen over Jensen Huang en nationale veiligheid open",
+      "summary": "Na het urenlange verhoor van Nvidia-topman Jensen Huang gaf general counsel Tim Teter het Amerikaanse Huis meer antwoorden. Die roepen nieuwe vragen op over de rol van Nvidia in de nationale veiligheid, waaronder Huangs contact met een klant wiens bestuurder van spionage zou worden verdacht.",
+      "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-02T21:27:25-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 1,
+      "why_relevant": "Randnieuws over exportcontrole op AI-chips; weinig directe impact op bibliotheken.",
+      "also_covered_by": [
+        "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress"
+      ]
+    }
+  ]
+}
