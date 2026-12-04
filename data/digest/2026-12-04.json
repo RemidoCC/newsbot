@@ -1,0 +1,848 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T05:43:50+00:00",
+  "stats": {
+    "batches": 3,
+    "onleesbaar": 0,
+    "objecten": 87,
+    "schema_fout": 0,
+    "onbekend_id": 0,
+    "gedropt": 43,
+    "geldig": 44,
+    "ai": 33,
+    "bieb": 11
+  },
+  "sources": [
+    "Ars Technica AI",
+    "Autoriteit Persoonsgegevens",
+    "Bibliotheekblad",
+    "Bits of Freedom",
+    "Computable",
+    "Hacker News",
+    "Hugging Face",
+    "IFLA",
+    "Infodocket",
+    "MIT Technology Review — AI",
+    "NOS Tech",
+    "OpenAI",
+    "Probiblio",
+    "Rijnbrink",
+    "Simon Willison",
+    "TLDR AI",
+    "The Verge AI",
+    "Tweakers",
+    "VentureBeat AI"
+  ],
+  "items": [
+    {
+      "id": "8b9c49075983c0c942dd01487d9e4e42a27f3e2f2cc86c6460f3bd458513c974",
+      "title": "Steeds meer vragen bij Informatiepunt Digitale Overheid, maar toekomst ongewis",
+      "summary": "Het aantal vragen bij de Informatiepunten Digitale Overheid steeg vorig jaar naar 173.000, ruim 40.000 meer dan in 2024. Het budget is verschoven naar het gemeentefonds en gemeenten krijgen vanaf 2028 minder geld, waardoor bezuinigingen dreigen. De VOB vreest versnippering nu IDO's niet vanzelf bij bibliotheken worden ondergebracht.",
+      "url": "https://bibliotheekblad.nl/steeds-meer-vragen-bij-informatiepunt-digitale-overheid-maar-toekomst-ongewis/",
+      "source_name": "Bibliotheekblad",
+      "source_type": "rss",
+      "published": "2026-12-03T11:57:49+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "digitale-inclusie",
+        "subsidie-of-financiering",
+        "bibliotheek"
+      ],
+      "importance": 5,
+      "why_relevant": "Raakt direct de financiering en positie van bibliotheken in digitale hulpverlening.",
+      "also_covered_by": []
+    },
+    {
+      "id": "921cbca6fdea7e115afc49e59b5971753c8c3ba08597e1f965b140103d42a661",
+      "title": "Blog AP: 'Van gluurbril naar hulpbril'",
+      "summary": "Sven Stevenson, AI-directeur bij de Autoriteit Persoonsgegevens, waarschuwt in zijn eerste blog dat AI massasurveillance versnelt, met de AI-camerabril als voorbeeld. Onveilige producten zouden niet op de markt moeten komen. De AP heeft nu weinig middelen om snel in te grijpen, maar strenge eisen in de AI-verordening kunnen dat veranderen.",
+      "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/sven-stevenson/blog-van-gluurbril-naar-hulpbril",
+      "source_name": "Autoriteit Persoonsgegevens",
+      "source_type": "rss",
+      "published": "2026-12-03T12:06:37+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico"
+      ],
+      "importance": 4,
+      "why_relevant": "Toezichthouder over AI-risico's en privacy, relevant voor bibliotheken als vertrouwde publieke ruimte.",
+      "also_covered_by": []
+    },
+    {
+      "id": "598c98fc55121fbecc54feaca90d0dddbe140152d713e49e37c2555818e5ad56",
+      "title": "Voor het eerst gebruikt meer dan de helft van de Nederlanders generatieve AI",
+      "summary": "Volgens het CBS heeft in 2026 meer dan de helft van de Nederlanders van 12 jaar en ouder generatieve AI gebruikt, tegen 41 procent in 2025. Het gebruik is het hoogst bij 18- tot 25-jarigen. De cijfers laten zien dat AI-vaardigheden nu een brede doelgroep raken.",
+      "url": "https://tweakers.net/nieuws/255236/voor-het-eerst-gebruikt-meer-dan-helft-van-nederlanders-generatieve-ai.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-03T15:07:24+01:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "onderzoek",
+        "digitale-geletterdheid"
+      ],
+      "importance": 4,
+      "why_relevant": "Harde cijfers over AI-gebruik in Nederland die de vraag naar AI-geletterdheid in de bibliotheek onderbouwen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "c49cf606bd86dd82b7ca6682fdc8e2e3747c73799617432572202be058140b2e",
+      "title": "NCSC waarschuwt Nederlandse organisaties: versleutelde bestanden zijn straks te kraken",
+      "summary": "Het NCSC waarschuwt dat kwantumcomputers huidige versleuteling in de toekomst kunnen kraken, na een oproep van de NSA en grote techbedrijven als Google, Apple en OpenAI. Organisaties moeten in kaart brengen wat ze versleutelen en hun encryptie bijwerken of verouderde systemen vervangen.",
+      "url": "https://nos.nl/l/2642112",
+      "source_name": "NOS Tech",
+      "source_type": "rss",
+      "published": "2026-12-03T17:09:14+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico"
+      ],
+      "importance": 4,
+      "why_relevant": "Bibliotheken beheren persoonsgegevens en moeten hun versleuteling tijdig laten controleren.",
+      "also_covered_by": [
+        "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+        "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+        "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+        "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/"
+      ]
+    },
+    {
+      "id": "f4b39c6dd656be8d3ab695ec7efea9ae294b7ce837be2828c8071416691c1221",
+      "title": "Consortium met SURF en TU/e brengt eerste taalmodel Prelude 9B uit",
+      "summary": "Het Europese consortium OpenEuroLLM, met onder meer SURF en de TU Eindhoven, heeft zijn eerste volledige taalmodel Prelude 9B uitgebracht. Het model verschijnt onder een opensourcelicentie en is een stap richting Europese, transparante alternatieven voor Amerikaanse modellen.",
+      "url": "https://tweakers.net/nieuws/255250/consortium-met-surf-en-tu-e-geeft-eerste-taalmodel-prelude-9b-vrij.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-03T20:46:58+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "modellen",
+        "open-source"
+      ],
+      "importance": 4,
+      "why_relevant": "Een open Europees model kan een betrouwbaar alternatief worden voor bibliotheekdiensten.",
+      "also_covered_by": []
+    },
+    {
+      "id": "7436117b7ffcd6b1cf4cbc5207a2d849b07bec52aea2819d86a6bdf2098b75ae",
+      "title": "Burgerschap en democratie voor mensen met beperkte basisvaardigheden: inspiratie uit Denemarken",
+      "summary": "Na een Erasmus+-reis naar Denemarken deelt een adviseur tips om burgerschapsactiviteiten toegankelijk te maken voor mensen met beperkte basisvaardigheden. Een voorbeeld is activiteiten die minder talig zijn, zoals meningen uiten met je lichaam in plaats van in een debat.",
+      "url": "https://www.probiblio.nl/toegankelijk-burgerschap-en-democratie-voor-iedereen-inspiratie-uit-denemarken/",
+      "source_name": "Probiblio",
+      "source_type": "rss",
+      "published": "2026-12-03T08:15:07+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "digitale-inclusie",
+        "bibliotheek",
+        "subsidie-of-financiering"
+      ],
+      "importance": 3,
+      "why_relevant": "Concrete werkvormen voor laagdrempelige programmering voor mensen met beperkte basisvaardigheden.",
+      "also_covered_by": []
+    },
+    {
+      "id": "1b53f89025ab29fc73b3e8ab3c7f5f309362aa9802c772f45977b233ba8cad50",
+      "title": "Ai verdringt webontwikkelaar en tester, vraag naar securityexpert stijgt sterk",
+      "summary": "Het Future of Jobs-rapport van het World Economic Forum verwacht dat het aantal webontwikkelaars tegen 2032 met 22 procent daalt en het aantal softwaretesters met 16 procent. De vraag naar specialisten in beveiliging, procesautomatisering en ai groeit juist sterk. Werkgevers verwachten wereldwijd 217 miljoen nieuwe banen, terwijl er ook veel banen verdwijnen.",
+      "url": "https://www.computable.nl/2026/12/03/ai-verdringt-webontwikkelaar-en-tester-vraag-naar-security-expert-explodeert/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-03T09:58:28+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "arbeidsmarkt",
+        "onderzoek"
+      ],
+      "importance": 3,
+      "why_relevant": "Geeft houvast voor het adviseren van bezoekers over bijscholing en de veranderende arbeidsmarkt.",
+      "also_covered_by": []
+    },
+    {
+      "id": "c220dc6c723fd6a5a040e716bb793413d30264f8e5b43d00276ea066adaaeaa4",
+      "title": "Ook gemeente Amsterdam onderzoekt verbod op gluurbrillen",
+      "summary": "Na een inspraakmoment van Bits of Freedom laat Amsterdam onderzoeken of gluurbrillen verboden kunnen worden in overheidsgebouwen en de openbare ruimte via de APV. Utrecht ging al eerder die kant op. Dat kan ook gevolgen hebben voor publieke gebouwen zoals bibliotheken.",
+      "url": "https://www.bitsoffreedom.nl/2026/12/03/ook-gemeente-amsterdam-start-onderzoek-naar-verbod-op-gluurbrillen/",
+      "source_name": "Bits of Freedom",
+      "source_type": "rss",
+      "published": "2026-12-03T10:16:42+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Een verbod op slimme brillen kan het huisreglement van bibliotheken raken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "eef732c85c673c698541e0a295dd41e8a628785d544ef27020bea75d61b967e8",
+      "title": "Icecat daagt OpenAI voor de rechter om scraping, en ander kort nieuws",
+      "summary": "Het Nieuwegeinse Icecat eist 155 miljoen euro van OpenAI voor vermeend onrechtmatig scrapen van zijn productdatabase om ChatGPT te trainen. Het bedrijf wil ook dat de data uit de taalmodellen wordt verwijderd. Het overzicht meldt daarnaast cyberincidenten bij Nederlandse organisaties en een investering van 7,5 miljoen euro in InSpace.",
+      "url": "https://www.computable.nl/2026/12/03/kort-icecat-sleept-openai-voor-de-rechter-ruim-7-miljoen-voor-inspace-en-meer/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-03T11:00:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Zo’n zaak over trainingsdata kan gevolgen hebben voor het gebruik van gegevens en auteursrecht.",
+      "also_covered_by": []
+    },
+    {
+      "id": "88c276f155d9be605a268adc28cdb4b10f5e71c261b424b00a0376c466174485",
+      "title": "Techreuzen en NSA slaan alarm: versleutelde berichten straks niet meer veilig",
+      "summary": "De NSA waarschuwt dat huidige versleuteling op termijn gekraakt kan worden, omdat grote AI-bedrijven wiskundige doorbraken kunnen realiseren. Overheden en bedrijven moeten sneller overstappen op nieuwe vormen van versleuteling. Google, Apple en OpenAI erkennen de risico's.",
+      "url": "https://nos.nl/l/2642070",
+      "source_name": "NOS Tech",
+      "source_type": "rss",
+      "published": "2026-12-03T11:29:09+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "ethiek-en-risico",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 3,
+      "why_relevant": "Raakt de veiligheid van communicatie en data, ook die van bibliotheekleden.",
+      "also_covered_by": [
+        "https://tweakers.net/nieuws/255232/nsa-cisa-ncsc-en-techreuzen-roepen-op-tot-overstap-naar-postquantumencryptie.html",
+        "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
+      ]
+    },
+    {
+      "id": "945434b71ed25cba06492454c20a04a83fa5c70b13ea6b04e232aaa014112c2d",
+      "title": "Hoe OpenAI alignment meet",
+      "summary": "OpenAI beschrijft hoe het alignment van modellen meet: met statische evaluaties, monitoring tijdens training en gebruik, en adversariële audits. Per methode wordt uitgelegd wat ze kan laten zien en waar de grenzen liggen.",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source_name": "OpenAI",
+      "source_type": "rss",
+      "published": "2026-12-03T12:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Geeft inzicht in hoe betrouwbaarheid van AI-modellen wordt getoetst.",
+      "also_covered_by": []
+    },
+    {
+      "id": "c54c7c5dd03e552a4867acbcc744cd791c8b4b2722c9b99865e9543e7e3c7803",
+      "title": "Gemini 4 Live, 1,2 miljard voor Jeff Deans startup en MCP-bestandssystemen",
+      "summary": "Google lanceert Gemini 4 Live, een spraakmodel dat in 0,39 seconden begint te antwoorden, plus een variant voor live vertaling. Jeff Deans nieuwe startup Discovery Loop haalde een seed-ronde van 1,2 miljard dollar op om AI experimenten te laten uitvoeren.",
+      "url": "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/rahu6rjvo92px0jaw2580daxttue1zrvlqpzu4wc.html",
+      "source_name": "TLDR AI",
+      "source_type": "newsletter",
+      "published": "2026-12-03T14:57:20+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Live vertaling en spraak-AI kunnen toegankelijkheid en dienstverlening in bibliotheken beïnvloeden.",
+      "also_covered_by": []
+    },
+    {
+      "id": "45bad34e15d3dbf05c4ac5790f0bbea7d50a109ff9dd75dcd9620075e610024c",
+      "title": "AWS is meer dan ooit een securitybedrijf",
+      "summary": "Tijdens de openingskeynote van re:Invent legde AWS de nadruk op het vertrouwen in, de kosten van en de beveiliging van ai-agenten. Het bedrijf presenteerde een raamwerk genaamd 'trust in depth' en de dienst Greenlight, die met wiskundige logica controleert of agenten zich aan regels houden. Daarnaast kondigde AWS nieuwe generaties Graviton- en Trainium-chips aan.",
+      "url": "https://www.computable.nl/2026/12/03/aws-is-meer-dan-ooit-een-securitybedrijf/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-03T15:30:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "tools",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Laat zien welke waarborgen bij ai-agenten gangbaar worden, nuttig bij het kiezen van diensten.",
+      "also_covered_by": []
+    },
+    {
+      "id": "175295f7a27d7089d097130b5747136e9aa2d1d2e8167697405201ff16a1ff4d",
+      "title": "Negen kernmomenten uit de hoorzitting van Jensen Huang",
+      "summary": "De Nvidia-ceo werd drie uur lang gehoord door de Senate Banking Committee over nationale veiligheid en het smokkelen van AI-chips naar China. Ook zijn relatie met een vermeende Chinese spion kwam aan bod. Senatoren dreigden met vervolging bij liegen en riepen op tot aftreden.",
+      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-03T16:47:18-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 3,
+      "why_relevant": "Geeft inzicht in de politieke druk rond AI-chips en de grootste AI-hardwareleverancier.",
+      "also_covered_by": [
+        "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+        "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+        "https://tweakers.net/nieuws/255214/nvidia-hoofdjurist-alice-huang-vroeg-nvidia-ceo-om-baan-bij-zijn-bedrijf.html"
+      ]
+    },
+    {
+      "id": "537670110bc9aa2ce3c08ee91784276b72fe9c986e12c77098ad76e73cc7b8b3",
+      "title": "De cryptografiecrisis van 2026: wat speelt er en wat kun je doen?",
+      "summary": "Na geruchten op sociale media dat ai de encryptie van online bankieren had gekraakt, riepen Amerikaanse veiligheidsdiensten op tot een vernieuwing van de digitale infrastructuur. Aanleiding waren nieuwe wiskundige ontdekkingen die ai-laboratoria privé meldden. Het artikel zet uiteen wat er werkelijk aan de hand is en welke maatregelen organisaties kunnen nemen.",
+      "url": "https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it",
+      "source_name": "VentureBeat AI",
+      "source_type": "rss",
+      "published": "2026-12-03T17:05:19+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Raakt aan de veiligheid van bibliotheekgegevens en helpt gebruikers om geruchten te duiden.",
+      "also_covered_by": []
+    },
+    {
+      "id": "2987443d90fda661b4fb6f58ea8daf3d9680b609f1087d8f772c78dad379d18e",
+      "title": "Wat vragen mensen aan ChatGPT? Onderzoekers analyseren miljoenen gesprekken",
+      "summary": "Onderzoekers van Rutgers analyseerden een jaar aan ChatGPT-gesprekken van bijna 74.000 deelnemers. Ruim een op de vijf gesprekken ging over gezondheid, inclusief emotionele steun. Bij vragen over politiek en recht betwistten gebruikers de antwoorden slechts in 1,6 procent van de gesprekken. De deelnemers vormen geen representatieve groep.",
+      "url": "https://www.infodocket.com/2026/12/03/what-are-people-asking-chatgpt-researchers-examine-millions-of-conversations-state-of-prompt-report/",
+      "source_name": "Infodocket",
+      "source_type": "rss",
+      "published": "2026-12-03T18:57:24+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Laat zien waar bezoekers AI voor gebruiken en waar mediawijsheid nodig is.",
+      "also_covered_by": []
+    },
+    {
+      "id": "4e6bc188578fe7f2df9ceca3325136cdc9e71fd8c176e9c485d67b35dbbc74c7",
+      "title": "MiniMax M4: nieuw topmodel voor niet-Nvidia-chips, open weights volgen later",
+      "summary": "Het Chinese bedrijf MiniMax heeft M4 gepresenteerd, een groot taalmodel dat is geoptimaliseerd voor chips die niet van Nvidia zijn. Het model is voorlopig alleen beschikbaar via de betaalde API en abonnementen voor codeerhulp. Open weights zijn toegezegd, maar nog niet uitgebracht.",
+      "url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come",
+      "source_name": "VentureBeat AI",
+      "source_type": "rss",
+      "published": "2026-12-03T19:49:35+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "open-source",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Toont dat krachtige open modellen minder afhankelijk worden van Nvidia en Amerikaanse aanbieders.",
+      "also_covered_by": []
+    },
+    {
+      "id": "cd3cca152b314f77a6fa02949cc9dfd94e7e9e3d9a0cdd37ed9c5fc7a761b7b5",
+      "title": "Amazon scherpt veiligheidsregels aan na AI-speelgoed dat kinderen over messen en seks vertelt",
+      "summary": "Amazon eist voortaan een extra goedkeuring voor AI-speelgoed voor kinderen onder de 14. Verkopers moeten aantonen dat het speelgoed voldoet aan privacywetgeving en kindveilige filters, ouderlijk toezicht en dataverwijdering heeft. Aanleiding waren onderzoeken waarin dit speelgoed gevaarlijke of seksueel getinte informatie gaf.",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-03T21:38:30+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 3,
+      "why_relevant": "Relevant voor voorlichting aan ouders en kinderen over AI-speelgoed en mediawijsheid.",
+      "also_covered_by": []
+    },
+    {
+      "id": "5eca8860eaebf67e99754b5d692f9fa0676a1d4a8b5e0b43ac51ad3c20890ed3",
+      "title": "Qwen 4 uitgebracht: geavanceerde intelligentie op het apparaat zelf",
+      "summary": "Hugging Face kondigt Qwen 4 aan, een nieuwe modelfamilie die ook lokaal op apparaten kan draaien. Een model met 35 miljard parameters, waarvan er 3 miljard actief zijn, staat al op Hugging Face. Zo komen krachtige open modellen binnen bereik van kleinere organisaties.",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source_name": "Hugging Face",
+      "source_type": "rss",
+      "published": "2026-12-04T00:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "open-source"
+      ],
+      "importance": 3,
+      "why_relevant": "Lokale open modellen maken privacyvriendelijke AI-toepassingen in bibliotheken haalbaarder.",
+      "also_covered_by": [
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      ]
+    },
+    {
+      "id": "341a5d43ba3b0cfca5c559a8e9fc0552bbdcbc2df6cb1071cfd4fc65907422f4",
+      "title": "Ingram Industries onderzoekt verkoop van Ingram Content Group",
+      "summary": "Ingram Industries onderzoekt de verkoop van Ingram Content Group, een grote speler in boekengroothandel, print-on-demand en distributie. Het bedrijf draait goed en het proces moet in de tweede helft van 2027 klaar zijn. De dagelijkse gang van zaken blijft ongewijzigd.",
+      "url": "https://www.infodocket.com/2026/12/02/roundup-ingram-content-group-is-for-sale/",
+      "source_name": "Infodocket",
+      "source_type": "rss",
+      "published": "2026-12-03T04:20:00+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Een eventuele overname kan gevolgen hebben voor boekinkoop en distributie van bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "987cdd684ae7cbe510156916a73e0b729fc8e34effa1cab051617c12fa57f285",
+      "title": "OpenAI levert toch AI-modellen aan Cursor na nieuwe deal met SpaceX",
+      "summary": "OpenAI komt terug op het besluit om Cursor, dat door SpaceX is overgenomen en nu Grok Build heet, geen modellen meer te leveren. Na een nieuwe overeenkomst met betere waarborgen voor AI-gebruik blijft de levering doorgaan.",
+      "url": "https://tweakers.net/nieuws/255212/openai-levert-toch-ai-modellen-aan-cursor-vertrouwt-koper-spacex-na-nieuwe-deal.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-03T08:04:16+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "bedrijven",
+        "tools"
+      ],
+      "importance": 2,
+      "why_relevant": "Laat zien hoe verschuivende bedrijfsallianties de beschikbaarheid van AI-tools beïnvloeden.",
+      "also_covered_by": [
+        "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/3d694h7yop54izjn3jbd0fyzhsajbnz97oqkru14.html"
+      ]
+    },
+    {
+      "id": "36cd3abb79d80ed0d9b861b9b721c3ebae9849bc943355a2e88029bde3c70891",
+      "title": "Pas op, techbedrijven verdienen grof geld aan jouw intieme data",
+      "summary": "In een opiniestuk waarschuwt Bits of Freedom dat de maatschappij verslaafd raakt aan tracking, aangemoedigd door techbedrijven. Privacy is volgens hen een voorwaarde voor vrije ontwikkeling, terwijl bedrijven verdienen aan gevoelige persoonsgegevens.",
+      "url": "https://www.bitsoffreedom.nl/2026/12/03/opinie-pas-op-techbedrijven-verdienen-grof-geld-aan-jouw-intieme-data/",
+      "source_name": "Bits of Freedom",
+      "source_type": "rss",
+      "published": "2026-12-03T10:57:49+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Biedt argumenten voor workshops over privacy en dataverzameling door techbedrijven.",
+      "also_covered_by": []
+    },
+    {
+      "id": "f900944a30df4b08ed017774797d19943f514ff969abf46dc51adfb2edc791f7",
+      "title": "Als boeken schuren: in gesprek over identiteit en leesonderwijs",
+      "summary": "Tijdens een kenniscirkel in Zwolle bespraken vijftig bibliotheekprofessionals hoe ze omgaan met scholen die vanuit hun christelijke identiteit twijfels hebben over boeken. Het belangrijkste inzicht was dat er meer overlap is dan gedacht, en dat bespreken beter werkt dan censureren.",
+      "url": "https://www.rijnbrink.nl/actueel/nieuws/als-boeken-schuren-samen-in-gesprek-over-identiteit-en-leesonderwijs/",
+      "source_name": "Rijnbrink",
+      "source_type": "rss",
+      "published": "2026-12-03T11:18:19+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek",
+        "onderwijs",
+        "evenement"
+      ],
+      "importance": 2,
+      "why_relevant": "Geeft houvast bij collectievorming en samenwerking met scholen met een eigen identiteit.",
+      "also_covered_by": []
+    },
+    {
+      "id": "af00fa2d83f545461ae63de96e7235d0ce07d453ba3329b48d23e3ea03ba2c33",
+      "title": "Door de ogen van een kind: hoe vinden Joas en Suze de weg in de bibliotheek?",
+      "summary": "Een adviseur bezocht met twee kinderen van 7 en 11 jaar bibliotheek Eemland in Amersfoort om te zien waar kinderen op letten. Dat leverde vijf tips op, zoals een duidelijke route naar de jeugdvloer, frontaal geplaatste boeken en genrepictogrammen op de kasten.",
+      "url": "https://www.probiblio.nl/door-de-ogen-van-een-kind-hoe-vinden-joas-en-suze-de-weg-in-de-bibliotheek/",
+      "source_name": "Probiblio",
+      "source_type": "rss",
+      "published": "2026-12-03T11:26:06+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 2,
+      "why_relevant": "Praktische tips voor een kindvriendelijke inrichting van de eigen bibliotheek.",
+      "also_covered_by": []
+    },
+    {
+      "id": "ed4a3851c369ec7bbd0936f863c6e4721c6f0ee82af176ab1d5ef618c7a099f9",
+      "title": "Vertrouwenssignalen in online wetenschappelijke bronnen: nieuw STM-rapport",
+      "summary": "Uit interviews met vijftien onderzoekers blijkt dat zij bronnen snel beoordelen op bekende signalen zoals tijdschriftmerk, uitgever en instelling. Pas daarna volgt langzame verificatie via indexering, auteurs, citaties en methoden. Het rapport adviseert uitgevers een samenhangend vertrouwensecosysteem te bouwen.",
+      "url": "https://www.infodocket.com/2026/12/03/markers-of-trust-and-authority-in-online-academic-sources-new-report-from-stm/",
+      "source_name": "Infodocket",
+      "source_type": "rss",
+      "published": "2026-12-03T12:44:59+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "digitale-geletterdheid"
+      ],
+      "importance": 2,
+      "why_relevant": "Inzicht in bronbeoordeling is nuttig voor mediawijsheid en informatievaardigheden.",
+      "also_covered_by": []
+    },
+    {
+      "id": "c7462b7c6bfad24126bab3cac5fa152f8ed725ea2441192d22638e6831fb9456",
+      "title": "AI-governance op grote schaal herdenken",
+      "summary": "MIT Technology Review Insights ondervroeg 250 bedrijfsleiders over hun voorbereiding op AI-governance. Goed toezicht moet volgens het rapport vanaf het ontwerp in alle werkprocessen zijn ingebouwd. Sommige sectoren zijn daar verder mee dan andere.",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "source_name": "MIT Technology Review — AI",
+      "source_type": "rss",
+      "published": "2026-12-03T14:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Biedt denkkaders voor bibliotheken die zelf AI-beleid en toezicht willen inrichten.",
+      "also_covered_by": []
+    },
+    {
+      "id": "ec78a9aed3e0f4bf43a0644d292c81e7c5d99064b5c41a0ed6fa94ccd2e53b08",
+      "title": "Fritz! vindt met AI vijfduizend mogelijke kwetsbaarheden in routerfirmware",
+      "summary": "De Duitse routerfabrikant Fritz! liet AI de firmware van zijn apparaten doorlichten en kreeg zo vijfduizend mogelijke kwetsbaarheden op het bord. Een deel is bevestigd en opgelost in versie 8.50, maar het uitzoekwerk duurt nog maanden.",
+      "url": "https://tweakers.net/nieuws/255210/fritz-vindt-met-ai-vijfduizend-mogelijke-kwetsbaarheden-in-zijn-routerfirmware.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-03T14:44:42+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "tools",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Toont hoe AI beveiligingswerk verandert, relevant voor routers en wifi in de bibliotheek.",
+      "also_covered_by": []
+    },
+    {
+      "id": "0716dc265b096b1917ac9946b17c379556230de174ff024882aa2b2861851635",
+      "title": "Flock Safety schrapt 28 procent van de banen na kritiek op surveillancetechnologie",
+      "summary": "Het Amerikaanse bedrijf achter AI-camera's en kentekenlezers voor politiediensten ontslaat meer dan 350 medewerkers. De groei vertraagt en er is veel kritiek op privacyschendingen, waarbij sommige Republikeinse politici het gebruik in hun staat willen beperken of verbieden. Het laat zien dat de maatschappelijke weerstand tegen AI-surveillance zakelijke gevolgen krijgt.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-03T14:50:20+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Illustreert de groeiende privacydiscussie rond AI-surveillance, een thema voor publieksvoorlichting in de bibliotheek.",
+      "also_covered_by": []
+    },
+    {
+      "id": "7b5f2d71332606bee8f911aeec9b7627a46a5c46aed40553a1e84b0591fc2f25",
+      "title": "Leesclub: 'De Spagaat' van Jeroen Dera",
+      "summary": "Probiblio bespreekt het boek van Jeroen Dera over jonge lezers in tijden van ontlezing en de tegenstrijdigheden rond lezen, online lezen en algoritmen. Een schoolbreed leesmoment is een mogelijke uitweg, maar het is lastig om het hele schoolteam mee te krijgen.",
+      "url": "https://www.probiblio.nl/lees-mee-club-de-spagaat-door-jeroen-dera/",
+      "source_name": "Probiblio",
+      "source_type": "rss",
+      "published": "2026-12-03T15:18:33+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "onderwijs",
+        "bibliotheek"
+      ],
+      "importance": 2,
+      "why_relevant": "Gaat over leesbevordering en de Bibliotheek op school, met aandacht voor algoritmen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "fa61e9c2948b265c37d3ef0654efc2a895a40a91b2d2a9e8b94a756bbbf6df3c",
+      "title": "Klacht bij VN-mensenrechtenraad over klimaatimpact van OpenAI",
+      "summary": "Maatschappelijke organisaties stellen dat OpenAI onvoldoende doet tegen mensenrechtenschade door de uitstoot van zijn datacenters. De geplande uitbreiding zou tegen 2030 per jaar evenveel uitstoot geven als Ierland en Noorwegen samen.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-03T15:22:46-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 2,
+      "why_relevant": "Voedt het gesprek over de milieukosten van AI, een vraag die bezoekers stellen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "5e91394e5e1853add675c59ebdad5f178174cfab92f5237d0caaf6dc28d5c665",
+      "title": "MiniMax-M4: open, multimodaal Mixture-of-Experts-model",
+      "summary": "MiniMax publiceert MiniMax-M4, een model met open gewichten dat van oorsprong meerdere modaliteiten verwerkt en een Mixture-of-Experts-opzet heeft. De code en het model staan op GitHub.",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-03T15:52:34Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "open-source"
+      ],
+      "importance": 2,
+      "why_relevant": "Weer een open model dat de keuze voor lokale AI-toepassingen vergroot.",
+      "also_covered_by": []
+    },
+    {
+      "id": "c86dc9c84cf7f4909bc18a7951e0d08b15972600adc0faf2b0a3d22ca875869e",
+      "title": "Molmo 3: open vision-taalmodel met 3D-begrip",
+      "summary": "Ai2 brengt Molmo 3 uit, een open model dat beelden en tekst combineert en nu ook 3D-begrip en verankering in beelden ondersteunt. De uitleg staat op de blog van Hugging Face.",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "source_name": "Hugging Face",
+      "source_type": "rss",
+      "published": "2026-12-03T15:55:32+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "open-source"
+      ],
+      "importance": 2,
+      "why_relevant": "Open multimodale modellen kunnen later helpen bij toegankelijkheid en digitalisering van collecties.",
+      "also_covered_by": []
+    },
+    {
+      "id": "f9760512435765f12d6a9f1de071f1cbfef86f989a3e7f5fd2f5f96a45d056ff",
+      "title": "Franse nationale bibliotheek neemt archief van GTA VI op",
+      "summary": "Rockstar Games draagt een deel van zijn archief over GTA VI, waaronder schetsen en tussenversies, over aan de Bibliothèque nationale de France. Het is voor het eerst dat zo'n grote studio ontwerpsporen aan een erfgoedinstelling toevertrouwt. De BnF verzamelt sinds 1992 videogames en heeft zo'n 25.000 items.",
+      "url": "https://www.infodocket.com/2026/12/03/hugo-camus-gta-french-national-library-bnf-expands-collection/",
+      "source_name": "Infodocket",
+      "source_type": "rss",
+      "published": "2026-12-03T16:14:52+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Toont hoe bibliotheken digitale cultuur zoals games als erfgoed behouden.",
+      "also_covered_by": []
+    },
+    {
+      "id": "6dcc34ef0ac9b32b5a0885cf8c329a7f4c74dde1263e8f83700d744e2258568f",
+      "title": "Huawei bouwt ai-fabriek met tot wel een miljoen npu’s",
+      "summary": "Huawei onthulde in september de Atlas 960E SuperPoD, die kan opschalen tot een ai-fabriek met een miljoen npu’s. Door veel eigen Ascend-chips via eigen communicatietechniek te laten samenwerken, wil het bedrijf concurreren met Nvidia ondanks de Amerikaanse exportbeperkingen. Het laat zien hoe China een eigen ai-infrastructuur opbouwt.",
+      "url": "https://www.computable.nl/2026/12/03/huawei-bouwt-een-ai-fabriek-met-tot-wel-een-miljoen-npus/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-03T17:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "tools"
+      ],
+      "importance": 2,
+      "why_relevant": "Achtergrond over de geopolitiek van ai-hardware, met weinig directe gevolgen voor bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "6c35eb1bda11dc8f413c0113e0f909e67d2c7c2424a1d72b2f914ba547702b26",
+      "title": "Opname van boekpresentatie 'New Frontiers on Freedom of Expression' beschikbaar",
+      "summary": "IFLA heeft de webinaropname van de presentatie van een nieuw open-access boek over vrijheid van meningsuiting gepubliceerd. Het boek behandelt censuur, boekverboden en algoritmische surveillance aan de hand van internationale casussen. Bibliotheken worden neergezet als beschermers van intellectuele vrijheid.",
+      "url": "https://www.ifla.org/news/book-launch-of-new-frontiers-on-freedom-of-expression-webinar-recording-now-available/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-03T17:08:05+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "bibliotheek"
+      ],
+      "importance": 2,
+      "why_relevant": "Biedt internationale voorbeelden over intellectuele vrijheid en algoritmische surveillance voor bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "5896c70632a41a4f7cbb0693fd72f6dd820276828702f54acdef2693ac53dad1",
+      "title": "Goldman Sachs ziet eerste tekenen van banenverlies door AI in de VS",
+      "summary": "Volgens Goldman Sachs zijn er de eerste signalen dat AI Amerikaanse banen kost. Het artikel zelf was niet beschikbaar, dus details over omvang en sectoren ontbreken.",
+      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-03T17:59:50Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "arbeidsmarkt",
+        "onderzoek"
+      ],
+      "importance": 2,
+      "why_relevant": "Arbeidsmarktgevolgen bepalen de vraag naar cursussen en omscholing in de bibliotheek.",
+      "also_covered_by": []
+    },
+    {
+      "id": "797f46c0549979bcee108675f05e59082a48b88eae38a13b8e3807a4c0da2040",
+      "title": "Flux 3.1 Image uitgebracht",
+      "summary": "Black Forest Labs presenteert Flux 3.1, een nieuwe versie van zijn beeldgeneratiemodel. Details staan in de aankondiging op de website van het bedrijf.",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-03T18:30:20Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Beeldgeneratie raakt vragen over auteursrecht en deepfakes bij bezoekers.",
+      "also_covered_by": []
+    },
+    {
+      "id": "b055418ec930e6de4035c1949fc57b9c607854c39f12b489f25db3248ec27a91",
+      "title": "NIH-directeur kondigt beleid aan voor delen van onderzoek via preprintservers",
+      "summary": "De Amerikaanse National Institutes of Health willen dat alle door hen gefinancierde onderzoekers hun resultaten delen via geschikte preprintservers. Een conceptbeleid volgt binnenkort. Het doel is dat publiek gefinancierd onderzoek sneller beschikbaar komt, zonder te wachten op peer review.",
+      "url": "https://www.infodocket.com/2026/12/03/nih-directors-statement-on-nih-support-of-preprints-draft-policy-coming-soon/",
+      "source_name": "Infodocket",
+      "source_type": "rss",
+      "published": "2026-12-03T19:52:47+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "onderzoek"
+      ],
+      "importance": 2,
+      "why_relevant": "Raakt open toegang tot wetenschappelijke informatie, een kernthema voor wetenschappelijke en openbare bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "bd343b14b53e27b47d7da4c3700ac693eaa098bcabecc0ae16de5e3417c05cc1",
+      "title": "Politie Redmond voerde heimelijk AI-massasurveillance in",
+      "summary": "Een lokaal nieuwsplatform meldt dat de politie van Redmond (Washington) zonder openbaar debat AI-gestuurde massasurveillance heeft ingevoerd. De bron bevat verder weinig details.",
+      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-03T20:58:47Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 2,
+      "why_relevant": "Illustreert privacyrisico's van AI-surveillance, relevant voor bibliotheken als publieke ruimte.",
+      "also_covered_by": []
+    },
+    {
+      "id": "a5f321dd391f45401708b526e105e535365a09ec36c30e958095b28af762a218",
+      "title": "VentureBeat test negen AI-modellen op debuggen: Gemini 4 Neon wint, Amazon Ergo is veel goedkoper",
+      "summary": "VentureBeat vergeleek negen toonaangevende modellen op softwaredebugging, waaronder Amazons nieuwe open-weightsmodel Ergo 1.0. Volgens de test zat het verrassende niet in de winnaar. Het artikel benadrukt dat een ranglijstscore weinig zegt over prestaties in de praktijk.",
+      "url": "https://venturebeat.com/technology/we-tested-9-frontier-ai-models-on-real-world-debugging-gemini-4-neon-leads-amazon-ergo-undercuts-qwen-by-6-5x-and-every-model-missed-the-same-trap",
+      "source_name": "VentureBeat AI",
+      "source_type": "rss",
+      "published": "2026-12-04T01:51:30+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "onderzoek"
+      ],
+      "importance": 2,
+      "why_relevant": "Helpt kritisch kijken naar benchmarkclaims bij het kiezen of adviseren van AI-tools.",
+      "also_covered_by": []
+    },
+    {
+      "id": "d3893f1c69cbe67f1b843261151c5e625af96bcbe3438e33652f7f8863ecd908",
+      "title": "Twee complementaire werkwijzen voor AI: teamgenoot en uitvoerder",
+      "summary": "De CTO van DevRev maakt onderscheid tussen AI als teamgenoot, die vragen beantwoordt, en AI als uitvoerder, die zelf acties onderneemt. Bedrijven moeten bewust kiezen welke taken ze delegeren en welke controlemechanismen ze inbouwen. Dat geldt vooral nu AI-klantenservice sterk groeit.",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "source_name": "MIT Technology Review — AI",
+      "source_type": "rss",
+      "published": "2026-12-03T14:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 1,
+      "why_relevant": "Helpt bij het afwegen van AI-assistentie versus automatisering in eigen dienstverlening.",
+      "also_covered_by": []
+    },
+    {
+      "id": "656acef1de1c10b2b79542be18dcd8df10bbddbaf83e397ba3cb3da38189c84a",
+      "title": "datasette-graphql 3.1a0 uitgebracht",
+      "summary": "De nieuwe alfaversie van de GraphQL-plug-in voor Datasette voert zoekopdrachten uit als de ingelogde gebruiker, zodat ook afgeschermde instanties werken. Daarnaast is GraphiQL bijgewerkt en werkt het nu ook met Datasette Lite, waardoor live demo's zonder eigen server mogelijk zijn.",
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-03T19:04:57+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 1,
+      "why_relevant": "Randnieuws voor wie technisch met open data-tools werkt.",
+      "also_covered_by": []
+    },
+    {
+      "id": "46277a20dae0ff0aad7cd0f0a642e0b7c0e0b8fcebd1791ab033d68e2a8a88a4",
+      "title": "Tabellen maken en gegevens invoeren in Datasette (Datasette Advent, dag 3)",
+      "summary": "Simon Willison laat in een video zien hoe je in Datasette tabellen aanmaakt, gegevens invoert en bewerkt, en relaties tussen tabellen legt. Nieuw is dat je per tabel een label-kolom kunt instellen, zodat gekoppelde records leesbaar worden samengevat. Handig voor wie zelf met open data of kleine databases werkt.",
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-03T23:59:21+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 1,
+      "why_relevant": "Praktische tool voor bibliotheekmedewerkers die met open data en eigen datasets experimenteren.",
+      "also_covered_by": []
+    },
+    {
+      "id": "7e2258c27f963b23ff51067fcbdbc471bfff9c92b4451af5b2ac670260cf9828",
+      "title": "Ik verliet Big Tech om met AI te bouwen",
+      "summary": "Een ingenieur met 23 jaar hardware-ervaring vertelt dat hij met codeeragenten in vijf maanden een natuurkundige engine bouwde. Nieuwere modellen maakten het grootste deel van zijn pijplijn overbodig, zodat hij die van 89 naar 15 stappen kon terugbrengen.",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-04T00:55:48Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "arbeidsmarkt"
+      ],
+      "importance": 1,
+      "why_relevant": "Persoonlijk voorbeeld van wat AI-codeeragenten nu in de praktijk kunnen.",
+      "also_covered_by": []
+    }
+  ]
+}

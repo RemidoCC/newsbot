@@ -1,0 +1,93 @@
+[
+  {
+    "id": "4e6bc188578fe7f2df9ceca3325136cdc9e71fd8c176e9c485d67b35dbbc74c7",
+    "title": "MiniMax M4 is here: a new frontier model optimized for non-Nvidia chips with open weights to come",
+    "url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come",
+    "source_name": "VentureBeat AI",
+    "source_type": "rss",
+    "channel_hint": "ai",
+    "region_hint": "int",
+    "published": "2026-12-03T19:49:35+00:00",
+    "raw_text": "Shanghai-based AI company MiniMax today unveiled MiniMax M4 with a promise to make the latest in its growing lineup of large language models (LLMs) available under an open weights license, though it remains restricted to the paid application programming interface (API) and MiniMax's monthly subscription coding plans to start. Read more",
+    "language": "en",
+    "priority": 3
+  },
+  {
+    "id": "537670110bc9aa2ce3c08ee91784276b72fe9c986e12c77098ad76e73cc7b8b3",
+    "title": "The Great Cryptography Crisis of 2026: what’s happening and what should you do about it?",
+    "url": "https://venturebeat.com/security/the-great-cryptography-crisis-of-2026-whats-happening-and-what-should-you-do-about-it",
+    "source_name": "VentureBeat AI",
+    "source_type": "rss",
+    "channel_hint": "ai",
+    "region_hint": "int",
+    "published": "2026-12-03T17:05:19+00:00",
+    "raw_text": "Over the past week, an extraordinary chain of events has rattled the very foundations of internet security. Viral social media rumors claimed artificial intelligence had cracked the encryption protecting online banking. U.S. national security agencies issued an urgent call to overhaul digital infrastructure after frontier AI labs privately disclosed new mathematical discoveries. Read more",
+    "language": "en",
+    "priority": 3
+  },
+  {
+    "id": "6dcc34ef0ac9b32b5a0885cf8c329a7f4c74dde1263e8f83700d744e2258568f",
+    "title": "Huawei bouwt een ai-fabriek met tot wel een miljoen npu’s",
+    "url": "https://www.computable.nl/2026/12/03/huawei-bouwt-een-ai-fabriek-met-tot-wel-een-miljoen-npus/",
+    "source_name": "Computable",
+    "source_type": "rss",
+    "channel_hint": "ai",
+    "region_hint": "nl",
+    "published": "2026-12-03T17:00:00+00:00",
+    "raw_text": "SuperPoD’s voor rekenkracht De cijfers zijn duizelingwekkend: een SuperPoD (Point of Delivery) die kan opschalen tot een geïntegreerde ai-fabriek met een miljoen npu’s (Neural Processing Units). Het gaat hier om de Atlas 960E SuperPoD, die Huawei afgelopen september 2026 onthulde tijdens de Huawei Connect-conferentie in Shanghai. ‘Samen zetten we de volgende stap richting de intelligente wereld’, zei David Wang, vicevoorzitter van de raad van bestuur en roterend voorzitter, verwijzend naar de opensourcegemeenschap. Tijdens Connect wordt het niet hardop gezegd, maar de Chinese techgigant neemt het op tegen het Amerikaanse Nvidia, de toonaangevende leverancier van ai-chips. De Amerikaanse overheid heeft Nvidia verboden zijn meest geavanceerde chips naar China te exporteren, uit angst dat het ‘land van de draak’ de Verenigde Staten zal inhalen. Geen probleem, moet Wang gedacht hebben; dan bouwen we toch gewoon onze eigen slimme chips? Zo ontstonden in 2018 de Ascend-chips. Ze zijn gebaseerd op de Da Vinci-architectuur, Huawei’s eigen ai-chiparchitectuur die is ontworpen voor machine learning en deep learning. De Aziatische it-gigant heeft sindsdien niet stilgezeten. Nvidia mag dan slimmere technologie gebruiken, Huawei pareert dit met grotere aantallen chips die als één geheel samenwerken dankzij zelfontwikkelde communicatietechnologie. De aanpak verschilt, maar het resultaat is hetzelfde: een moderne supercomputer die ai aandrijft. Machinepark Wang betreedt dan ook trots het po",
+    "language": "nl",
+    "priority": 3
+  },
+  {
+    "id": "45bad34e15d3dbf05c4ac5790f0bbea7d50a109ff9dd75dcd9620075e610024c",
+    "title": "AWS is meer dan ooit een se­cu­ri­ty­be­drijf",
+    "url": "https://www.computable.nl/2026/12/03/aws-is-meer-dan-ooit-een-securitybedrijf/",
+    "source_name": "Computable",
+    "source_type": "rss",
+    "channel_hint": "ai",
+    "region_hint": "nl",
+    "published": "2026-12-03T15:30:00+00:00",
+    "raw_text": "Event | AWS re:Invent Hoe kunnen we ai-agenten vertrouwen? Hoe houden we hun kosten onder controle? En hoe beveiligen we ze? Die drie vragen stonden centraal tijdens de openingskeynote van re:Invent, de gebruikersconferentie van AWS in Las Vegas. De cloudgigant investeert verder in rekenkracht, maar legt steeds meer nadruk op de beheersbaarheid van artificiële intelligentie. AWS pakt traditiegetrouw uit met nieuwe chips en krachtigere infrastructuur, waaronder de vijfde generatie van zijn Graviton-processor en de vierde generatie van zijn Trainium-ai-chip. Ook de samenwerking met Nvidia wordt verder uitgebouwd. Maar in wat AWS-ceo Matt Garman omschrijft als het jaar van de ai-agenten, springen vooral vier andere ontwikkelingen en aankondigingen in het oog. 1. Ai-agenten moeten binnen de lijntjes kleuren Hoe meer autonomie bedrijven aan ai-agenten geven, hoe belangrijker het wordt om hun gedrag te kunnen controleren. AWS schuift hiervoor een raamwerk naar voren onder de noemer trust in depth . ‘Een aanpak die securityteams al jaren gebruiken’, benadrukt Garman. Scope , know , bound en observe vormen hierbij de vier sleutelbegrippen: de opdracht afbakenen, de agent kennen, grenzen opleggen en zijn gedrag monitoren. Ook het zogenaamde automated reasoning speelt hierbij een belangrijke rol. Met AWS Greenlight introduceert het bedrijf een dienst die via wiskundige logica controleert of ai-agenten zich aan vooraf bepaalde regels houden. ‘Het helpt vliegmaatschappij Delta Air Lines ",
+    "language": "nl",
+    "priority": 3
+  },
+  {
+    "id": "eef732c85c673c698541e0a295dd41e8a628785d544ef27020bea75d61b967e8",
+    "title": "Kort: Icecat sleept OpenAI voor de rechter, ruim 7 miljoen voor InSpace (en meer)",
+    "url": "https://www.computable.nl/2026/12/03/kort-icecat-sleept-openai-voor-de-rechter-ruim-7-miljoen-voor-inspace-en-meer/",
+    "source_name": "Computable",
+    "source_type": "rss",
+    "channel_hint": "ai",
+    "region_hint": "nl",
+    "published": "2026-12-03T11:00:00+00:00",
+    "raw_text": "In dit nieuwsoverzicht: Icecat pakt OpenAI aan, nieuwe cyberincidenten gemeld, ontheffing voor datacenter Aalsmeer, Homerun haalt banden aan met Jobtoolz en InSpace haalt 7,5 miljoen op. Icecat pakt OpenAI aan Icecat, een leverancier van productgegevens voor e-commerce, gaat OpenAI juridisch aanpakken. Het bedrijf uit Nieuwegein eist in een rechtszaak 155 miljoen euro schadevergoeding voor het vermeend ‘plunderen’ van zijn database. OpenAI wordt beschuldigd van onrechtmatige ‘scraping’ van data en hergebruik voor het trainen van ChatGPT. Icecat eist ook dat de inbreuken onmiddellijk worden gestaakt en dat de data uit de taalmodellen worden verwijderd. Het bedrijf zegt veel licentie-inkomsten te zijn misgelopen. Icecat beheert een database met meer dan 31 miljoen unieke productinformatiebladen en ruim een biljoen datapunten. De ‘GPTbot’ van OpenAI zou soms wel 1,4 miljoen url-verzoeken per dag doen. [Alfred Monterie] Nieuwe hackgolf treft Nederlandse organisaties Nederland is deze week opnieuw opgeschrikt door een reeks cyberincidenten. Bij restaurants die gebruikmaken van de reserveringsplatformen Zenchef en Formitable kregen klanten frauduleuze WhatsApp-berichten met het verzoek om tweehonderd euro aan te betalen voor hun reservering. Onder meer sterrenrestaurant De Librije uit Zwolle waarschuwde gasten voor de oplichtingspoging. Verder onderzoekt informatie- en softwarespecialist Wolters Kluwer een ernstig cyberincident. Ransomwaregroep DireWolf claimt achttien terabyte aan",
+    "language": "nl",
+    "priority": 3
+  },
+  {
+    "id": "1b53f89025ab29fc73b3e8ab3c7f5f309362aa9802c772f45977b233ba8cad50",
+    "title": "Ai verdringt webontwikkelaar en tester, vraag naar security-expert explodeert",
+    "url": "https://www.computable.nl/2026/12/03/ai-verdringt-webontwikkelaar-en-tester-vraag-naar-security-expert-explodeert/",
+    "source_name": "Computable",
+    "source_type": "rss",
+    "channel_hint": "ai",
+    "region_hint": "nl",
+    "published": "2026-12-03T09:58:28+00:00",
+    "raw_text": "Wereldwijd verandert bijna 8 op de 10 banen, vooral onder invloed van kunstmatige intelligentie. Ai zet ook de it-arbeidsmarkt op zijn kop. Nederlandse ict’ers kunnen de komende jaren rekenen op een ingrijpende herschikking van hun werk. Zo blijkt uit het Future of Jobs rapport van World Economic Forum (WEF) waarin werkgevers voorpellen hoe de arbeirdmarkt er in 2032 voor staat. Met name ai zorgt voor grote verschuivingen in taken, vaardigheden en carrièrepaden. Massaal is het baanverlies onder kassamedewerkers (wereldwijd 11 miljoen), voorraadbeheerders en administratieve assistenten (beide 5 miljoen). Ook beroepen binnen de digitalisering worden getroffen: het aantal web-ontwikkelaars daalt naar verwachting met 22 procent en het aantal software-testers met 16 procent. Beide functies zitten zelfs in de top 15 van snelst krimpende beroepen (zie overzicht in dit artikel). Daar staat tegenover dat de top 15 van snelst groeiende beroepen gedomineerd wordt door ict’ers. Het snelst groeit de vraag naar specialisten in beveiligingsmanagement, gevolgd door procesautomatiseerders, specialisten in ai en machine learning, IoT-experts en specialisten in datawarehousing. Ook analisten op gebied van informatiebeveiliging, wiskundigen, actuarissen en statistici zijn erg in trek alsmede full-stack ontwikkelaars en big data-specialisten. Data-analisten en datawetenschappers zitten ook in de top 15. Werkgevers verwachten tegen 2032 wereldwijd 217 miljoen nieuwe banen (15 procenr), terwijl 128",
+    "language": "nl",
+    "priority": 3
+  },
+  {
+    "id": "169b643f7b385f480b9562b51cffaf069dbb25d474e2f6192f97ef70525d9de6",
+    "title": "Warren Buffett gokte laat op tech, maar Apple werd zijn goudmijn",
+    "url": "https://www.computable.nl/2026/12/03/warren-buffett-gokte-laat-op-tech-maar-apple-werd-zijn-goudmijn/",
+    "source_name": "Computable",
+    "source_type": "rss",
+    "channel_hint": "ai",
+    "region_hint": "nl",
+    "published": "2026-12-03T06:15:00+00:00",
+    "raw_text": "Superbelegger Warren Buffett, die bekend staat als het Orakel van Omaha, is afgelopen dinsdag op 96-jarige leeftijd overleden. Hij laat een vermogen van ongeveer 150 miljard dollar achter. Buffett was geen tech-investeerder maar meer een waarde-investeerder die posities innam in enkele uitzonderlijk succesvolle techbedrijven. In 2016, betrekkelijk laat dus, stapte hij in Apple. Apple groeide uit tot de grootste positie in de portefeuille van zijn investeringsmaatschappij Berkshire Hathaway. Hij zag de iPhone-maker eerder als een ‘consumentenbedrijf met technologie’ dan als een typisch Silicon Valley-techbedrijf. Buffett zei zelfs dat hij Apple eerder beschouwt als een sterk consumentenmerk met uitzonderlijke klantloyaliteit dan als een traditioneel technologiebedrijf. De investering van circa 35 miljard dollar groeide uiteindelijk uit tot een waarde van meer dan 180 miljard dollar. Maar recent verkleinde hij het belang in Apple tot 1,5 procent. Ondanks deze vermindering geldt dit bedrijf nog steeds als zijn meest waardevolle investering. Minder succesvol was zijn investering in IBM. Buffett kocht vanaf 2011 een groot belang in Big Blue. Het was zijn eerste echt grote investering in een technologiebedrijf. Achteraf bleek het geen klinkend succes; Berkshire verkocht de positie uiteindelijk grotendeels weer. Alphabet (Google) kwam pas veel later in de Berkshire-portefeuille. De positie werd vooral opgebouwd onder de investeringsmanagers van Berkshire, maar maakte uiteindelijk de",
+    "language": "nl",
+    "priority": 3
+  }
+]
