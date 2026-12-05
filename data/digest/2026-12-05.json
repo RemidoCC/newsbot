@@ -1,0 +1,558 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T14:02:28+00:00",
+  "stats": {
+    "batches": 2,
+    "onleesbaar": 0,
+    "objecten": 76,
+    "schema_fout": 0,
+    "onbekend_id": 0,
+    "gedropt": 47,
+    "geldig": 29,
+    "ai": 17,
+    "bieb": 12
+  },
+  "sources": [
+    "Ars Technica AI",
+    "Computable",
+    "IFLA",
+    "Infodocket",
+    "Kennisnet",
+    "MIT Technology Review — AI",
+    "Netwerk Mediawijsheid",
+    "OpenAI",
+    "Public Libraries Online",
+    "Simon Willison",
+    "The Verge AI",
+    "Tweakers"
+  ],
+  "items": [
+    {
+      "id": "8994ebfdd10e8b0c6f80731ee633a425393c5072b17aa370c1c3d0f4c2bcc185",
+      "title": "Van hulp tot hallucinatie: dit zijn de kansen en risico's van chatbots",
+      "summary": "Toezichthouders ACM en AP hebben een conceptleidraad voor chatbots gepubliceerd waarin ze vijf kansen en acht risico's benoemen. Kansen zijn onder meer tijd- en kostenbesparing, maar chatbots schieten in de praktijk vaak tekort. Zo zou een gemeentechatbot maar in ongeveer tien procent van de gesprekken het juiste antwoord geven. De markt wordt gevraagd mee te denken over betere kwaliteit.",
+      "url": "https://www.computable.nl/2026/12/04/van-hulp-tot-hallucinatie-dit-zijn-de-kansen-en-risicos-van-chatbots/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-04T16:00:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico"
+      ],
+      "importance": 4,
+      "why_relevant": "Relevant voor bibliotheken die chatbots inzetten of bezoekers erover voorlichten.",
+      "also_covered_by": []
+    },
+    {
+      "id": "bf2a6190b97efef6c9ceffaa6a5c86928bfd5a47bdc7107633e4427ea937a532",
+      "title": "Qwen4-model van Alibaba draait ondanks veel parameters op gewone pc's",
+      "summary": "Alibaba bracht Qwen4-35B uit, een mixture-of-expertsmodel met 35 miljard parameters en een contextvenster van een miljoen tokens. Omdat niet alle parameters tegelijk worden gebruikt, is relatief weinig geheugen en rekenkracht nodig. Daardoor kan het model in theorie lokaal op consumentenhardware draaien.",
+      "url": "https://tweakers.net/nieuws/255296/qwen4-ai-model-heeft-veel-parameters-maar-draait-goed-op-consumentenhardware.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-04T18:41:30+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "open-source"
+      ],
+      "importance": 4,
+      "why_relevant": "Krachtige AI die lokaal draait maakt privacyvriendelijke toepassingen in de bibliotheek denkbaar.",
+      "also_covered_by": [
+        "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/4h19ao6da1kg3id04c2jbjii4ahme9ojdxd3op8l.html"
+      ]
+    },
+    {
+      "id": "b0afda5e8eb1a6323c1a0684b19c40170f9358a304eef80f48e60d4e56c9a7e5",
+      "title": "Maak haast met post-quantumcryptografie",
+      "summary": "De Amerikaanse NSA waarschuwt dat de overstap naar post-quantumcryptografie direct versneld moet worden, na ontdekkingen die AI-bedrijven aan de overheid meldden. Ook het Nederlandse NCSC adviseert niet te wachten, omdat AI bestaande beveiliging mogelijk eerder kwetsbaar maakt. Er is geen acute en wijdverbreide dreiging, maar de overstap kost tijd.",
+      "url": "https://www.computable.nl/2026/12/04/maak-haast-met-post-quantumcryptografie/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-04T06:00:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Raakt aan de beveiliging van bezoekersgegevens en systemen in bibliotheken.",
+      "also_covered_by": [
+        "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/kyh5agzx2prexa3hi39ekrpojw4chehg3eqhiwfm.html",
+        "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/oaazxdkj3cjmkr29epzowcha2swomh08f417uykh.html",
+        "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/6iz91652igzr712eu1t0igu7qr7e5cthkv76ehws.html",
+        "https://venturebeat.com/security/after-the-nsas-encryption-warning-a-former-navy-cryptologist-recommends-upgrading-key-exchange-before-digital-signatures"
+      ]
+    },
+    {
+      "id": "8d8c83ef7acc72ad6fc65f00e0c3fdcabb3ac21cb3431a803ae1643a4c13b0b2",
+      "title": "Onbekend bedrijf Smirks and Pangs koopt Character.ai voor 32 miljoen dollar",
+      "summary": "Het onbekende bedrijf Smirks and Pangs neemt het AI-chatbotplatform Character.ai over voor 32 miljoen dollar en wil het voortzetten. Character.ai zegt dat de overname niet alleen om de chatdata gaat en dat accounts van minderjarigen niet naar de koper overgaan. De overname roept vragen op over het gebruik van gesprekken en de bescherming van jongeren.",
+      "url": "https://tweakers.net/nieuws/255258/onbekend-bedrijf-smirks-and-pangs-koopt-character-punt-ai-voor-32-miljoen-dollar.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-04T08:13:09+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Raakt aan privacy en veiligheid van jongeren die chatbots gebruiken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "a33601bdff6d105d47c8e111c77c8b35d166b73c9673287951588658b811d231",
+      "title": "Winnaars stimuleringsregeling 2026: Mediawijs in de Buurt",
+      "summary": "Netwerk Mediawijsheid heeft de winnaars van de stimuleringsregeling 2026 bekendgemaakt. Het thema was Mediawijs in de Buurt: mediawijsheid leren op vertrouwde plekken zoals de bibliotheek, het buurthuis en de school. Het laat zien welke lokale initiatieven financiering kregen.",
+      "url": "https://netwerkmediawijsheid.nl/winnaars-stimuleringsregeling-2026-mediawijs-in-de-buurt/",
+      "source_name": "Netwerk Mediawijsheid",
+      "source_type": "rss",
+      "published": "2026-12-04T12:46:23+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "subsidie-of-financiering",
+        "digitale-geletterdheid"
+      ],
+      "importance": 3,
+      "why_relevant": "Toont gehonoreerde buurtinitiatieven en voorbeelden waarbij bibliotheken mediawijsheid dichtbij burgers brengen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "a6f3cd16c8a7fdd313171e39771596dc3ca1a86b10be102d73cd9160945cf232",
+      "title": "Cloudflare vervroegt overstap naar postquantumcryptografie naar 2027",
+      "summary": "Cloudflare haalt de volledige overstap naar postquantumcryptografie naar voren van 2029 naar 2027. Aanleiding zijn waarschuwingen van inlichtingendiensten en AI-bedrijven dat versleuteling mogelijk niet veilig blijft. Concrete aanwijzingen daarvoor zijn er nog niet.",
+      "url": "https://tweakers.net/nieuws/255268/cloudflare-vervroegt-volledige-overstap-naar-postquantumcryptografie-naar-2027.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-04T16:47:19+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Raakt de toekomstige veiligheid van gegevens die bibliotheken beheren.",
+      "also_covered_by": [
+        "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+        "https://an.dywa.ng/ecc.html"
+      ]
+    },
+    {
+      "id": "5264359798f06669ec6a3a9e01980947f3e357ae08d132f212dc2e636899aca4",
+      "title": "Australische universiteit lanceert lettertype dat AI-scrapers moet misleiden",
+      "summary": "RMIT heeft met een reclamebureau en de schrijversgilde het lettertype SANS AI gemaakt. Via een Chrome-extensie wordt tekst voor lezers normaal weergegeven, maar kopiëren of scrapen levert onleesbare tekens op. Het idee is auteurs een middel te geven tegen het ongevraagd verzamelen van hun teksten door AI-bedrijven.",
+      "url": "https://www.infodocket.com/2026/12/04/report-ai-proof-font-launched-by-australian-university/",
+      "source_name": "Infodocket",
+      "source_type": "rss",
+      "published": "2026-12-04T17:42:50+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "tools",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Raakt auteursrecht en het scrapen van bibliotheek- en cultuurcontent door AI.",
+      "also_covered_by": []
+    },
+    {
+      "id": "43b78cbad61d3a533b10b7b8fe23f19db84056659ec7af49bccc58339eaae6f5",
+      "title": "Bibliotheken richting 2030: IFLA LAC versterkt vaardigheden en regionale samenwerking",
+      "summary": "IFLA LAC organiseert samen met de UNAM een opleidingsprogramma met acht gratis webinars, van oktober 2026 tot juni 2027. Thema's zijn onder meer leesvaardigheid, kritisch denken, digitale competenties en ethisch AI-gebruik. Het programma richt zich op bibliotheekprofessionals in Latijns-Amerika en het Caribisch gebied.",
+      "url": "https://www.ifla.org/news/bibliotecas-al-2030-ifla-lac-fortalece-las-capacidades-profesionales-y-la-cooperacion-regional/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-04T20:50:11+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "cursus-of-workshop",
+        "digitale-geletterdheid",
+        "bibliotheek"
+      ],
+      "importance": 3,
+      "why_relevant": "Gratis webinars met AI-ethiek en digitale competenties voor bibliotheekprofessionals.",
+      "also_covered_by": []
+    },
+    {
+      "id": "c04877f669cfdb49b9424b7f736d085131ce2afc059aec0c848915787e7f797a",
+      "title": "Californië: vanaf 2027 recht op een menselijke klantenservicemedewerker",
+      "summary": "Vanaf 1 januari 2027 kunnen Californiërs bij grote bedrijven met minstens 500 miljoen dollar omzet om een mens vragen in plaats van een chatbot. Die moet binnen 15 minuten beschikbaar zijn, of binnen één werkdag worden ingepland. Chatbots moeten ook duidelijk melden dat ze kunstmatig zijn.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-04T22:52:03+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving"
+      ],
+      "importance": 3,
+      "why_relevant": "Voorbeeld van regelgeving over transparantie van chatbots die ook hier kan volgen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "152f395bdde313ebed964a128655dfc68703a7b0f35791d063701cec564e362c",
+      "title": "TikTok toont nep-tieneraccounts schadelijke looksmaxxing- en zelfbeschadigingsvideo's",
+      "summary": "Onderzoekers van het Center for Countering Digital Harm stellen dat het algoritme van TikTok tienerjongens met lichaamsonzekerheid overspoelt met looksmaxxing- en zelfbeschadigingscontent. Dat gaat om extreme diëten, ongereguleerde middelen en ingrijpende ingrepen met gezondheidsrisico's. Het rapport legt de verantwoordelijkheid bij het platform.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-05T12:00:40+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "digitale-geletterdheid"
+      ],
+      "importance": 3,
+      "why_relevant": "Aanknopingspunt voor mediawijsheidsactiviteiten over algoritmes en jongeren.",
+      "also_covered_by": []
+    },
+    {
+      "id": "9d784f3d93f59458113dbad02b67d97ffd22fdb2ebb6a499a753941ee6d6ead3",
+      "title": "Op zoek naar de softwarebug die niemand zag",
+      "summary": "AWS heeft Project Code Confidence aangekondigd, dat grote taalmodellen combineert met automated reasoning om zeldzame softwarefouten op te sporen. Volgens AWS vond de techniek ongeveer 800 bugs in 22 populaire opensourceprojecten. Het bedrijf wijst erop dat AI-agents steeds meer code schrijven, waardoor handmatig nakijken niet meer volstaat.",
+      "url": "https://www.computable.nl/2026/12/04/op-zoek-naar-de-softwarebug-die-niemand-zag/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-04T06:15:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 2,
+      "why_relevant": "Toont hoe AI-gegenereerde code gecontroleerd kan worden, relevant voor wie opensourcesoftware gebruikt.",
+      "also_covered_by": []
+    },
+    {
+      "id": "a8bc7d2f1b0a3274bcb3555ff8a6a9de6d81033806dec1d7d7e6bb860eaec06f",
+      "title": "AI-bedrijven dringen de geneesmiddelenindustrie van binnenuit binnen",
+      "summary": "Anthropic neemt biologen aan, koopt biotechbedrijven en belooft dat AI ziektes binnen tien jaar tot het verleden maakt. Het artikel noemt die claims twijfelachtig, omdat klinische tests jaren duren en techbedrijven nog geen succesvol geneesmiddelenbedrijf hebben gebouwd. Ondertussen zetten farmaceuten zelf al volop AI in.",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "source_name": "MIT Technology Review — AI",
+      "source_type": "rss",
+      "published": "2026-12-04T10:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "onderzoek"
+      ],
+      "importance": 2,
+      "why_relevant": "Helpt bezoekers hoge verwachtingen van AI in de gezondheidszorg te nuanceren.",
+      "also_covered_by": [
+        "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
+      ]
+    },
+    {
+      "id": "01fb2099ab4dc6c7deb028ba935db8b8812c076b7abca952618b5331a74d7973",
+      "title": "Elon Musk wil tientallen miljarden aan chipmachines bij ASML bestellen",
+      "summary": "Volgens The Information vroeg Musk bij ASML honderd EUV-systemen aan, ter waarde van mogelijk 40 miljard dollar, voor zijn geplande chipfabriek TeraFab in Texas. Er ligt nog geen concrete order en het is onzeker of ASML zo'n bestelling aankan. ASML wil niet reageren.",
+      "url": "https://www.computable.nl/2026/12/04/elon-musk-wappert-bij-asml-met-lange-bestellijst/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-04T10:16:13+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Laat zien hoeveel rekenkracht AI vraagt en welke rol een Nederlands bedrijf daarin speelt.",
+      "also_covered_by": []
+    },
+    {
+      "id": "e509af75a2b54e656c4400ab532bce3f3283504d1b2062bedeb5c686bb998dae",
+      "title": "PostNL zet AI in voor extra pakketautomaten",
+      "summary": "PostNL gebruikt AI en kaartsoftware van Esri Nederland om te bepalen waar de komende jaren nieuwe pakketautomaten nodig zijn. Het aantal automaten moet groeien van ruim 1.900 naar circa 7.500, omdat in 2031 ongeveer 40 procent van de pakketten buiten de deur wordt afgeleverd. Het is een praktisch voorbeeld van voorspellende AI in Nederlandse dienstverlening.",
+      "url": "https://www.computable.nl/2026/12/04/kort-postnl-zet-ai-in-voor-extra-pakketautomaten-drone-verbindt-ziekenhuizen-over-landsgrenzen-en-meer/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-04T11:30:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "bedrijven",
+        "tools"
+      ],
+      "importance": 2,
+      "why_relevant": "Concreet Nederlands voorbeeld van AI bij locatieplanning van publieke voorzieningen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "99c5f78f04e931ba1426c150c40591353ff3af7aea018737a11b763f8aba0622",
+      "title": "Aan de slag met innovatie in het onderwijs",
+      "summary": "Kennisnet geeft een stappenplan voor scholen die willen experimenteren met een nieuw technologisch product. Zo kunnen scholen nieuwe technologie gestructureerd uitproberen. De aanpak is ook bruikbaar voor wie technologie in een educatieve omgeving wil testen.",
+      "url": "https://www.kennisnet.nl/technologische-innovatie/aan-de-slag-met-innovatie-in-het-onderwijs/",
+      "source_name": "Kennisnet",
+      "source_type": "rss",
+      "published": "2026-12-04T12:18:40+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "onderwijs",
+        "tools"
+      ],
+      "importance": 2,
+      "why_relevant": "Het stappenplan is ook bruikbaar voor bibliotheken die met nieuwe technologie willen experimenteren.",
+      "also_covered_by": []
+    },
+    {
+      "id": "7fe169278458ce96d9396908cdbcc99111b5179267147035785ea53590cde490",
+      "title": "Kind leren stoppen met schermtijd: zo help je ouders vóór de eerste telefoon",
+      "summary": "Netwerk Mediawijsheid biedt praktische tips om kinderen zelf te leren stoppen met schermtijd. Het artikel bevat een oefenladder per leeftijd en gespreksvragen voor professionals die ouders begeleiden. Zo kunnen medewerkers ouders ondersteunen voordat een kind een eerste telefoon krijgt.",
+      "url": "https://netwerkmediawijsheid.nl/kind-leren-stoppen-met-schermtijd-zo-help-je-ouders-voor-de-eerste-telefoon/",
+      "source_name": "Netwerk Mediawijsheid",
+      "source_type": "rss",
+      "published": "2026-12-04T12:57:37+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "digitale-geletterdheid",
+        "cursus-of-workshop"
+      ],
+      "importance": 2,
+      "why_relevant": "Direct bruikbaar materiaal voor ouderavonden en mediawijsheidsactiviteiten in de bibliotheek.",
+      "also_covered_by": []
+    },
+    {
+      "id": "621e945dbbb867ccdfa705397da1c412871d19c54744fcc2a9ec72fdd385dbfc",
+      "title": "Binnenkijken in het enorme depot van de bibliotheken van de Universiteit van Toronto",
+      "summary": "The Guardian bezocht het opslagdepot Downsview, waar sinds 2005 collecties van de Universiteit van Toronto en andere Canadese universiteiten worden bewaard. Het bevat inmiddels vier miljoen boeken en biedt plek voor tot acht miljoen items. Ook Harvard en Yale zetten vergelijkbare projecten op.",
+      "url": "https://www.infodocket.com/2026/12/04/esoteric-books-imax-reels-and-leonard-cohens-fedora-inside-canadas-gigantic-doomsday-library-a-visit-inside-the-university-of-torontos-offsite-storage-facility/",
+      "source_name": "Infodocket",
+      "source_type": "rss",
+      "published": "2026-12-04T13:39:15+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 2,
+      "why_relevant": "Toont een schaalbare aanpak voor collectiebehoud en gedeelde opslag.",
+      "also_covered_by": []
+    },
+    {
+      "id": "a8c5730c89d92aabc89261895fa57d01e8dd9eaf62b1b364871044fa914492c2",
+      "title": "Meta's Tamagotchi-achtige AI-gadget Muse Charm kost 299 dollar in de VS",
+      "summary": "Meta verkoopt in de Verenigde Staten de Muse Charm, een klein apparaatje met oledscherm waarmee je met de slimme assistent Muse praat. Het kost 299 dollar en lijkt op een Tamagotchi die je als sleutelhanger kunt dragen. Het laat zien dat AI-assistenten steeds vaker in eigen hardware voor consumenten verschijnen.",
+      "url": "https://tweakers.net/nieuws/255274/metas-tamagotchi-achtige-ai-gadget-muse-charm-kost-299-dollar-in-de-vs.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-04T15:06:10+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Laat zien hoe AI-assistenten het dagelijks leven van bezoekers binnenkomen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "4502184dafa4c956c9544b1518343d804fc7c62d1882fb0d59989b15c113804e",
+      "title": "IFLAPARL draagt bij aan cursus over wetgeving, AI en digitale wetgeving",
+      "summary": "IFLAPARL werkt samen met de Westminster Foundation for Democracy en levert kennis uit parlementaire bibliotheken voor een cursus over wetgevingstoetsing, AI en digitale wetgeving. De cursus start online in februari 2027, gevolgd door hybride sessies in maart. Deelnemers behandelen onder meer de rol van technologie in parlementaire praktijk.",
+      "url": "https://www.ifla.org/news/iflaparl-announces-collaboration-with-the-westminster-foundation-for-democracy/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-04T15:30:24+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "cursus-of-workshop",
+        "bibliotheek"
+      ],
+      "importance": 2,
+      "why_relevant": "Laat zien dat bibliotheken een rol krijgen in opleidingen over AI en regelgeving.",
+      "also_covered_by": []
+    },
+    {
+      "id": "7dd96501f27b5a89d487bc23625d8032c3ca97f6a2d1010c2025a0a30e791721",
+      "title": "OpenAI biedt Californische overheidsdiensten voordelig ChatGPT Enterprise aan",
+      "summary": "Staats- en lokale overheidsinstanties in Californië kunnen ChatGPT Enterprise krijgen zonder maandelijkse platformkosten per gebruiker en met 50 procent korting op gebruik. Instanties kunnen daarvoor een offerte aanvragen. Het laat zien hoe AI-bedrijven inzetten op de publieke sector.",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source_name": "OpenAI",
+      "source_type": "rss",
+      "published": "2026-12-04T16:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "tools"
+      ],
+      "importance": 2,
+      "why_relevant": "Toont hoe AI-aanbieders overheden werven, ook relevant voor gemeentelijke bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "a07c8eb44c9ad6f019d284b56d2c713edda7de4bb9597d84a5fc242915348efe",
+      "title": "Calgary Public Library blijft zichzelf samen met de gemeenschap heruitvinden",
+      "summary": "De bibliotheek van Calgary ontwerpt haar vestigingen met design thinking en luistert daarbij naar de buurt. Een voorbeeld zijn de vijftien Early Learning Centres voor kinderen van 0 tot 5 jaar, met flexibele en interactieve ruimtes. Zo wil de bibliotheek aansluiten bij wat gebruikers nu en in de toekomst nodig hebben.",
+      "url": "https://www.ifla.org/news/metropolitan-libraries-spotlight-a-library-that-keeps-reimagining-itself-alongside-its-community-in-calgary/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-04T17:29:03+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 2,
+      "why_relevant": "Inspirerend voorbeeld van ruimteontwerp en vroege geletterdheid in een grote openbare bibliotheek.",
+      "also_covered_by": []
+    },
+    {
+      "id": "dbb74fb94e2ed7c961166c2a185d7e31a2d22b947028965e5dfa0e3d0fe72ae0",
+      "title": "Chamberlain wil permanente licentie op klantdata en mogelijk AI trainen met video",
+      "summary": "Chamberlain, maker van garagedeuropeners onder de merken LiftMaster en MyQ, past per 6 januari 2027 zijn gebruiksvoorwaarden aan. Het bedrijf lijkt zich een permanent recht te geven op data van zijn slimme apparaten, ook video, en wil die mogelijk gebruiken om AI te trainen. Ook komt er een functie die met AI patronen herkent.",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-04T18:32:35-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Goed voorbeeld voor voorlichting over privacy en voorwaarden bij slimme apparaten.",
+      "also_covered_by": []
+    },
+    {
+      "id": "7cb44635017aadfd14830a4cf195ed1f509a3ebdd1d05e956a1b19588f2da86a",
+      "title": "Ars Live over hoe AI de samenleving kan dienen",
+      "summary": "Ars Technica organiseert op 8 december een online gesprek met Alondra Nelson over regulering van AI. Aanleiding is dat AI-bedrijven grote maatschappelijke verandering voorspellen, terwijl overheidsbeleid achterblijft. Nelson deelt haar visie op hoe AI beter kan aansluiten bij maatschappelijke behoeften.",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-04T19:48:39+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "evenement"
+      ],
+      "importance": 2,
+      "why_relevant": "Online gesprek over AI-beleid dat je gratis kunt volgen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "e0f472010f25266e59b2f348774164044d2a85dcf63dbffbae5b6539757fb1e6",
+      "title": "Nvidia-topman Huang onder vuur tijdens Senaatshoorzitting",
+      "summary": "Tijdens een hoorzitting van drie uur in de Amerikaanse Senaat kreeg Jensen Huang lastige vragen over chipsmokkel naar China en vermeende banden met een Chinese spion. Volgens Ars Technica haperde hij minstens tien keer bij de scherpste vragen. Senatoren wezen hem erop dat liegen onder ede strafbaar is.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-04T21:12:07+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 2,
+      "why_relevant": "Context over geopolitieke spanningen rond AI-chips en de sector.",
+      "also_covered_by": []
+    },
+    {
+      "id": "d213939f5ce16c78ae700094bc1f4508e491c1666c156aa39f8914def3446af5",
+      "title": "Lessig: schaam machtigen niet minder voor medewerkers dan gewone mensen voor AI",
+      "summary": "Lawrence Lessig wijst erop dat bekende en machtige mensen hun teksten al lang door anderen laten schrijven, zonder dat iemand daar problemen mee heeft. Hij vindt het inconsequent om gewone mensen wel te beschamen voor AI-gebruik. Zijn punt: wie AI-gebruik veroordeelt, moet dat ook doen bij het inzetten van personeel.",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-05T06:14:18+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Handig perspectief voor gesprekken met bezoekers over eerlijk en acceptabel AI-gebruik.",
+      "also_covered_by": []
+    },
+    {
+      "id": "9a91bbcf30875ff83caa7e0e32fa718dcfd0c33b1d9d285afa44b4da419ac115",
+      "title": "Oproep voor bijdragen aan de GOVLIB-nieuwsbrief van IFLA, januari 2027",
+      "summary": "De IFLA-sectie voor overheidsbibliotheken zoekt bijdragen voor haar nieuwsbrief van januari 2027. Gevraagd worden ervaringen en initiatieven rond onder meer digitale transformatie, AI, digitale inclusie en toegankelijke informatiediensten. Het is een kans om eigen praktijkvoorbeelden internationaal te delen.",
+      "url": "https://www.ifla.org/news/call-for-contributions-for-ifla-government-libraries-section-govlib-newsletter-january-2027-share-your-ideas-initiatives-and-experience/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-05T11:49:15+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "evenement"
+      ],
+      "importance": 2,
+      "why_relevant": "Je kunt eigen AI- en inclusieprojecten internationaal onder de aandacht brengen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "b683631843eca4032b2d734d2c1c037633d01b43d244a784785e50e45581a634",
+      "title": "IFLAPARL gaat samenwerken met de Commonwealth Parliamentary Association",
+      "summary": "De IFLA-sectie voor parlementaire bibliotheken werkt voortaan samen met de Commonwealth Parliamentary Association. De eerste uitkomst is een artikel van de voorzitter in het tijdschrift The Parliamentarian. Meer gezamenlijke activiteiten zijn aangekondigd.",
+      "url": "https://www.ifla.org/news/iflaparl-collaboration-with-the-commonwealth-parliamentary-association/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-04T15:45:22+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 1,
+      "why_relevant": "Randnieuws over samenwerking tussen parlementaire bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "f149d1a9816a69c47c9bea56960de59f50650bede6a95fea328c31e21361011e",
+      "title": "Interview met Eli Burnstein over de betekenis van bekende citaten",
+      "summary": "Humorschrijver Eli Burnstein vertelt over zijn boek Phrased and Confused, waarin hij de herkomst en het misverstane gebruik van bekende citaten uitlegt. Hij bespreekt hoe elk citaat een eigen onderzoeksaanpak vroeg. Het gesprek is een boekbespreking voor taalliefhebbers.",
+      "url": "https://publiclibrariesonline.org/2026/12/burnstein/?utm_source=rss&utm_medium=rss&utm_campaign=burnstein",
+      "source_name": "Public Libraries Online",
+      "source_type": "rss",
+      "published": "2026-12-04T20:09:25+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 1,
+      "why_relevant": "Leestip voor collectie en uitleenpromotie, zonder directe link met AI.",
+      "also_covered_by": []
+    },
+    {
+      "id": "ba04b21d92e023972cb5d92b5bb92c43cf32d47e147258bdd608ca612ba8a2c7",
+      "title": "Robotstartup voor soldaten in problemen na ontslag medeoprichter en gemiste salarissen",
+      "summary": "Foundation Future Industries, een door Eric Trump gesteunde robotstartup, kampt met geldtekort en miste salarisbetalingen. De CEO ontsloeg een medeoprichter na vragen over een bedrijfslening voor een woning van 4,6 miljoen dollar. De ontslagen medeoprichter spant nu een rechtszaak aan.",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-04T20:37:49+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven"
+      ],
+      "importance": 1,
+      "why_relevant": "Randnieuws dat de hype rond AI-robotica relativeert.",
+      "also_covered_by": []
+    }
+  ]
+}
