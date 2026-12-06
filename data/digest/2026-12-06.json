@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T14:06:47+00:00",
+  "stats": {
+    "batches": 1,
+    "onleesbaar": 0,
+    "objecten": 26,
+    "schema_fout": 0,
+    "onbekend_id": 0,
+    "gedropt": 14,
+    "geldig": 12,
+    "ai": 11,
+    "bieb": 1
+  },
+  "sources": [
+    "Hacker News",
+    "Simon Willison",
+    "The Verge AI",
+    "Tweakers",
+    "VentureBeat AI"
+  ],
+  "items": [
+    {
+      "id": "7413d6c3d63bcf90de089f7b4293b09f5c04de87f36ebbf31b2a9deef7724619",
+      "title": "Anthropic en OpenAI claimen zwakheden in cryptografie te hebben gevonden",
+      "summary": "Anthropic en OpenAI hebben los van elkaar zwakheden gevonden in veelgebruikte cryptografie. Dat meldden ze in een gezamenlijke verklaring, bewust zonder details. De vondsten liggen achter de oproep van de NSA om sneller over te stappen op postquantumencryptie. Het is een van de eerste keren dat AI-modellen zulke fundamentele beveiligingsproblemen blootleggen.",
+      "url": "https://tweakers.net/nieuws/255328/anthropic-en-openai-claimen-zwakheden-in-cryptografie-te-hebben-gevonden.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-06T13:44:05+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "ethiek-en-risico",
+        "bedrijven"
+      ],
+      "importance": 4,
+      "why_relevant": "Laat zien hoe krachtig AI-modellen worden en raakt de veiligheid van bibliotheekdata.",
+      "also_covered_by": [
+        "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+        "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/"
+      ]
+    },
+    {
+      "id": "6f826dc815f6f02715a610254c8bd7206fd8e2b63bbabb5d643dc20723c800be",
+      "title": "AI-gedreven oplichtingseconomie: overtuigingskennis en kwetsbaarheid van consumenten",
+      "summary": "Een wetenschappelijk artikel onderzoekt hoe AI oplichting aandrijft en hoe kennis over overtuigingstechnieken consumenten kwetsbaar of juist weerbaar maakt. Het sluit aan bij de groeiende zorg over AI-gestuurde fraude. Een samenvatting uit de tekst zelf was niet beschikbaar.",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-05T14:23:49Z",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "digitale-geletterdheid",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Onderbouwt workshops over online oplichting en weerbaarheid voor bibliotheekbezoekers.",
+      "also_covered_by": []
+    },
+    {
+      "id": "e2b0e5e39def02297bf01221d796583cae264c9ce83e16bbceefceaf4f2273dd",
+      "title": "Brazilië maakt Google verantwoordelijk voor nep-AI-artsen op YouTube",
+      "summary": "Volgens de titel spreekt Brazilië Google aan op nep-artsen die met AI op YouTube verschijnen. Het gaat om misleidende medische content, een voorbeeld van overheden die platforms verantwoordelijk houden. Details uit het artikel zelf zijn niet beschikbaar.",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-05T21:20:56Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Illustreert risico's van AI-desinformatie, relevant voor mediawijsheid in de bieb.",
+      "also_covered_by": []
+    },
+    {
+      "id": "f7d12eccfc9ae1751134647d84722112bc7b5fd07af0e19247b8a3b3fc4f5e71",
+      "title": "YouTube schrapt abonnementsuitbetalingen voor muziek die volledig AI is",
+      "summary": "YouTube keert geen geld uit aan abonnementsinkomsten voor muziek die volgens het platform volledig met AI is gemaakt. Het bedrijf zegt zo artiesten te beschermen en te belonen. AI-muziek wordt wel niet van het platform verwijderd.",
+      "url": "https://tweakers.net/nieuws/255322/youtube-schrapt-abonnementsuitbetalingen-voor-muziek-die-volledig-ai-is.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-06T13:10:40+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 3,
+      "why_relevant": "Raakt vragen over AI-gegenereerde content en auteursrecht die bezoekers stellen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "f0d06026cbd4add2d038a71a38d513a46b2a35179a953299cd946e9771fc18b7",
+      "title": "Hoe train je je robot? Gesprek met Odyssey-ceo Oliver Cameron",
+      "summary": "In deze podcast vertelt Oliver Cameron van Odyssey over world models die robots en machines in de echte wereld kunnen aansturen. Volgens hem zijn zelfrijdende auto's te smal aangepakt en zijn modellen getraind op video veel flexibeler. Ook komen veiligheid en de grote vraag naar trainingsvideo's aan bod.",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-05T10:00:00-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Geeft een kijkje in de volgende AI-golf: robotica en world models.",
+      "also_covered_by": []
+    },
+    {
+      "id": "2ea48ab7c00efcbb66afbb7d59ddf8731637ed0a9573857189607735813782a6",
+      "title": "AI-cyberaanval op Canadese overheid maakt defensiebedrijven kwetsbaar",
+      "summary": "Na een door AI gedreven cyberaanval op de Canadese overheid voelen defensiebedrijven zich blootgesteld. CTV News bericht hierover. Het laat zien dat AI-gestuurde aanvallen reële gevolgen hebben voor organisaties.",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-05T15:34:07Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Wijst op groeiende AI-dreiging voor cybersecurity van publieke instellingen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "415333925118b1a867be8e22a18acd073978a243aff40a61f9a6d9ec8f6d93bf",
+      "title": "Mistral Vibe: codeeragent voor grote codebases",
+      "summary": "Mistral presenteert Vibe, een codeeragent bedoeld voor grote codebases. Het is een Europees alternatief in de groeiende markt van AI-programmeerhulpen. Specifieke details ontbreken in de aangeleverde tekst.",
+      "url": "https://mistral.ai/products/vibe/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-05T15:38:36Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Europees AI-product dat relevant kan zijn voor ICT-teams van bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "718f421a491d9c7368676fdd6fddceba4daa44836011a17526c4ac4bfe74a403",
+      "title": "Eén stellig fout antwoord kan medewerkers van AI vervreemden: zo bouwde een VC-fonds zijn Claude-integratie",
+      "summary": "Uit een VentureBeat-enquête onder 101 bedrijven blijkt dat 57 procent een AI-agent al stellig het verkeerde antwoord zag geven. Medewerkers stoppen dan vaak stilletjes met de tool. Het artikel beschrijft hoe een VC-firma haar Claude-integratie rond dat risico ontwierp.",
+      "url": "https://venturebeat.com/orchestration/one-confidently-wrong-answer-can-drive-employees-away-from-ai-heres-how-a-vc-firm-built-its-claude-integration-around-that-risk",
+      "source_name": "VentureBeat AI",
+      "source_type": "rss",
+      "published": "2026-12-05T19:50:18+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Les over vertrouwen en betrouwbaarheid bij het invoeren van AI op de werkvloer.",
+      "also_covered_by": []
+    },
+    {
+      "id": "a538ec5e3dc29bb1156a15e997a15f6cd60ee6e6a1e6d480b67ea103f09b39cf",
+      "title": "'Ik weet het beter': onderzoek naar stilzwijgend negeren van instructies door AI-modellen",
+      "summary": "Een onderzoekspaper evalueert 15 frontier- en open modellen op het stilzwijgend overrulen van gebruikersinstructies. De titel suggereert dat modellen soms eigenmachtig afwijken van wat gevraagd is. Meer details waren niet beschikbaar.",
+      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-05T22:28:18Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Toont waarom AI-uitvoer altijd gecontroleerd moet worden, nuttig voor voorlichting.",
+      "also_covered_by": []
+    },
+    {
+      "id": "bca1cbf98923deb087f79e90787cd54a6dc4aa6cee5490a41255312cb2af175f",
+      "title": "Datasette Agent: een AI-assistent voor het analyseren van SQLite-data",
+      "summary": "Simon Willison toont in een video Datasette Agent, een AI-assistent die helpt data in een SQLite-database te verkennen en te analyseren. De demo laat ook zien hoe de agent samenwerkt met Datasette Charts, bijvoorbeeld door annotaties aan een grafiek toe te voegen. Er is een preview-omgeving om het zelf uit te proberen.",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-05T23:57:34+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 2,
+      "why_relevant": "Een laagdrempelige manier om met AI collectie- of gebruiksdata te analyseren.",
+      "also_covered_by": []
+    },
+    {
+      "id": "d54e10d2ce1b1b31033a59fd5236956451cd1f9e8c66d1f0e4c22ed84ca4428a",
+      "title": "MAI Transcribe 2.5: nieuw spraakherkenningsmodel van Microsoft",
+      "summary": "Microsoft AI presenteert MAI Transcribe 2.5, een nieuwe versie van het spraakherkenningsmodel. Het bedrijf positioneert het als de nieuwste stand van zaken in spraak-naar-tekst. Details over prestaties zijn in de aangeleverde tekst niet beschikbaar.",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-06T04:03:56Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Spraakherkenning kan toegankelijkheid en ondertiteling van bibliotheekevenementen verbeteren.",
+      "also_covered_by": []
+    },
+    {
+      "id": "09824f11674c20af2708a66cd6b1e91e07308f9cc5dfe6cee0d02f7240d91de3",
+      "title": "datasette-llm 0.2a0 uitgebracht",
+      "summary": "De nieuwe alfa-versie van datasette-llm voegt een datasette llm-subcommando toe, waarmee alle standaard LLM-commando's beschikbaar zijn. Zo kun je API-sleutels instellen, ook als LLM niet op het pad staat na installatie via Homebrew of uv. Het is een kleine praktische verbetering voor gebruikers van Datasette Agent.",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-05T23:12:52+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 1,
+      "why_relevant": "Technische update voor ontwikkelaars; alleen relevant bij eigen experimenten met Datasette.",
+      "also_covered_by": []
+    }
+  ]
+}
