@@ -1,0 +1,403 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T16:34:18+00:00",
+  "stats": {
+    "batches": 2,
+    "onleesbaar": 0,
+    "objecten": 55,
+    "schema_fout": 0,
+    "onbekend_id": 0,
+    "gedropt": 35,
+    "geldig": 20,
+    "ai": 14,
+    "bieb": 6
+  },
+  "sources": [
+    "Ars Technica AI",
+    "Autoriteit Persoonsgegevens",
+    "Bibliotheeknetwerk (KB)",
+    "Computable",
+    "Hacker News",
+    "IFLA",
+    "Import AI",
+    "Infodocket",
+    "Kennisnet",
+    "MIT Technology Review — AI",
+    "Netwerk Mediawijsheid",
+    "Probiblio",
+    "Simon Willison",
+    "The Verge AI",
+    "Tweakers",
+    "VentureBeat AI"
+  ],
+  "items": [
+    {
+      "id": "7da6ee674e076445d61238b0bc43e60029f97465fe914296298459df3dd2b312",
+      "title": "AP waarschuwt: AI dreigt ongelijkheid fors te vergroten",
+      "summary": "De Autoriteit Persoonsgegevens waarschuwt in de zevende Rapportage AI & Algoritmes Nederland voor een tweedeling in de samenleving, omdat niet iedereen evenveel van AI kan profiteren. De toezichthouder vraagt het kabinet om een nationaal programma voor AI-kennis en AI-weerbaarheid. Dat gaat verder dan vaardigheid: mensen moeten ook informatie kunnen beoordelen en hun gegevens kunnen beschermen.",
+      "url": "https://www.computable.nl/2026/12/07/ai-dreigt-ongelijkheid-fors-te-vergroten-waarschuwt-ap/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-07T12:35:19+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "digitale-inclusie",
+        "digitale-geletterdheid"
+      ],
+      "importance": 5,
+      "why_relevant": "Een oproep tot AI-weerbaarheid voor iedereen raakt direct de maatschappelijke taak van bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "d9a1efafd4be97ef6dab0687b7819df19e0f80e94dd2a74e1e90637afb38790e",
+      "title": "AP: AI versnelt bijna onbeheersbaar, tweedeling in samenleving dreigt",
+      "summary": "De Autoriteit Persoonsgegevens stelt dat AI veel sneller ontwikkelt en wordt gebruikt dan verwacht. Niet iedereen kan de kansen even goed benutten, en de samenleving is daar onvoldoende op voorbereid. Daardoor dreigen bestaande maatschappelijke verschillen snel groter te worden.",
+      "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/ap-ai-versnelt-bijna-onbeheersbaar-tweedeling-samenleving-dreigt",
+      "source_name": "Autoriteit Persoonsgegevens",
+      "source_type": "rss",
+      "published": "2026-12-07T10:00:00+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico",
+        "digitale-inclusie"
+      ],
+      "importance": 4,
+      "why_relevant": "Toezichthouder waarschuwt voor een AI-kloof, precies het terrein van digitale inclusie in de bibliotheek.",
+      "also_covered_by": []
+    },
+    {
+      "id": "710f6d0858eb7439e4bab00c478ad9bdd0228e7f781a34cfce755390152097ae",
+      "title": "Chief scientist OpenAI: 'We moeten een stoppunt vaststellen'",
+      "summary": "Jakub Pachocki, chief scientist van OpenAI, waarschuwt voor een wapenwedloop in AI en pleit voor afspraken tussen bedrijven en landen. Hij stelt voor om de vooruitgang van labs te vergelijken met perplexity, een interne maat, en daarmee een mogelijke vertraging af te dwingen. Hij ziet de grote sprongen in wiskunde dit jaar als teken van wat nog komt.",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source_name": "MIT Technology Review — AI",
+      "source_type": "rss",
+      "published": "2026-12-07T11:21:08+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "bedrijven",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 4,
+      "why_relevant": "Een topman van OpenAI pleit zelf voor een rem op de AI-ontwikkeling.",
+      "also_covered_by": [
+        "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/"
+      ]
+    },
+    {
+      "id": "80a81712645ac02b4bb474b414fe79be9926d27bdb68861795e2660f8ddcd847",
+      "title": "NSA overweegt beperkingen op cryptografisch onderzoek met AI",
+      "summary": "De Amerikaanse NSA heeft AI-bedrijven voorgestelde regels laten zien. Die vragen veiligheidsmachtigingen voor medewerkers die gevoelig cryptografisch werk doen en geven de NSA een eerste inzage in belangrijke ontdekkingen. Google stopte in november met dit onderzoek, en OpenAI en Anthropic pauzeerden vergelijkbaar werk. Of de voorstellen bindend worden, is onduidelijk.",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-06T20:29:13Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico",
+        "onderzoek"
+      ],
+      "importance": 3,
+      "why_relevant": "Laat zien dat AI-modellen zwakheden in beveiliging vinden en overheden gaan ingrijpen.",
+      "also_covered_by": [
+        "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/7s3uaqjqicfox0xbkdpyceypycth73skjt02q1gv.html",
+        "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/rue655t41kgp95rpu7o3myl1b0rjwzt39xqfksw7.html"
+      ]
+    },
+    {
+      "id": "4639be25e8a56290f8b3fd257dd66644a611ccb0c1ac0f218b66cfbb24353470",
+      "title": "Decembernummer van IFLA Journal verschenen",
+      "summary": "Het decembernummer 2026 van IFLA Journal bevat onderzoek uit onder meer Polen, Zambia en Thailand naar de rol van bibliothecarissen bij AI en naar ethische en privacyvragen bij AI-diensten. Daarnaast zijn er bijdragen over klimaatgeletterdheid, cultureel erfgoed en openbare bibliotheken in Singapore. Het nummer verschijnt vlak voor het eeuwfeest van IFLA in 2027.",
+      "url": "https://www.ifla.org/news/out-now-december-2026-issue-of-ifla-journal/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-07T10:20:51+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "bibliotheek",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Internationaal onderzoek naar AI-rollen en privacy in bibliotheken, direct toepasbaar op eigen beleid.",
+      "also_covered_by": []
+    },
+    {
+      "id": "f39f160e0a7e374c3ff6a487e98e2355c2b88733797a28521e25c38d5a651d5c",
+      "title": "Tidal verwijdert 29 miljoen AI-nummers",
+      "summary": "Vanaf 9 december haalt streamingdienst Tidal alle nummers weg die vermoedelijk volledig door AI zijn gemaakt, naar schatting 29 miljoen stuks. Het proces is technisch lastig en duurt enkele weken. Tidal hoopt luisteraars te trekken die geen volledig gegenereerde muziek willen.",
+      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-07T14:27:44+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Raakt aan herkenning van AI-content, een thema voor mediawijsheid en muziekcollecties.",
+      "also_covered_by": []
+    },
+    {
+      "id": "629b8c5ec841b30ceee7472c4063d7a0bb21608c831b7c5e79b2507597dfefed",
+      "title": "Publieke AI-voorziening voor het funderend onderwijs",
+      "summary": "Kennisnet licht toe waarom het funderend onderwijs een eigen publieke AI-voorziening nodig heeft. Scholen gebruiken nu vooral commerciële, niet-Europese toepassingen en hebben weinig grip op de werking en inhoud daarvan. Een publieke voorziening moet scholen meer regie geven over AI in het onderwijs.",
+      "url": "https://www.kennisnet.nl/artificial-intelligence/publieke-ai-voorziening-voor-het-funderend-onderwijs/",
+      "source_name": "Kennisnet",
+      "source_type": "rss",
+      "published": "2026-12-07T15:04:41+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "onderwijs",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 3,
+      "why_relevant": "Toont de Nederlandse koers voor publieke AI, relevant voor bibliotheken die met scholen samenwerken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "670b073c59aee8386d6cb58cc863c9732f44645e73b8f2e5d0881b73ba8a7323",
+      "title": "Als AI-agents hun eigen werkwijze herschrijven, volstaat een eenmalige veiligheidscheck niet meer",
+      "summary": "Recursieve zelfverbetering van AI was lang een nichethema, vooral voor alignmentonderzoekers. Volgens dit artikel komt het onderwerp sneller dichterbij dan velen verwachtten. Daarmee wordt een eenmalige veiligheidsbeoordeling van AI-agents onvoldoende.",
+      "url": "https://venturebeat.com/orchestration/when-ai-agents-rewrite-their-own-workflows-a-one-time-safety-review-is-no-longer-enough",
+      "source_name": "VentureBeat AI",
+      "source_type": "rss",
+      "published": "2026-12-06T17:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "onderzoek"
+      ],
+      "importance": 2,
+      "why_relevant": "Geeft achtergrond bij veiligheidsdebatten over AI-agents die bibliotheekmedewerkers kunnen tegenkomen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "d0c76a0acf38c993a30f9ea5e17cce0eb1cab869a60a31d1058fd3f9764923cf",
+      "title": "Welkom in het tijdperk van AI-paranoia",
+      "summary": "Hollywood gebruikt steeds vaker AI, maar studio's zijn daar zelden open over. Daardoor zien kijkers AI waar die niet aantoonbaar is, zoals bij de nieuwe teaser van Shrek 5. Die argwaan laat zien hoe weinig vertrouwen er is in beelden en hoe belangrijk transparantie is.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-07T07:30:00-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Illustreert dalend vertrouwen in beeldmateriaal, een thema voor mediawijsheid.",
+      "also_covered_by": []
+    },
+    {
+      "id": "a9dadfdbcf6224b785cbd6ea6985db8e1154b4a024632b61d63b8d04eeaadc87",
+      "title": "Verslag expertsessie Stop online haat: samen bouwen aan een socialere online wereld",
+      "summary": "Netwerk Mediawijsheid en Diversion hielden op 30 november een expertsessie over online haat onder jongeren. Het ging om het doorbreken van de normalisering ervan en de rol van ouders, jongerenwerkers en influencers. Er is nu een verslag van de sessie.",
+      "url": "https://netwerkmediawijsheid.nl/verslag-expertsessie-stop-online-haat-hoe-bouwen-we-samen-aan-een-socialere-online-wereld/",
+      "source_name": "Netwerk Mediawijsheid",
+      "source_type": "rss",
+      "published": "2026-12-07T08:45:48+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "digitale-geletterdheid",
+        "onderwijs"
+      ],
+      "importance": 2,
+      "why_relevant": "Bruikbare inzichten voor mediawijsheidsactiviteiten met jongeren in de bibliotheek.",
+      "also_covered_by": []
+    },
+    {
+      "id": "e6aae02db740f9492729cde2971ba4deda87684b8721b1017504ff9169f2b6e0",
+      "title": "Kort: Logius kiest Info Support voor nieuwe Berichtenbox en meer",
+      "summary": "Logius heeft Info Support gekozen voor het beheer van de nieuwe Berichtenbox voor Burgers en Ondernemers, met een contract van 24,5 miljoen over vier jaar. Via de Berichtenbox ontvangen burgers digitale overheidspost. Het overzicht meldt verder onder meer een lancering van Topics AI en een hack bij stadspassen.",
+      "url": "https://www.computable.nl/2026/12/07/kort-logius-kiest-info-support-voor-nieuwe-berichtenbox/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-07T11:30:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "bedrijven",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 2,
+      "why_relevant": "Digitale overheidspost is iets waar bibliotheekbezoekers vaak hulp bij vragen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "eb91f0dbbc6e2be7e6fb7d1fad82df9369e4c599632e927b9c2b01ad00eeff3f",
+      "title": "Toolkit Jongerenparticipatie",
+      "summary": "Probiblio biedt een toolkit voor bibliotheekmedewerkers die buiten schooltijd met jongeren vanaf 15 jaar aan de slag willen. De toolkit volgt zeven fases met tips, achtergrond en werkmateriaal, en is een bewerking van een Antwerpse toolkit. Toegang krijg je op aanvraag via een Sharepoint-omgeving.",
+      "url": "https://www.probiblio.nl/toolkit-jongerenparticipatie/",
+      "source_name": "Probiblio",
+      "source_type": "rss",
+      "published": "2026-12-07T13:05:49+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 2,
+      "why_relevant": "Praktisch hulpmiddel om jongeren te betrekken bij bibliotheekactiviteiten, ook rond digitale thema's.",
+      "also_covered_by": []
+    },
+    {
+      "id": "ab92036d0ebc613e2c34032a14a03e83ae627c87f932c0bd78389e0029a09155",
+      "title": "De Overstap: digitale autonomie begint bij zelf kunnen en willen kiezen",
+      "summary": "Een opiniestuk over digitale soevereiniteit, dat verder kijkt dan datacenters en wetgeving. De auteur pleit voor zeggenschap over software en infrastructuur en voor de mogelijkheid om van leverancier te wisselen. Nederland is bijzonder afhankelijk van een handvol techbedrijven, al zijn er steeds meer initiatieven en open-sourceprojecten die dat kunnen veranderen.",
+      "url": "https://www.computable.nl/2026/12/07/de-overstap-digitale-autonomie-begint-bij-zelf-kunnen-en-willen-kiezen/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-07T14:00:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "open-source"
+      ],
+      "importance": 2,
+      "why_relevant": "Raakt aan de afhankelijkheid van grote techleveranciers, ook bij bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "190a055a1c79ec2493d66470a3991d4fcfad74722bccda345130807afb5e8870",
+      "title": "Import AI 484: semi-autonoom AI-onderzoek, Googles cel-LLM en een liefdesbrief aan een AI",
+      "summary": "Deze nieuwsbriefeditie bespreekt onder meer Higgs-Multilingual, een open benchmark van BosonAI die stemklonen in 110 talen test met opnames van ruim 8.000 sprekers. De beste modellen scoren vooral goed doordat ze bijna alle talen ondersteunen. Dat laat zien hoe makkelijk stemmen te klonen zijn, ook voor oplichting.",
+      "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
+      "source_name": "Import AI",
+      "source_type": "rss",
+      "published": "2026-12-07T14:02:45+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "open-source",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Stemklonen is een risico waar mediawijsheidsvoorlichting voor bezoekers rekening mee moet houden.",
+      "also_covered_by": []
+    },
+    {
+      "id": "b7b3b2eacde905bc04571d9b8a1d5b46ce38666ad51fe7c9b26b98303428e411",
+      "title": "Bekijk nu de vragenlijsten voor de Gegevenslevering Wsob 2026",
+      "summary": "Het Bibliotheeknetwerk heeft de vragenlijsten voor de Gegevenslevering Wsob 2026 gepubliceerd. Contactpersonen van bibliotheekorganisaties vinden er informatie over de planning en over het aanleveren en controleren van data voor DWH en Wijzer.",
+      "url": "https://www.bibliotheeknetwerk.nl/nieuws/bekijk-nu-de-vragenlijsten-voor-de-gegevenslevering-wsob-2026",
+      "source_name": "Bibliotheeknetwerk (KB)",
+      "source_type": "rss",
+      "published": "2026-12-07T14:39:22+01:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 2,
+      "why_relevant": "Praktische deadline-informatie voor bibliotheekorganisaties die jaarlijks data leveren.",
+      "also_covered_by": []
+    },
+    {
+      "id": "1500b5a9f0976cb9e48caa4263e7b4eeb8ba0053684ec993df3d719740b66194",
+      "title": "Presidentieel centrum van Biden komt in openbare bibliotheek van Wilmington",
+      "summary": "De stad Wilmington heeft met de Joe and Jill Biden Presidential Library Foundation afgesproken dat het presidentiële centrum in de openbare bibliotheek van de stad komt. Het monumentale gebouw uit meer dan een eeuw geleden wordt daarvoor verbouwd. Daarmee is de speculatie over een locatie elders in Wilmington of in Newark van de baan.",
+      "url": "https://www.infodocket.com/2026/12/07/bidens-presidential-center-to-be-housed-at-wilmington-public-library/",
+      "source_name": "Infodocket",
+      "source_type": "rss",
+      "published": "2026-12-07T14:51:04+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 2,
+      "why_relevant": "Een openbaar bibliotheekgebouw krijgt een nieuwe, nationale functie; interessant voor de rol van bibliotheekgebouwen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "24c259f4c9d09747ff745db560e0a295ac8316b41edd5adca138ac968a267dac",
+      "title": "Datasette Apps: eigen HTML- en JS-apps bouwen op je data in Datasette",
+      "summary": "Datasette Apps zijn HTML- en JavaScript-toepassingen die in een sandbox binnen Datasette draaien en beperkt queries op gekoppelde databases mogen uitvoeren. In een videodemo bouwt Simon Willison hiermee een dashboard op iNaturalist-waarnemingen van pelikanen.",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-06T21:40:29+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 1,
+      "why_relevant": "Mogelijk bruikbaar om bibliotheekdata snel in eigen dashboards te tonen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "28c43d2154a2bcc2de1c995b54a37b3ffbd9c67df8637fe497682415a5fc4387",
+      "title": "Herkenbare patronen in door AI gemaakte gebruikersinterfaces en hoe je ze vermijdt",
+      "summary": "Simon Willison wijst op een verzameling kenmerken van interfaces die door Claude zijn ontworpen, zoals hoofdletterkopjes in monospace, kaarten met gekleurde rand en wervende, onnodige teksten. Taylor Finley bundelde ze in een Gist die je aan een agent kunt geven voor een controleronde. Willison probeerde dit op een eigen project en vond nog een tekortkoming.",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-07T05:33:18+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools"
+      ],
+      "importance": 1,
+      "why_relevant": "Handig om AI-gemaakte webpagina's of tools voor de bibliotheek kritisch na te lopen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "66d3a8f1b877eda531cdcb6eaf5b56b0a1f52ca2aeb3d8d10f00e2d870d2742a",
+      "title": "HPE maakt netwerkbeheer autonomer met AI-agents",
+      "summary": "HPE breidt zijn zelfsturende netwerkarchitectuur uit met AI-agents die netwerkproblemen zelfstandig analyseren en oplossen. Beheerders bepalen met beleidsregels welke acties zonder toestemming mogen. Ook komt er een switchserie die lokaal kleine taalmodellen draait.",
+      "url": "https://www.computable.nl/2026/12/07/hpe-maakt-netwerkbeheer-autonomer-met-ai-agents/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-07T06:15:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 1,
+      "why_relevant": "Laat zien dat AI-agents in IT-beheer opkomen, interessant voor bibliotheek-ICT.",
+      "also_covered_by": []
+    },
+    {
+      "id": "a977b7845d5ecb9d8556636b2d5e380e61b3475049b0e32ce2765408002d4a28",
+      "title": "TCL experimenteert met npu in 320Hz-monitor voor ingebouwde upscaling",
+      "summary": "TCL brengt in China een monitor uit met een ingebouwde npu die beelden lokaal opschaalt. Het scherm kost omgerekend 459 euro en komt voorlopig niet naar de Benelux.",
+      "url": "https://tweakers.net/nieuws/255348/tcl-experimenteert-met-npu-in-320hz-monitor-voor-ingebouwde-upscaling.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-07T15:57:33+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 1,
+      "why_relevant": "Randnieuws over AI-hardware in consumentenapparatuur, nog niet beschikbaar in Nederland.",
+      "also_covered_by": []
+    }
+  ]
+}
