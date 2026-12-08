@@ -1,0 +1,695 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T16:09:22+00:00",
+  "stats": {
+    "batches": 2,
+    "onleesbaar": 0,
+    "objecten": 77,
+    "schema_fout": 0,
+    "onbekend_id": 0,
+    "gedropt": 40,
+    "geldig": 37,
+    "ai": 18,
+    "bieb": 19
+  },
+  "sources": [
+    "Ars Technica AI",
+    "Bibliotheekblad",
+    "Computable",
+    "Hacker News",
+    "IFLA",
+    "Infodocket",
+    "MIT Technology Review — AI",
+    "NOS Tech",
+    "Netwerk Mediawijsheid",
+    "OpenAI",
+    "Probiblio",
+    "Rijnbrink",
+    "Simon Willison",
+    "The Verge AI",
+    "Tweakers"
+  ],
+  "items": [
+    {
+      "id": "70793c59da1d5a6d9cfe1a5608184f00e7872b94fc7ac91f3142b4134be0c68b",
+      "title": "Geen verbod op AI in basisonderwijs, wel landelijke afspraken",
+      "summary": "Nederland verbiedt AI op basisscholen niet, ook al wilde een Kamermeerderheid generatieve AI voor leerlingen weren. In plaats daarvan komen er landelijke afspraken over het gebruik, zoals met educatieve AI. Het kabinet presenteerde daarnaast een regieplan voor digitalisering en AI in het funderend onderwijs, met als doel dat leerlingen AI alleen gebruiken als het het leren helpt.",
+      "url": "https://tweakers.net/nieuws/255364/nederland-krijgt-geen-verbod-op-ai-in-basisonderwijs-wel-landelijke-afspraken.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-07T18:34:12+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "onderwijs"
+      ],
+      "importance": 4,
+      "why_relevant": "Bepaalt de kaders waarbinnen bibliotheken scholen en leerlingen kunnen ondersteunen bij AI.",
+      "also_covered_by": [
+        "https://www.computable.nl/2026/12/08/kort-kabinet-grijpt-ai-regie-onderwijs-clouduitval-enorm-onderschat-en-meer/"
+      ]
+    },
+    {
+      "id": "bd5b56c913cc11f738fc7f9482b82bf04b40ceac21b4a4526f79996ff34eed7c",
+      "title": "De bibliotheek als oefenpartner voor de arbeidsmarkt",
+      "summary": "Probiblio onderzocht samen met ITTA UvA of bibliotheken de digitale kloof op de arbeidsmarkt kunnen verkleinen. Digitalisering en AI vragen steeds meer van de vaardigheden van werknemers. Het onderzoek bevat interviews met bibliotheken, werkgevers, werknemers en arbeidsmarktpartners in Noord- en Zuid-Holland.",
+      "url": "https://www.probiblio.nl/de-bibliotheek-als-oefenpartner-voor-de-arbeidsmarkt-een-kans-die-voor-het-oprapen-ligt/",
+      "source_name": "Probiblio",
+      "source_type": "rss",
+      "published": "2026-12-08T11:15:37+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "arbeidsmarkt",
+        "digitale-inclusie",
+        "onderzoek"
+      ],
+      "importance": 4,
+      "why_relevant": "Wijst een concrete rol voor bibliotheken aan bij digitale en AI-vaardigheden van werkenden.",
+      "also_covered_by": []
+    },
+    {
+      "id": "918b9d2d88687c08c6ceef2c99bc97b9f91a866bb35d00d5ce31ac5230b9d5d0",
+      "title": "AI-cryptografieschrik legt communicatieprobleem bloot",
+      "summary": "Vorige week zorgden door AI gevonden doorbraken in cryptografie voor onrust, mede door geheimzinnigheid en tegenstrijdige uitspraken van de NSA en anderen. Anthropic zou met Claude een manier hebben gevonden om geavanceerde roosterencryptie te kraken, maar daarvoor is een onvoorstelbaar grote quantumcomputer nodig. Het incident laat zien hoe slecht AI-risico's nu worden gecommuniceerd.",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source_name": "MIT Technology Review — AI",
+      "source_type": "rss",
+      "published": "2026-12-07T18:28:21+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "onderzoek"
+      ],
+      "importance": 3,
+      "why_relevant": "Laat zien hoe AI-risico's de beveiliging van gegevens van bibliotheekgebruikers kunnen raken.",
+      "also_covered_by": [
+        "https://tweakers.net/nieuws/255396/misbruik-van-zwakheid-die-ai-vond-in-cryptografie-vereist-geen-quantumcomputer.html",
+        "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/"
+      ]
+    },
+    {
+      "id": "b155a0b4a8837490d33d62c8d8aba523cd6b4acab159df12ba671c9521a32188",
+      "title": "Microsoft, Nvidia en OpenAI richten consortium op voor uitwisselbare AI-agents",
+      "summary": "De drie bedrijven starten het consortium Interoperable Context. Gebruikers moeten data en context kunnen delen tussen verschillende AI-agents en makkelijker kunnen overstappen. Ze hoeven dan instructies en documenten niet steeds opnieuw aan te leveren.",
+      "url": "https://tweakers.net/nieuws/255370/microsoft-nvidia-en-openai-willen-ai-agents-meer-uitwisselbaar-maken.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-07T19:37:10+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "tools"
+      ],
+      "importance": 3,
+      "why_relevant": "Vermindert mogelijk lock-in bij AI-diensten die bibliotheken overwegen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "6a8fb3d375a1a5028528c588f6da98ab9ae68b9dd996a67b4ff6492434a2ee8a",
+      "title": "Webapp voor live transcriptie met Cohere Transcribe 2",
+      "summary": "Cohere bracht Transcribe 2 uit, twee open spraakherkenningsmodellen onder Apache 2.0-licentie, waarvan één compacte variant. Simon Willison liet Claude een webapp bouwen die er live transcriptie bovenop zet door pauzes in de audio te detecteren. De code staat online.",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-07T21:46:56+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "open-source",
+        "tools"
+      ],
+      "importance": 3,
+      "why_relevant": "Open spraakherkenning kan bijvoorbeeld ondertiteling of verslaglegging bij bibliotheekevenementen goedkoper maken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "39fe381a46f76f2ce04748fd5c2f490959db298542d82d15566b8466015b3900",
+      "title": "Bibliotheekdiensten vernieuwen met AI: verslag van de Chinese bibliotheekconferentie 2026",
+      "summary": "Op de Chinese bibliotheekconferentie in Chengdu was een sessie gewijd aan AI in bibliotheekdiensten, met technologische toepassingen, praktijkervaringen en ethische reflectie. Mingyan Li van de University of Illinois Chicago schreef er een blog over voor de IFLA-commissie CPDWL.",
+      "url": "https://www.ifla.org/news/library-service-innovation-in-the-era-of-artificial-intelligence-blog-from-2026-chinese-library-annual-conference/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-07T23:49:47+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "evenement"
+      ],
+      "importance": 3,
+      "why_relevant": "Geeft een internationaal beeld van AI-toepassingen in bibliotheekdiensten.",
+      "also_covered_by": []
+    },
+    {
+      "id": "7db9133490f58e0f387a4628bba520f554806430bb81db3ea430075d8051ad64",
+      "title": "Oekraïense bibliotheken bouwen aan weerbaarheid tegen manipulatie",
+      "summary": "In een blogpost beschrijft Tetiana Hranchak van de Oekraïense bibliotheekvereniging hoe bibliotheken inwoners helpen weerbaar te zijn tegen desinformatie. De oorlog met Rusland gaat gepaard met voortdurende informatieaanvallen. Daardoor is mediawijsheid er extra urgent.",
+      "url": "https://www.ifla.org/news/wisdom-against-manipulation-how-ukrainian-libraries-build-information-resilience-blog-post-published/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-08T00:14:17+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "digitale-geletterdheid",
+        "bibliotheek"
+      ],
+      "importance": 3,
+      "why_relevant": "Praktijkvoorbeeld van bibliotheken die desinformatie bestrijden, bruikbaar bij AI-gestuurde nepinformatie.",
+      "also_covered_by": []
+    },
+    {
+      "id": "2d39319980d2f4594e85af146f94dbd4465f9a2685a8a181afb0167260a03832",
+      "title": "New York Times klaagt SpaceX aan om Grok en auteursrecht",
+      "summary": "De New York Times stapt naar de rechter omdat Grok artikelen uit de krant zou hebben gebruikt voor training en soms bijna letterlijk zou weergeven. Volgens de krant ontneemt dat verkeer en abonnementen. De zaak voegt zich bij de reeks rechtszaken over AI en auteursrecht.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-08T06:35:34-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Auteursrechtzaken bepalen mee hoe betrouwbaar en legaal AI-nieuwsbronnen zijn.",
+      "also_covered_by": []
+    },
+    {
+      "id": "702cee6b9e9ad8cd1affa8843869cf0896767f50f4b54a454bf7acb47f34fff3",
+      "title": "AI in WhatsApp waarschuwt gebruikers voortaan voor scams",
+      "summary": "Meta voert in WhatsApp een optionele AI-functie in die verdachte berichten herkent. Bij een mogelijke scam pauzeert de chat en krijgt de gebruiker extra informatie, zoals de locatie van de afzender. Dat raakt direct aan digitale weerbaarheid van burgers.",
+      "url": "https://tweakers.net/nieuws/255380/ai-in-whatsapp-waarschuwt-gebruikers-voortaan-voor-scams.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-08T08:22:50+01:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "tools",
+        "digitale-geletterdheid"
+      ],
+      "importance": 3,
+      "why_relevant": "Handig voorbeeld voor workshops over online oplichting en veilig appen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "e74285c586e7893c978e749d6700faa3927362a169a712c1b871c8c471cfc3d2",
+      "title": "Amazon en Microsoft aangewezen als gatekeepers voor cloud onder de DMA",
+      "summary": "De Europese Commissie wijst AWS en Azure definitief aan als gatekeepers. Ze krijgen zes maanden om te voldoen aan eisen rond interoperabiliteit, dataportabiliteit en transparantie, en mogen geen niet-gerelateerde diensten bundelen. Dat moet klanten meer keuzevrijheid geven, ook ten opzichte van Europese aanbieders.",
+      "url": "https://www.computable.nl/2026/12/08/amazon-en-microsoft-mogen-dominantie-in-cloud-niet-meer-uitbuiten/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-08T12:30:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Raakt de afhankelijkheid van Big Tech-clouds bij bibliotheken en gemeenten.",
+      "also_covered_by": []
+    },
+    {
+      "id": "c73c690366f72b9615e9d86e1cb73057e71aa0a8cf10b0af8b34d4e50b5506dc",
+      "title": "Wat zegt de wetenschap over hoe jongeren online media zelf ervaren",
+      "summary": "Netwerk Mediawijsheid vergelijkt verschillende onderzoeken waarin jongeren zelf vertellen hoe ze online en sociale media beleven. Het artikel zet de inzichten naast elkaar.",
+      "url": "https://netwerkmediawijsheid.nl/wat-zegt-de-wetenschap-over-hoe-jongeren-online-media-zelf-ervaren/",
+      "source_name": "Netwerk Mediawijsheid",
+      "source_type": "rss",
+      "published": "2026-12-08T12:34:04+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "onderzoek",
+        "digitale-geletterdheid"
+      ],
+      "importance": 3,
+      "why_relevant": "Onderbouwing voor mediawijsheidsactiviteiten voor jongeren in de bibliotheek.",
+      "also_covered_by": []
+    },
+    {
+      "id": "32a13c6c7233b8a99df5db09008c85bdd9151c68f3d848973b2613d09b64c05e",
+      "title": "Westfriese Bibliotheken ontwikkelen DIG(T)-beleid vanuit gastvrijheid",
+      "summary": "De Westfriese Bibliotheken begonnen vanuit hun merkwaarde gastvrijheid aan een breder traject over diversiteit, inclusie, gelijkwaardigheid en toegankelijkheid. Met het DIG-traject van Probiblio kwamen ze tot een beleidskader en actieplan. De grootste winst zit in bewustwording en een gedeeld beeld van inclusie.",
+      "url": "https://www.probiblio.nl/westfriese-bibliotheken-van-de-merkwaarde-gastvrijheid-naar-een-digt-beleid/",
+      "source_name": "Probiblio",
+      "source_type": "rss",
+      "published": "2026-12-08T12:52:15+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "digitale-inclusie",
+        "bibliotheek"
+      ],
+      "importance": 3,
+      "why_relevant": "Praktijkvoorbeeld voor bibliotheken die inclusiebeleid willen opzetten.",
+      "also_covered_by": []
+    },
+    {
+      "id": "a1e7ee54fce9393dbc1cb5cc549a5fae737e18147071de6a736877d6fdfb6b4a",
+      "title": "Fonds- en subsidieoverzicht voor bibliotheken",
+      "summary": "Probiblio verzamelt subsidies en regelingen voor bibliotheken op één plek, per thema geordend. Zo opent de regeling Leesbevordering van het Letterenfonds op 14 december 2026 en kan er € 25.000 tot € 50.000 worden aangevraagd. Het overzicht wordt regelmatig bijgewerkt.",
+      "url": "https://www.probiblio.nl/subsidies-voor-bibliotheken/",
+      "source_name": "Probiblio",
+      "source_type": "rss",
+      "published": "2026-12-08T14:24:38+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "subsidie-of-financiering",
+        "bibliotheek"
+      ],
+      "importance": 3,
+      "why_relevant": "Handig startpunt om financiering voor bibliotheekprojecten, ook digitale, te vinden.",
+      "also_covered_by": []
+    },
+    {
+      "id": "d937310dfc321ceea22e2ad77825c2c73805b2c89f0577573470fa91aefe422c",
+      "title": "Mensenrechtenorganisaties vragen AP om Microsoft aan te pakken om Israëlische surveillance-app",
+      "summary": "The Rights Forum en Ekō dienen een handhavingsverzoek in bij de Autoriteit Persoonsgegevens. Volgens een klokkenluider draait een surveillance-app van het Israëlische leger deels op Nederlandse Microsoft-datacentra, met mogelijk strijd met de AVG. Amnesty bevestigde het bewijs onafhankelijk.",
+      "url": "https://www.computable.nl/2026/12/07/microsoft-moet-stoppen-met-dataopslag-israelische-surveillance-app/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-07T15:09:31+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "ethiek-en-risico",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 2,
+      "why_relevant": "Raakt aan privacy en de rol van cloudleveranciers bij gegevensverwerking.",
+      "also_covered_by": []
+    },
+    {
+      "id": "b1dcbcc2f60c3f564d88493ef87e754ae2f8001f1c405a378eed9bd469733653",
+      "title": "Paradox geeft AI-gebruik toe in Crusader Kings 3-uitbreiding",
+      "summary": "De game director van Crusader Kings 3 geeft toe dat hij AI gebruikte voor ideeën en formuleringen in de DLC Silk & Silver. Fans merkten al weken dat de teksten niet klopten. Volgens hem ontbrak de gebruikelijke tweede controle, waardoor de kwaliteit tegenviel.",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-07T17:52:54+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Illustreert het belang van transparantie en menselijke controle bij AI-teksten.",
+      "also_covered_by": []
+    },
+    {
+      "id": "a75bcf2f4d8cbe5d233dd5083b0ac8ab4736770fb1e2e8c50ba05f90e9e6cba3",
+      "title": "New Yorkse scholen zetten AI-functies in Google Zoeken uit",
+      "summary": "Openbare scholen in New York schakelen de AI-functies in Google Zoeken uit. Het schoolbestuur zegt hiermee een standpunt in te nemen over AI in de klas. Het laat zien dat onderwijsinstellingen steeds vaker zelf grenzen stellen aan AI.",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-07T18:47:02Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderwijs",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 2,
+      "why_relevant": "Laat zien hoe instellingen grenzen stellen aan AI-zoekfuncties, relevant voor bibliotheekbeleid.",
+      "also_covered_by": []
+    },
+    {
+      "id": "7945d83fb147ec41f812a6475317d5dacc5d5066c25132aa08138a9299b2a427",
+      "title": "LLM-commandoregeltool met redeneren en OpenAI-eindpunten, plus koppeling met Datasette",
+      "summary": "Simon Willison laat in een video de twee grootste nieuwe functies van zijn tool LLM zien. De tool toont nu redeneertokens van modellen en kan met één commando prompts draaien tegen elke OpenAI-compatibele API. Dat maakt het makkelijk om lokale modellen uit te proberen.",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-07T23:57:32+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 2,
+      "why_relevant": "Handig voor wie lokaal en laagdrempelig met taalmodellen wil experimenteren.",
+      "also_covered_by": []
+    },
+    {
+      "id": "daa3f22836322ccfcec8537124437fec0d2a5087536b3431905182fa8ceaa341",
+      "title": "Instagram waarschuwt ouders bij contact van tieners met mogelijke sextortion-oplichters",
+      "summary": "Instagram waarschuwde tieners al bij accounts die op sextortion-oplichters lijken, en stuurt nu ook een melding naar hun ouders. De melding bevat hulpbronnen en helpt tieners de signalen te herkennen.",
+      "url": "https://www.theverge.com/tech/1051801/instagram-meta-sextortion-scam-accounts-teens-parent-alerts",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-08T07:00:00-05:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "digitale-geletterdheid",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Bruikbaar bij mediawijsheidsvoorlichting aan ouders en jongeren.",
+      "also_covered_by": []
+    },
+    {
+      "id": "4f3df09ef5fcd31f0e9deda8e9ace872211f67f3999efca22f072a77a89f32f8",
+      "title": "Roblox brengt AI-gametool Build uit in de VS",
+      "summary": "Met Roblox Build maken spelers via AI-prompts games op hun telefoon. De tool is nu beschikbaar in de VS voor leeftijdsgeverifieerde spelers van 9 jaar of ouder. Volgens Roblox maakten 1,3 miljoen spelers al meer dan 300.000 games, en in 2027 volgt een wereldwijde uitrol.",
+      "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-08T09:00:00-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Kinderen leren hiermee spelenderwijs creëren met AI, interessant voor jeugdactiviteiten.",
+      "also_covered_by": []
+    },
+    {
+      "id": "b647f99e469789ffd695fa01b197e70e60872eac6d546801717deafa210984b4",
+      "title": "Presentatie van 'New Frontiers on Freedom of Expression' op de boekenbeurs van Guadalajara",
+      "summary": "Op de boekenbeurs van Guadalajara is het open-access boek New Frontiers on Freedom of Expression gepresenteerd, een uitgave van IFLA en De Gruyter. Het bundelt wereldwijde perspectieven op censuur en vrijheid van meningsuiting. De presentatie vond plaats tijdens een bijeenkomst van de Mexicaanse bibliotheekvereniging AMBAC.",
+      "url": "https://www.ifla.org/news/lanzamiento-de-new-frontiers-on-freedom-of-expression-en-guadalajara/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-08T09:27:37+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Open-access naslagwerk over censuur en de rol van bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "a0a4aad6b470ab1cff3e96b6052bc029d39fd117ec5f69bdebb57f28275145bd",
+      "title": "Eenmalig magazine 'Lees iets!' over jongeren die wél lezen verschenen",
+      "summary": "Probiblio brengt het gratis magazine Lees iets! uit, met verhalen van jongeren en bibliotheekmedewerkers, inzichten van wetenschappers en praktische tips. Het wil een positiever tegenwicht bieden aan het zorgelijke beeld na de PISA-resultaten. Het wordt verspreid onder bibliotheken in Noord- en Zuid-Holland en is online te lezen.",
+      "url": "https://www.probiblio.nl/gelanceerd-eenmalig-magazine-over-jongeren-die-wl-lezen/",
+      "source_name": "Probiblio",
+      "source_type": "rss",
+      "published": "2026-12-08T09:30:00+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 2,
+      "why_relevant": "Gratis inspiratie om jongeren beter te bereiken in de bibliotheek.",
+      "also_covered_by": []
+    },
+    {
+      "id": "19966c18c52a6b42c0c7a5ae9b882a985d7c806e1c443b2795d45493b3e98d76",
+      "title": "Van onderbuikgevoel naar onderbouwde marketing bij Bibliotheek Gelderland Zuid",
+      "summary": "Tijdens een MarketingKracht-bijeenkomst liet Bibliotheek Gelderland Zuid zien hoe ze data gebruikt voor marketingkeuzes. Het uitgangspunt zijn impactdoelen uit het beleidsplan, waaraan elke activiteit wordt gekoppeld. Data helpt vooral om bewustere keuzes te maken, niet om meer te doen.",
+      "url": "https://www.rijnbrink.nl/actueel/nieuws/van-onderbuikgevoel-naar-onderbouwde-marketing-hoe-bibliotheek-gelderland-zuid-data-inzet/",
+      "source_name": "Rijnbrink",
+      "source_type": "rss",
+      "published": "2026-12-08T11:02:34+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 2,
+      "why_relevant": "Voorbeeld van datagedreven werken in een bibliotheek, een opstap naar slimmer data-gebruik.",
+      "also_covered_by": []
+    },
+    {
+      "id": "22e7eeedf19760cd2588189c112dc319ba2467d1ba259e42b44f56888aec8579",
+      "title": "In memoriam: Piet Schoots (1929-2026)",
+      "summary": "Piet Schoots, oud-directeur van de Bibliotheek Rotterdam, is op 97-jarige leeftijd overleden. Hij leidde de bouw van de Centrale Bibliotheek, die in 1993 opende, en was internationaal actief binnen IFLA. Hans van Velzen blikt terug op zijn loopbaan.",
+      "url": "https://bibliotheekblad.nl/in-memoriam-piet-schoots-1919-2026/",
+      "source_name": "Bibliotheekblad",
+      "source_type": "rss",
+      "published": "2026-12-08T13:17:49+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 2,
+      "why_relevant": "Eerbetoon aan een invloedrijke figuur uit de Nederlandse bibliotheekgeschiedenis.",
+      "also_covered_by": []
+    },
+    {
+      "id": "c4aab5965281ca418b4e97d7c3136e0af44371fa182421cb65b25b837d84fdf6",
+      "title": "PEN America: censuur op Amerikaanse universiteiten wordt dieper verankerd",
+      "summary": "PEN America stelt in een nieuw rapport dat de politieke controle over Amerikaanse hogescholen en universiteiten in 2026 is toegenomen. Dat gebeurt via staatswetten, federale financieringsdruk en campusbeleid dat verder gaat dan de wet vraagt. Boeken verdwijnen uit cursussen, opleidingen sluiten en studenten mogen bepaalde onderzoeksonderwerpen niet kiezen.",
+      "url": "https://www.infodocket.com/2026/12/08/pen-america-new-higher-education-report-finds-deeper-censorship-on-college-campuses-americas-censored-campuses-2026-dismantling-the-safeguards-for-academic-freedom/",
+      "source_name": "Infodocket",
+      "source_type": "rss",
+      "published": "2026-12-08T14:01:00+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "onderwijs"
+      ],
+      "importance": 2,
+      "why_relevant": "Raakt aan vrije toegang tot informatie, een kernwaarde van bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "dcd1700333dc2322981956580dce8f71d6989f681f4b8c4e261e6e19c8a3c6b5",
+      "title": "Nvidia vraagt uitstel voor kwartaalcijfers vanwege zwakke interne controles",
+      "summary": "Nvidia heeft uitstel gevraagd voor het indienen van de kwartaalcijfers bij de SEC, omdat de interne controles tekortschieten. Dat hangt samen met het schandaal rond topman Jensen Huang en zijn relatie met een vermeende Chinese spion. Het is zeer uitzonderlijk voor het bedrijf.",
+      "url": "https://nos.nl/l/2642883",
+      "source_name": "NOS Tech",
+      "source_type": "rss",
+      "published": "2026-12-08T14:04:29+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Onrust bij de grootste AI-chipmaker kan de AI-markt breder raken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "b35293f9a404911f404b06ba751b5ab476b6b0f0d7557e7881126eb8e5e2aba3",
+      "title": "Terugblik op 2026 van Netwerk Mediawijsheid",
+      "summary": "Netwerk Mediawijsheid blikt terug op het afgelopen jaar, met onder meer drie jaar Digitale Balans en de 17e Week van de Mediawijsheid. Het verslag vat samen wat het netwerk heeft bereikt en geleerd.",
+      "url": "https://netwerkmediawijsheid.nl/verslag-dit-was-het-2026-van-netwerk-mediawijsheid/",
+      "source_name": "Netwerk Mediawijsheid",
+      "source_type": "rss",
+      "published": "2026-12-08T14:11:54+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "digitale-geletterdheid"
+      ],
+      "importance": 2,
+      "why_relevant": "Overzicht van mediawijsheidsinitiatieven waar bibliotheken bij kunnen aansluiten.",
+      "also_covered_by": []
+    },
+    {
+      "id": "72fa1703e7adb76aa2b8fa1ce58be414e58e07fdff22c14bcecb422592a64ffa",
+      "title": "Smokkelaars voeren AI-chips via Europa naar China",
+      "summary": "Volgens de Financial Times gebruiken Chinese smokkelaars Europese landen als doorvoerroute voor geavanceerde AI-chips. Dat komt doordat de Amerikaanse overheid de routes via Zuidoost-Azië strenger aanpakt. De exportbeperkingen blijken dus omzeild te worden.",
+      "url": "https://tweakers.net/nieuws/255394/smokkelaars-sluizen-ai-chips-via-europa-naar-china.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-08T14:31:00+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Achtergrond bij de geopolitiek rond AI-hardware, met Europa als schakel.",
+      "also_covered_by": []
+    },
+    {
+      "id": "d9df2c4dff475d7e57d3b98abb546ec2f316fb181f4f967c5b12eacb712f1af3",
+      "title": "Een AI-workflow is pas overdraagbaar als iemand anders haar veilig kan stoppen",
+      "summary": "Een geslaagde demo is niet genoeg om een AI-workflow op te leveren. Het artikel noemt zeven eisen, zoals een leesbare werkkaart en herkenbare statussen. Zo kan een collega het werk overnemen als bronnen ontbreken of uitkomsten twijfelachtig zijn.",
+      "url": "https://www.computable.nl/2026/12/08/ai-workflow-is-pas-overdraagbaar-als-iemand-anders-haar-kan-stoppen/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-08T15:30:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "tools"
+      ],
+      "importance": 2,
+      "why_relevant": "Praktische checklist voor wie AI-toepassingen binnen de bibliotheek wil inrichten en overdragen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "036750d419e7c657ab32fb036b7978e6c01ad846b9632d93c5864d49546be8c8",
+      "title": "Microsoft schrapt automatische volumekortingen",
+      "summary": "Vanaf 1 maart 2027 hanteert Microsoft één startprijs, ongeacht de omvang van de licentieovereenkomst. Gartner schat dat de baseline-kosten 18 tot 60 procent kunnen stijgen. Organisaties moeten hun contract- en cloudstrategie heroverwegen.",
+      "url": "https://www.computable.nl/2026/12/08/microsoft-schrapt-volumekortingen/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-08T16:00:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "bedrijven",
+        "subsidie-of-financiering"
+      ],
+      "importance": 2,
+      "why_relevant": "Kan de kosten van Microsoft-licenties en Copilot voor bibliotheken verhogen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "d21e7b97af18e764c9bd727917b1afd7e5508263373a1d608456d2f28b3e1274",
+      "title": "datasette-llm 0.3a0 uitgebracht",
+      "summary": "In de nieuwe alfaversie van datasette-llm kunnen gebruikers met de juiste rechten per doel het standaardmodel kiezen en modellen toestaan of blokkeren. Wijzigingen worden bijgehouden in een geschiedenis.",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-07T07:03:41+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 1,
+      "why_relevant": "Technische release, alleen interessant voor wie zelf met Datasette werkt.",
+      "also_covered_by": []
+    },
+    {
+      "id": "cad16d3d530a67baeb377c186184a88488ad67d12e58c29ce4300bd95e61100b",
+      "title": "Cisco en Thales bouwen aan Europees datacenter in de ruimte",
+      "summary": "Cisco en Thales Alenia Space willen begin jaren 2030 een netwerk van datacenters in een baan om de aarde hebben. Rekenkracht, opslag en AI-verwerking vinden dan deels buiten de aarde plaats. Het platform sluit aan op bestaande netwerken op aarde.",
+      "url": "https://www.computable.nl/2026/12/07/cisco-en-thales-bouwen-aan-europees-datacenter-in-de-ruimte/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-07T14:30:33+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "bedrijven"
+      ],
+      "importance": 1,
+      "why_relevant": "Randnieuws over toekomstige AI-infrastructuur, nog ver van de bibliotheekpraktijk.",
+      "also_covered_by": []
+    },
+    {
+      "id": "22b53377c49966e6dc3a0c6479bcb0d2b89e47fb17b0b49f9c493e3ded719a16",
+      "title": "New York Public Library verwerft archief uit de nalatenschap van Miles Davis",
+      "summary": "De New York Public Library for the Performing Arts heeft een belangrijke collectie van Miles Davis verworven, met handgeschreven partituren en schetsboeken uit 1959-1964. Na verwerking wordt het materiaal gratis toegankelijk. De aankoop valt samen met de honderdste geboortedag van Davis.",
+      "url": "https://www.infodocket.com/2026/12/07/musicians-the-new-york-public-library-for-the-performing-arts-acquires-landmark-archival-collection-from-the-miles-davis-estate/",
+      "source_name": "Infodocket",
+      "source_type": "rss",
+      "published": "2026-12-07T16:46:26+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 1,
+      "why_relevant": "Erfgoednieuws uit het bibliotheekveld, zonder directe link met AI.",
+      "also_covered_by": []
+    },
+    {
+      "id": "e4d964e8e6b63dc81461a4db79cd659fe67491207200f7328bc728c066556336",
+      "title": "Podcastinterview met IFLA-bestuurslid Jan Richards over haar loopbaan",
+      "summary": "De IFLA-commissie CPDWL publiceerde een podcastgesprek met Jan Richards, bestuurslid van IFLA en winnaar van de Scroll of Excellence 2025. Ze blikt terug op haar loopbaan en vertelt over haar vele hobby's.",
+      "url": "https://www.ifla.org/news/a-stellar-career-and-how-many-hobbies-podcast-interview-with-jan-richards/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-08T02:45:48+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 1,
+      "why_relevant": "Persoonlijk portret uit het internationale bibliotheekveld, weinig AI-relevantie.",
+      "also_covered_by": []
+    },
+    {
+      "id": "9d9823e93f22dcd61429d201f04c2608fbd34daff3296a2ba580357cd9a4a51c",
+      "title": "Beleggingsfirma Millennium breidt toegang tot OpenAI-modellen uit",
+      "summary": "Millennium krijgt via een meerjarige overeenkomst meer toegang tot ChatGPT en Codex. OpenAI-ingenieurs blijven met de teams van de beleggingsfirma samenwerken. Het laat zien dat AI-aanbieders zich steeds meer richten op grote zakelijke klanten.",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source_name": "OpenAI",
+      "source_type": "rss",
+      "published": "2026-12-08T05:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven"
+      ],
+      "importance": 1,
+      "why_relevant": "Randnieuws over zakelijk gebruik van AI, weinig relevant voor bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "504d361d32a218fbc2998268e7d7f860505ce3bd6a4f430ac46d56d2756fd8d2",
+      "title": "De leesreis van Will-Limba: van striplezer naar leescoach",
+      "summary": "Leescoach, schrijver en illustrator Will-Limba Moleka vertelt hoe hij als jongere weer plezier in lezen kreeg. Met zijn leesclub Read & Relax verbindt hij lezen met muziek, kunst en cultuur. Het interview komt uit het magazine Lees iets!.",
+      "url": "https://www.probiblio.nl/de-leesreis-van-will-limba-van-striplezer-naar-leescoach/",
+      "source_name": "Probiblio",
+      "source_type": "rss",
+      "published": "2026-12-08T09:30:00+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 1,
+      "why_relevant": "Inspiratie voor leesbevordering bij jongeren, zonder AI-component.",
+      "also_covered_by": []
+    },
+    {
+      "id": "fde920a78a69a2dfff1681ccffe501f7382b4a2e47223fbc8e522200052e451d",
+      "title": "Young Adult-literatuur: 'YA is nu zelf een jongere'",
+      "summary": "Onderzoeker en docent Linda Ackermans legt uit dat Young Adult eerder een marktsegment dan een genre is, gericht op jongeren vanaf ongeveer vijftien jaar. Ze bespreekt typische kenmerken zoals adolescente hoofdpersonen en thema's als vriendschap en identiteit. Het interview komt uit het magazine Lees iets!.",
+      "url": "https://www.probiblio.nl/young-adult-literatuur-ya-is-nu-zelf-een-jongere/",
+      "source_name": "Probiblio",
+      "source_type": "rss",
+      "published": "2026-12-08T09:30:00+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek",
+        "onderzoek"
+      ],
+      "importance": 1,
+      "why_relevant": "Achtergrond bij YA-collecties, maar zonder verband met AI.",
+      "also_covered_by": []
+    },
+    {
+      "id": "182a429f6d5cf00cf6b66dd5076cb1fe1655f6bbeb1885acd8446bc2a04c5e3b",
+      "title": "Slim samenwerken met collega's met een jaarplanning",
+      "summary": "Probiblio geeft handvatten om met collega's een jaarplanning voor content te maken. Zo breng je structuur aan in activiteiten en themakeuzes en voorkom je ad-hoc verzoeken. Het artikel beschrijft de stappen en soorten jaarkalenders.",
+      "url": "https://www.probiblio.nl/slim-samenwerken-met-collegas-met-een-jaarplanning/",
+      "source_name": "Probiblio",
+      "source_type": "rss",
+      "published": "2026-12-08T12:23:24+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 1,
+      "why_relevant": "Praktische marketingtips, zonder verband met AI.",
+      "also_covered_by": []
+    }
+  ]
+}
