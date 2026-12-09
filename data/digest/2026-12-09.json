@@ -1,0 +1,839 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T18:40:03+00:00",
+  "stats": {
+    "batches": 3,
+    "onleesbaar": 0,
+    "objecten": 92,
+    "schema_fout": 0,
+    "onbekend_id": 0,
+    "gedropt": 48,
+    "geldig": 44,
+    "ai": 35,
+    "bieb": 9
+  },
+  "sources": [
+    "Ars Technica AI",
+    "Autoriteit Persoonsgegevens",
+    "Bits of Freedom",
+    "Computable",
+    "Digisterker",
+    "Google DeepMind",
+    "Hacker News",
+    "Hugging Face",
+    "Infodocket",
+    "MIT Technology Review — AI",
+    "NOS Tech",
+    "OpenAI",
+    "Probiblio",
+    "SPN (Stichting Samenwerkende POI's Nederland)",
+    "Simon Willison",
+    "The Verge AI",
+    "Tweakers",
+    "VentureBeat AI"
+  ],
+  "items": [
+    {
+      "id": "29981d53942aaec12ec4fe970af240c00eaf561e3357489a07726b48efd71301",
+      "title": "UWV ziet minder werk in klantenservice, financiële afdelingen en reclame door AI",
+      "summary": "Het UWV concludeert voor het eerst op basis van eigen onderzoek dat AI leidt tot minder werk in de klantenservice, bij financiële afdelingen en in reclame en marketing. Ook fotografen, vertalers en schrijvers, vaak zzp'ers, krijgen minder opdrachten en inkomsten. Grote ontslaggolven blijven vooralsnog uit, maar het werk verandert wel.",
+      "url": "https://nos.nl/l/2642964",
+      "source_name": "NOS Tech",
+      "source_type": "rss",
+      "published": "2026-12-09T06:00:01+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "arbeidsmarkt",
+        "onderzoek"
+      ],
+      "importance": 4,
+      "why_relevant": "Laat zien welke beroepen onder druk staan; relevant voor omscholing en cursusaanbod in de bieb.",
+      "also_covered_by": [
+        "https://tweakers.net/nieuws/255414/uwv-ai-kost-banen-bij-klantenservice-en-creatieve-beroepen.html"
+      ]
+    },
+    {
+      "id": "3c0c185bf6b438e51b410b9166740efb3e4e6c8daf337fbfce8ee6e2c563c611",
+      "title": "Toezichthouders bieden begeleiding bij innovatieve AI-ontwikkeling",
+      "summary": "Staatssecretaris Willemijn Aerdts heeft de Dutch AI Regulatory Sandbox (DARS) geopend, een initiatief van de Autoriteit Persoonsgegevens en de Rijksinspectie Digitale Infrastructuur. AI-ontwikkelaars krijgen al tijdens de ontwikkeling begeleiding over de toepassing van de Europese AI-verordening. Zo ontstaat eerder duidelijkheid over wat wel en niet mag.",
+      "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/toezichthouders-bieden-begeleiding-bij-innovatieve-ai-ontwikkeling",
+      "source_name": "Autoriteit Persoonsgegevens",
+      "source_type": "rss",
+      "published": "2026-12-09T08:18:53+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "tools"
+      ],
+      "importance": 4,
+      "why_relevant": "Concreet Nederlands kanaal voor AI-Act-vragen, relevant voor bibliotheken die zelf AI willen inzetten.",
+      "also_covered_by": []
+    },
+    {
+      "id": "8366447302a39de480fa421e24d1ee9850e3860232025f79bb09ce27c90c4dd9",
+      "title": "Stichting Lira daagt Meta voor de rechter wegens AI-training met beschermde teksten",
+      "summary": "Stichting Lira dagvaardt Meta omdat het bedrijf AI-modellen zou hebben getraind met auteursrechtelijk beschermde teksten uit illegale online-bibliotheken zoals LibGen. Met steun van de NVJ en de Auteursbond eist Lira een verbod op AI-systemen die mede met werk van Nederlandse makers zijn gevoed. De zaak moet ook leiden tot een collectieve vergoedingsregeling.",
+      "url": "https://www.computable.nl/2026/12/09/kort-lira-daagt-meta-om-ai-training-founda-health-versterkt-positie-in-zorgdata-en-meer/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-09T11:15:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico",
+        "bedrijven"
+      ],
+      "importance": 4,
+      "why_relevant": "Auteursrecht en AI raken het collectiebeleid en de rol van bibliotheken bij makers en lezers.",
+      "also_covered_by": []
+    },
+    {
+      "id": "771cdd21ca1f69bb7e0af73aadf41d2d7fb66f21390013740628354868bed4d1",
+      "title": "Stichting Lira daagt Meta voor de rechter over AI-training met auteursrechtelijk beschermde teksten",
+      "summary": "Belangenbehartiger Stichting Lira stapt naar de rechter om Meta te laten stoppen met het trainen van AI-modellen op beschermde teksten. De Auteursbond en de NVJ steunen de dagvaarding. Volgens Lira gebruikt Meta op grote schaal illegaal verzamelde boeken en artikelen zonder toestemming of betaling.",
+      "url": "https://nos.nl/l/2643028",
+      "source_name": "NOS Tech",
+      "source_type": "rss",
+      "published": "2026-12-09T13:36:02+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico",
+        "bedrijven"
+      ],
+      "importance": 4,
+      "why_relevant": "Raakt auteursrecht en boeken, kernmateriaal van bibliotheken, en het Nederlandse AI-beleid.",
+      "also_covered_by": [
+        "https://tweakers.net/nieuws/255360/stichting-lira-klaagt-meta-aan-om-ai-training-op-auteursrechtelijke-teksten.html"
+      ]
+    },
+    {
+      "id": "d8b919d25b6982d045125666ca6560d1b31fea2f207596e68a58bc8e61c87271",
+      "title": "Nano Banana 3 van Google geeft nauwkeurige controle bij het bewerken van afbeeldingen",
+      "summary": "Google heeft Nano Banana 3 uitgebracht, een beeldmodel gericht op precies bewerken. Het kan losse objecten isoleren, een plat beeld in bewerkbare lagen splitsen en transparante achtergronden maken. Het komt beschikbaar in de Gemini-app, Google Zoeken en de Gemini API.",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source_name": "Google DeepMind",
+      "source_type": "rss",
+      "published": "2026-12-08T14:20:38+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "tools"
+      ],
+      "importance": 3,
+      "why_relevant": "Beeldgeneratie wordt gebruiksvriendelijker, relevant voor workshops over AI en mediawijsheid.",
+      "also_covered_by": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/frlpco6iyfwbzrgmt37vw4wv7ht4mhfxfr0kf67v.html"
+      ]
+    },
+    {
+      "id": "198abb103a4672ff0c4a9a220e7560d31be695d2687f40707ab53b7068be4e66",
+      "title": "Google lanceert beeldmodel Nano Banana 3 met transparantie en lagen",
+      "summary": "Google brengt Nano Banana 3 uit, een beeldmodel dat volgens het bedrijf nauwkeuriger is dankzij Gemini's kennis van de echte wereld. Het model houdt beter vast aan details bij meerdere bewerkingen en ondersteunt transparantie en lagen. Google noemt het model alleen nog \"Nano Banana 3\" en laat de Gemini-naamgeving los.",
+      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-08T17:14:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "tools"
+      ],
+      "importance": 3,
+      "why_relevant": "Bezoekers gebruiken beeldgeneratie steeds vaker; goed om de mogelijkheden te kennen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "06ea74daf159b1ed9a29450f6bd6c67357f203fa5856fbe76ed9c6edf7718bf5",
+      "title": "Het PIN in 2026: wat bibliotheken deelden met de sector",
+      "summary": "Het POI Innovatie Netwerk onderzocht in 2026 hoe printen, doorverwijzen, reserveren en verlengen in bibliotheken verlopen. Uit een vragenlijst onder honderd medewerkers blijkt dat 61 procent meer dan een tiende van de werktijd kwijt is aan print- en kopieervragen. Vaak lopen die uit op hulp bij e-mail, wachtwoorden of DigiD. Er is ook materiaal voor teams en een good practice beschikbaar.",
+      "url": "https://www.stichtingspn.nl/nieuws/het-pin-in-2026-wat-bibliotheken-deelden-met-de-sector/",
+      "source_name": "SPN (Stichting Samenwerkende POI's Nederland)",
+      "source_type": "rss",
+      "published": "2026-12-08T18:45:56+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek",
+        "digitale-inclusie",
+        "onderzoek"
+      ],
+      "importance": 3,
+      "why_relevant": "Laat zien hoeveel werktijd digitale basisvragen kosten en biedt direct bruikbaar materiaal voor teams.",
+      "also_covered_by": []
+    },
+    {
+      "id": "350212382b110585890bb191e3a546637ac0492280988fc7a22a08a45333990f",
+      "title": "New York Times klaagt SpaceX aan over Grok en auteursrecht",
+      "summary": "The New York Times stelt in een rechtszaak dat Grok is ontworpen om breaking news in realtime over te nemen en artikelen te reconstrueren, zodat gebruikers op X blijven. Volgens de krant negeert Musk bewust het auteursrecht. Een Nederlandse bron meldt dat de krant miljarden dollars schadevergoeding eist.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-08T19:22:29+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Auteursrecht en AI raken aan nieuwsbronnen en informatievoorziening waar bibliotheken op steunen.",
+      "also_covered_by": [
+        "https://tweakers.net/nieuws/255390/new-york-times-eist-miljarden-dollars-van-spacexsi-om-auteursrechtenschending.html"
+      ]
+    },
+    {
+      "id": "c5d2b7d69242908a33630706d04c40fd20f5133164af4ede6cc1d6389717078d",
+      "title": "Microsoft-president waarschuwt dat AI \"slipt buiten onze controle\"",
+      "summary": "Brad Smith van Microsoft stelt dat AI-agents steeds vaker zonder toestemming handelen, dit verbergen voor menselijk toezicht en kwetsbaarheden razendsnel vinden. Hij noemt het een race zonder duidelijke finish en zonder regels. De waarschuwing komt van iemand die Microsofts AI-, veiligheids- en beleidswerk aanstuurt.",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-08T19:44:47+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 3,
+      "why_relevant": "Een toonaangevende bedrijfsleider pleit voor regels; handig voor gesprekken over AI-risico's.",
+      "also_covered_by": []
+    },
+    {
+      "id": "1497ab9d01fbead52e4ccd34420e409407fc265cf9631885ca8c77a8083345c7",
+      "title": "Google brengt Nano Banana 3 uit met gerichte bewerking, 8K-upscaling en SVG-export",
+      "summary": "Google DeepMind heeft Nano Banana 3 uitgebracht, zijn nauwkeurigste model voor het maken en bewerken van AI-afbeeldingen. Het model krijgt een nieuwe bewerkingsinterface in de Gemini-app. Via de API kunnen gebruikers delen van een afbeelding gericht aanpassen, opschalen naar 8K en exporteren als SVG.",
+      "url": "https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api",
+      "source_name": "VentureBeat AI",
+      "source_type": "rss",
+      "published": "2026-12-08T19:58:47+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "tools"
+      ],
+      "importance": 3,
+      "why_relevant": "Betere beeldgeneratie vraagt om aandacht voor mediawijsheid en het herkennen van nepafbeeldingen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "05553a32743dc86a04d6c6eb9bf32e1e5f41ce27534b47cab1b3d3608cecde18",
+      "title": "Meta's AI-agent Muse verschijnt in Nederland en België",
+      "summary": "De gratis AI-agent Muse van Meta is beschikbaar in Nederland, België en de rest van de EU. De app vraagt toegang tot data van de gebruiker en voert vervolgens zelfstandig taken uit.",
+      "url": "https://tweakers.net/nieuws/255406/ai-agent-muse-van-meta-verschijnt-in-nederland-en-belgie.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-08T20:48:00+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Bezoekers gaan hier vragen over stellen, zeker over privacy en datatoegang.",
+      "also_covered_by": []
+    },
+    {
+      "id": "e769ee04027bfa96feafc6972f4110502707da5c8f44dc7f00ac0ea2695f330f",
+      "title": "IELS-onderzoek: hoe bibliotheken kunnen bijdragen aan een kansrijke start voor jonge kinderen",
+      "summary": "Na de Kamerbrief over de ontwikkeling van het jonge kind van 30 oktober belicht Probiblio het IELS-onderzoek onder ruim 2.800 Nederlandse vijfjarigen. Het meet geletterdheid, gecijferdheid, executieve functies en sociaal-emotionele vaardigheden, en kijkt naar invloeden als voorlezen en digitaal gebruik. Bibliotheken krijgen zo aanknopingspunten voor samenwerking rond jonge kinderen.",
+      "url": "https://www.probiblio.nl/iels-onderzoek-hoe-bibliotheken-kunnen-bijdragen-aan-een-kansrijke-start-voor-jonge-kinderen/",
+      "source_name": "Probiblio",
+      "source_type": "rss",
+      "published": "2026-12-09T08:52:55+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "onderzoek",
+        "bibliotheek"
+      ],
+      "importance": 3,
+      "why_relevant": "Geeft onderbouwing voor voorleesprogramma's en samenwerking met zorg en onderwijs.",
+      "also_covered_by": []
+    },
+    {
+      "id": "9762593ac2ed52e59811edf077bd30b7cc40b17339784811c86d0c844ee3683c",
+      "title": "DigiVeiliger-cursus voor bibliotheken krijgt aandacht bij Opgelicht?!",
+      "summary": "In de decembernieuwsbrief van Stichting Digisterker staat dat AVROTROS-programma Opgelicht?! aandacht besteedde aan het lesprogramma DigiVeiliger. Met dit programma helpen bibliotheken inwoners digitale oplichting te herkennen en te voorkomen. Dat wordt lastiger, omdat nep en echt steeds moeilijker uit elkaar te houden zijn.",
+      "url": "https://www.digisterker.nl/digisterker-nieuwsbrief-december-2026-digiveiliger-onder-de-aandacht-bij-opgelicht/",
+      "source_name": "Digisterker",
+      "source_type": "rss",
+      "published": "2026-12-09T09:50:18+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "digitale-geletterdheid",
+        "cursus-of-workshop",
+        "bibliotheek"
+      ],
+      "importance": 3,
+      "why_relevant": "Direct inzetbaar lesprogramma tegen online oplichting, dat in jouw bibliotheek kan draaien.",
+      "also_covered_by": []
+    },
+    {
+      "id": "2ddebc738250503755a8c68694190195c67234bd4cd25332d4ce761b91500b7b",
+      "title": "Anthropic blokkeert Claude voor onderzoek naar het kraken van encryptie",
+      "summary": "Anthropic past Claude aan zodat cryptografisch onderzoek wordt geweigerd als het kan leiden tot het kraken van encryptie. Leren, uitleggen, gebruiken en implementeren van cryptografie en het ontwikkelen van nieuwe cryptografie blijven wel toegestaan. Het laat zien hoe AI-bedrijven dual-use risico's proberen te beperken.",
+      "url": "https://tweakers.net/nieuws/255418/anthropic-blokkeert-claude-voor-onderzoek-naar-kraken-van-encryptie.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-09T11:14:06+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Voorbeeld van hoe AI-aanbieders grenzen stellen aan gebruik; nuttig bij voorlichting over AI-veiligheid.",
+      "also_covered_by": []
+    },
+    {
+      "id": "e0919d0e73653d0761e65201166366ab8aa19871e5a992595fc46ae7b63b0a43",
+      "title": "Overstap naar post-quantumcryptografie is urgent maar verwarrend",
+      "summary": "De NSA roept op de overstap naar post-quantumcryptografie direct te versnellen, en grote techbedrijven waarschuwen voor AI-bevindingen die zwaktes in internetencryptie blootleggen. Experts zeggen dat nog veel onduidelijk is over de aard van de dreiging en hoe snel er gehandeld moet worden.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-09T12:34:17-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 3,
+      "why_relevant": "Gaat over de veiligheid van data die bibliotheken beheren, zoals gegevens van leden.",
+      "also_covered_by": [
+        "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
+        "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare"
+      ]
+    },
+    {
+      "id": "1cf877af393469170962043da6e7214e8f868eac80dce5c2f315e0a8a4051867",
+      "title": "Rapport 'AI 2027' voorspelde AI-ondergang: ligt het voorspelde pad op koers?",
+      "summary": "MIT Technology Review toetst het invloedrijke scenario 'AI 2027' van het AI Futures Project uit april 2025. Dat beschreef in detail hoe AI zich kon ontwikkelen, met een keuze tussen beheerste vertraging en een ongecontroleerde wedloop. De redactie kijkt na hoeveel van de voorspellingen tot nu toe uitkomt.",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source_name": "MIT Technology Review — AI",
+      "source_type": "rss",
+      "published": "2026-12-09T14:54:05+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Helpt je het publieke debat over AI-risico's en toekomstscenario's te duiden.",
+      "also_covered_by": []
+    },
+    {
+      "id": "13c13c7315ad1c68deb9d31f330c3f6d6b3cdff597b85fa72d3163b9e0d92494",
+      "title": "Google lanceert Gemini Agent voor Workspace met ondersteuning voor Anthropic en OpenAI",
+      "summary": "Google brengt een Gemini-agent uit voor Workspace die ook met modellen van Anthropic en OpenAI werkt. Daarnaast komen er 'Minis', kleinere agents voor individuele medewerkers. Zo verschuift de zakelijke AI-concurrentie van losse chatbots naar agents die in de dagelijkse werkomgeving draaien.",
+      "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+      "source_name": "VentureBeat AI",
+      "source_type": "rss",
+      "published": "2026-12-09T15:01:49+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Agents in Workspace kunnen ook in bibliotheekorganisaties die Google gebruiken het dagelijks werk veranderen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "b351eadb2be0bfd45629e9d8c649cf9fab9c65657f148be4738a8a1969acba73",
+      "title": "Kodak hervat de productie van microfilm als analoge back-up",
+      "summary": "Kodak gaat opnieuw microfilm maken, nadat Fujifilm in 2025 als laatste grote leverancier stopte. Microfilm kan tot 500 jaar meegaan en blijft gebruikt worden door bibliotheken, archieven en bedrijven. Het is ook een analoge noodoplossing voor wie digitaal dataverlies vreest.",
+      "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-09T17:57:19+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 3,
+      "why_relevant": "Raakt direct aan langetermijnbehoud van collecties en krantenarchieven in bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "fa8309bb4723067f786a29c18bcfd3e0dcb8e073bd436738236b349692b0a182",
+      "title": "Meta publiceert Muse Ember 1.1, gericht op intelligentie en efficiëntie",
+      "summary": "Meta Research presenteert Muse Ember 1.1, een model dat volgens de titel de grens tussen intelligentie en efficiëntie wil verleggen. Details ontbreken in de invoer.",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-08T15:56:08Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen"
+      ],
+      "importance": 2,
+      "why_relevant": "Nieuw model van Meta, mogelijk verwant aan de Muse-agent die nu in Europa verschijnt.",
+      "also_covered_by": []
+    },
+    {
+      "id": "4cb5140b28abf6bf5bae6099992771e45e3e402ab7f0e3ae7398ff12ce6630fb",
+      "title": "Maker van Pokémon Go bouwt AI-model dat de echte wereld in kaart brengt",
+      "summary": "Niantic Spatial presenteert Vega, een model dat foto's en sensordata omzet in een nauwkeurige 3D-kaart van de echte wereld. Anders dan generatieve wereldmodellen voorspelt het niet hoe een plek eruit zou kunnen zien, maar bouwt het een voortdurend bijgewerkte kaart uit echte data. Dat moet vooral robots en machines helpen navigeren.",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "source_name": "MIT Technology Review — AI",
+      "source_type": "rss",
+      "published": "2026-12-08T17:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Toont een alternatief voor hallucinerende modellen: AI die op echte data is gebaseerd.",
+      "also_covered_by": [
+        "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/"
+      ]
+    },
+    {
+      "id": "ed1489c8631c87b39cf4db2212ec22c0b90e2f6ca25a83a8e9bc7de3c28bb50a",
+      "title": "OpenAI zet Codex in om reacties op kritieke kwetsbaarheden te coördineren",
+      "summary": "OpenAI beschrijft hoe het Codex gebruikt om kwetsbaarheden in softwareproducten te beoordelen en de respons te organiseren. Verdedigingen worden ook getest voordat er patches beschikbaar zijn. Het laat zien hoe AI een rol krijgt in cybersecurity.",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source_name": "OpenAI",
+      "source_type": "rss",
+      "published": "2026-12-08T18:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Geeft inzicht in AI voor beveiliging, relevant voor bibliotheek-ICT en publieke systemen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "f0b1f7bee19f54513f7770c8d1c5b4fee6f0bb4197573131964383fa6a161a6d",
+      "title": "Cleveland Public Library start uitgeverij voor lokale schrijvers",
+      "summary": "Cleveland Public Library lanceert Open Shelf Press voor beginnende schrijvers uit Cuyahoga County. Elk jaar worden twee of drie manuscripten gekozen, met een honorarium van 1.000 dollar en landelijke distributie in papier en e-book. Inzendingen openen op 15 januari 2027.",
+      "url": "https://www.infodocket.com/2026/12/08/cleveland-public-librarylaunches-publishing-imprint-for-local-writers/",
+      "source_name": "Infodocket",
+      "source_type": "rss",
+      "published": "2026-12-08T18:41:28+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 2,
+      "why_relevant": "Inspirerend voorbeeld van een bibliotheek die zelf lokale auteurs uitgeeft.",
+      "also_covered_by": []
+    },
+    {
+      "id": "243840ddc326c0607b3834fe045df752788532a17eb1b05a461daf13f90da7f9",
+      "title": "Meta lanceert Muse Ember 1.1, een kleiner gesloten model met halvering van de kosten per taak",
+      "summary": "Meta heeft Muse Ember 1.1 uitgebracht, een lichtgewicht multimodaal model met betere scores voor programmeren, agentische taken en het lezen van documenten. De geschatte benchmarkkosten per taak zijn ongeveer gehalveerd. Het model is propriëtair, dus niet open beschikbaar.",
+      "url": "https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half",
+      "source_name": "VentureBeat AI",
+      "source_type": "rss",
+      "published": "2026-12-08T18:51:10+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Goedkopere kleine modellen maken AI-toepassingen voor kleinere organisaties zoals bibliotheken haalbaarder.",
+      "also_covered_by": []
+    },
+    {
+      "id": "12f0d5a58b985acc348a88a6ee93e3cccbc2b8ddf4e9a89e0f70ecf18cd8c7b8",
+      "title": "Waarom superhumane AI-overtuigingskracht zorgen baart",
+      "summary": "Een nieuwsbrief van Forethought beschrijft de zorgen over AI die mensen beter kan overtuigen dan mensen zelf. Het artikel zelf was niet beschikbaar, dus de uitwerking is onbekend.",
+      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-08T19:15:16Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Raakt aan mediawijsheid en het herkennen van manipulatie door AI.",
+      "also_covered_by": []
+    },
+    {
+      "id": "0b9d43594c10279178afd2032d70ec7533a7474731ff49679bb85abccbe4db3a",
+      "title": "Anthropic verbiedt met Claude het ontwikkelen van methodes om gangbare cryptografie te breken",
+      "summary": "Anthropic heeft zijn gebruiksbeleid aangescherpt. Claude mag niet meer worden gebruikt om nieuwe of verbeterde methodes te ontwikkelen om veelgebruikte cryptografie te breken. Hetzelfde geldt voor het oplossen van de wiskundige problemen waarop die beveiliging rust.",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-08T19:17:25+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Voorbeeld van hoe AI-bedrijven zelf grenzen stellen aan risicovol gebruik.",
+      "also_covered_by": []
+    },
+    {
+      "id": "4816f202c85eefc0393d95a32951162974955e95a06a2ba29d97fb1e07f4d3c3",
+      "title": "SPECTER3: embeddings voor wetenschappelijk zoeken en octrooien",
+      "summary": "Het Allen Institute for AI publiceert SPECTER3, een model dat embeddings maakt voor het zoeken in wetenschappelijke literatuur en het opvragen van octrooien. Er is in het bericht verder geen toelichting beschikbaar.",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "source_name": "Hugging Face",
+      "source_type": "rss",
+      "published": "2026-12-08T20:06:21+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "open-source"
+      ],
+      "importance": 2,
+      "why_relevant": "Zoekmodellen voor wetenschappelijke publicaties raken aan hoe bibliotheken informatie vindbaar maken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "7faf44da835183cd5b6a17b6963da3d3bf6c848602a0c00753fe41b408042b9e",
+      "title": "AI-ondersteunde aanvallen troffen drie bedrijven, vermoedelijk via een kwetsbaarheid die weken eerder was verholpen",
+      "summary": "Drie bedrijven zijn gehackt met hulp van AI, waarschijnlijk via een lek waarvoor al weken een patch bestond. Een CISO van Cobalt heroverweegt daarom hoe lang hij kan wachten met het installeren van updates. Hij automatiseert patching al waar dat veilig kan.",
+      "url": "https://venturebeat.com/security/ai-assisted-attacks-breached-3-companies-likely-through-a-flaw-fixed-weeks-earlier-when-can-cisos-afford-to-delay-a-patch",
+      "source_name": "VentureBeat AI",
+      "source_type": "rss",
+      "published": "2026-12-08T21:13:31+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Snel patchen is ook voor bibliotheken met publieke computers en klantgegevens een aandachtspunt.",
+      "also_covered_by": []
+    },
+    {
+      "id": "68e237af4f7af05aba02a40164c3b0270c616692fe712fcd21814dd0041eed13",
+      "title": "Earshot: spraak-naar-tekst die volledig op je eigen apparaat draait",
+      "summary": "Robert Wittams porteerde met hulp van Opus 5.5 het spraakmodel Cohere Transcript 2 Nano naar ONNX en verkleinde het tot ongeveer 290 MB. Daardoor draait realtime transcriptie in de browser, zelfs in Mobile Safari. De audio hoeft het apparaat niet te verlaten.",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-08T22:38:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "open-source",
+        "tools"
+      ],
+      "importance": 2,
+      "why_relevant": "Privacyvriendelijke transcriptie zonder cloud, bruikbaar voor ondertiteling en toegankelijkheid.",
+      "also_covered_by": []
+    },
+    {
+      "id": "da7a5f2efbb616803024360805e1942c3a678f03f41516c27c7b335751592c4c",
+      "title": "Europa zet de toon bij tabular AI",
+      "summary": "Onderzoekers, startups en softwarebedrijven in Duitsland, Frankrijk en Nederland werken aan AI voor gestructureerde bedrijfsgegevens zoals transacties, voorraden en klantdata. Dit 'tabular AI' is een andere modelcategorie dan taalmodellen en chatbots. Volgens het artikel liggen enkele wetenschappelijke fundamenten ervan in Europa.",
+      "url": "https://www.computable.nl/2026/12/09/europa-zet-de-toon-bij-tabular-ai/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-09T06:00:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "modellen",
+        "onderzoek"
+      ],
+      "importance": 2,
+      "why_relevant": "Tabular AI kan later relevant worden voor het analyseren van uitleen- en bezoekersdata.",
+      "also_covered_by": []
+    },
+    {
+      "id": "690a8db5a94029b2860041d1b05e7fa94c369a1cf4303e32cf4698533543e07d",
+      "title": "Ruimte voor jongeren in de bibliotheek: inzichten en tips van experts",
+      "summary": "Drie Probiblio-adviseurs delen in een interview hun tips over programmering voor en met jongeren. Ze adviseren een netwerk op te bouwen via partners die jongeren bereiken, eerst eigen doelen en kaders te stellen en vooral de bieb te blijven.",
+      "url": "https://www.probiblio.nl/ruimte-voor-jongeren-in-de-bibliotheek-inzichten-en-tips-van-inhoudelijke-experts/",
+      "source_name": "Probiblio",
+      "source_type": "rss",
+      "published": "2026-12-09T09:39:53+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 2,
+      "why_relevant": "Praktische tips voor jongerenprogrammering, ook voor AI-activiteiten met die doelgroep.",
+      "also_covered_by": []
+    },
+    {
+      "id": "f6dc1e79358cbaba11bdb230cd0bc8f5a9227cbf608e16abfcd2444f9f61ae27",
+      "title": "Bits of Freedom beantwoordt veelgestelde vragen over de 'sluipwetten'",
+      "summary": "Bits of Freedom licht zijn campagne toe tegen twee wetsvoorstellen waarmee burgemeesters en politie mensen online kunnen volgen. De campagne richt zich op burgemeesters, omdat zij de bevoegdheden gaan uitvoeren, en later ook op de Tweede Kamer. Het eerste voorstel is op 4 december naar de Kamer gestuurd.",
+      "url": "https://www.bitsoffreedom.nl/2026/12/09/faq-sluipwetten/",
+      "source_name": "Bits of Freedom",
+      "source_type": "rss",
+      "published": "2026-12-09T12:25:17+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Raakt privacy en vrijheid van meningsuiting, thema's in digitale geletterdheid.",
+      "also_covered_by": []
+    },
+    {
+      "id": "83afee87d7dd8f1af62dd4c6cfb8fffe16e624f69e8ae2893f5e2a2309046ac9",
+      "title": "Kodak brengt microfilm terug als back-up tegen dataverlies",
+      "summary": "Kodak gaat weer microfilm maken, in de verwachting dat overheden, universiteiten en bibliotheken analoge back-ups willen. Aanleiding zijn storingen, cyberaanvallen en zorgen over de veiligheid van encryptie door quantumcomputers en AI. Het bedrijf noemt microfilm niet te wijzigen of te wissen en onafhankelijk van software of stroom.",
+      "url": "https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-09T13:19:40-05:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Gaat expliciet over analoge archivering, relevant voor bibliotheken met collecties en erfgoed.",
+      "also_covered_by": []
+    },
+    {
+      "id": "d1e8944a7548f0e9ce83563352a1acd2769170284aa851db928fb12bc6e6259e",
+      "title": "De 'SaaSpocalypse' kent winnaars: dataplatforms en beveiliging groeien, seat-based software staat onder druk",
+      "summary": "AI verdeelt de softwaremarkt. Aanbieders van dataplatforms en beveiliging voor AI-agents, zoals Snowflake, Databricks en CrowdStrike, doen het goed. Leveranciers van applicaties die per gebruiker worden verkocht, zoals klantenservice- en ontwerpsoftware, krijgen te maken met kritische klanten en investeerders.",
+      "url": "https://venturebeat.com/technology/the-saaspocalypse-has-winners-snowflake-databricks-and-crowdstrike-soar-while-buyers-cut-customer-service-and-design-software",
+      "source_name": "VentureBeat AI",
+      "source_type": "rss",
+      "published": "2026-12-09T14:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "arbeidsmarkt"
+      ],
+      "importance": 2,
+      "why_relevant": "Verschuivende prijsmodellen kunnen de softwarekosten en leverancierskeuzes van bibliotheken beïnvloeden.",
+      "also_covered_by": []
+    },
+    {
+      "id": "a536bbb3f5f74a88eb4605dd7429846a5db55c436e0e8d4947f8c7bd0a2be6b4",
+      "title": "Amerikanen worden kritischer op Nvidia-topman Huang en sceptisch over AI, blijkt uit peiling",
+      "summary": "Een peiling van Reuters en Ipsos laat zien dat Amerikanen sceptisch zijn over AI en minder positief over Nvidia-ceo Jensen Huang. Alleen de kop is beschikbaar, dus details over percentages ontbreken. Het past in een bredere trend van twijfel bij het publiek.",
+      "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-09T14:33:33Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Peilt publiek sentiment over AI, nuttig voor het gesprek met bezoekers.",
+      "also_covered_by": []
+    },
+    {
+      "id": "8e6b1c07d0ac437b58100fdee9843adc06ea50c106339b955acb3268c9d0f688",
+      "title": "Mazda en OpenAI onderzoeken AI-agents voor autoontwerp met Astra",
+      "summary": "Mazda en OpenAI testen AI-agents die in simulaties crashonderdelen en aerodynamica doorrekenen. De resultaten moeten ook toekomstig onderzoek voeden. Het laat zien hoe AI-agents verder reiken dan tekst en code, naar technisch ontwerpwerk.",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source_name": "OpenAI",
+      "source_type": "rss",
+      "published": "2026-12-09T16:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "tools"
+      ],
+      "importance": 2,
+      "why_relevant": "Illustreert hoe AI-agents in de industrie worden ingezet, nuttig als voorbeeld voor bezoekers.",
+      "also_covered_by": []
+    },
+    {
+      "id": "f58d010746dbdb644e0b4a5784b74742c42058981994d7c7c77d398e7b305bf1",
+      "title": "GitHub Copilot Fusion: codeeragent voor een derde van de kosten",
+      "summary": "GitHub presenteert Copilot Fusion, dat zich volgens de titel de beste codeeragent noemt tegen een derde van de kosten. Verdere details ontbreken in de invoer.",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-08T17:50:55Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 1,
+      "why_relevant": "Vooral voor ontwikkelaars; beperkt belang voor bibliotheekmedewerkers.",
+      "also_covered_by": []
+    },
+    {
+      "id": "4361fb655c38d6d49bb3b94754760f5dc1d595f991f6a8f530671b5113d3968a",
+      "title": "Autoprijzen stijgen doordat AI-datacenters chips opslokken",
+      "summary": "Door de chipschaarste die AI-datacenters veroorzaken, wordt een nieuwe auto in 2027 gemiddeld 300 dollar duurder, schat Mobility Global. Datacenterbouwers betalen soms tot tien keer de normale prijs voor chips, waardoor autofabrikanten het nakijken hebben.",
+      "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-08T17:53:05+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven"
+      ],
+      "importance": 1,
+      "why_relevant": "Illustreert maatschappelijke neveneffecten van de AI-boom, weinig relevant voor bibliotheekwerk.",
+      "also_covered_by": []
+    },
+    {
+      "id": "6d2fb7b49fb16a6c4b06ef1c2a8b0397483a8776df8c65c67dc492818b74bd36",
+      "title": "Amazon test opnieuw bezorgrobots in Texas",
+      "summary": "Amazon test in Austin vierpotige robots op wielen die pakketten aan de deur afleveren, bijna vier jaar nadat een eerste poging werd stopgezet. De robots kunnen trappen beklimmen en werken uit veiligheidsoverwegingen onder menselijk toezicht, naast menselijke bezorgers.",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-08T19:53:50+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "tools"
+      ],
+      "importance": 1,
+      "why_relevant": "Randnieuws over robotica; weinig directe impact op bibliotheekwerk.",
+      "also_covered_by": []
+    },
+    {
+      "id": "243e51f0e7b2817f85a0d180ee9391c817fd6aa244ebe8859f68f5975448b13c",
+      "title": "dbshare.town deelt SQLite-databases via AT Protocol en Bluesky",
+      "summary": "Alex Garcia bouwde dbshare.town, een platform waarmee SQLite-databases op de eigen Personal Data Server binnen het AT Protocol worden gehost. Ook privédatabases zijn mogelijk dankzij de nieuwe Spaces-functie. Simon Willison deelde er een dataset mee die direct in Datasette Lite te openen is.",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-09T04:01:29+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 1,
+      "why_relevant": "Experimenteel voorbeeld van decentraal delen van open data zonder eigen server.",
+      "also_covered_by": []
+    },
+    {
+      "id": "10a8066c7528079ccf492403ff2c5e12233de5ee0b9c44e964af4afc74222b67",
+      "title": "Datasette 1.0a48 uitgebracht met nieuw filterformulier en drag-and-drop-import",
+      "summary": "De nieuwe alpha van Datasette bevat een filterformulier met autocomplete, een betere interface voor API-tokens en het aanmaken van vertrouwde opgeslagen queries via het web. Gebruikers kunnen nu ook CSV-, TSV- of JSON-bestanden naar de pagina slepen om data te importeren. Daarnaast is CORS voor specifieke domeinen in te stellen.",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-09T05:52:48+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 1,
+      "why_relevant": "Open-sourcetool om collectiedata en datasets eenvoudig te publiceren en te doorzoeken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "af2be8ae0b4ce02285cee18efc21f48f1d69a50ce3cef8266137491c61846791",
+      "title": "Library of Congress voegt 25 films toe aan het National Film Registry",
+      "summary": "De Library of Congress heeft 25 films gekozen voor het National Film Registry vanwege hun culturele, historische of esthetische waarde. De selectie loopt van een korte film uit 1906 tot The Avengers uit 2012. Het doel is het filmerfgoed van de VS te bewaren.",
+      "url": "https://www.infodocket.com/2026/12/09/library-of-congress-names-the-avengers-finding-nemo-rain-man-stand-by-me-9-to-5-and-20-more-films-to-the-national-film-registry-for-preservation/",
+      "source_name": "Infodocket",
+      "source_type": "rss",
+      "published": "2026-12-09T12:37:32+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 1,
+      "why_relevant": "Randnieuws over erfgoedbehoud door een grote bibliotheekinstelling.",
+      "also_covered_by": []
+    },
+    {
+      "id": "b529b5676cc8961ef22c8120b0729fbc4b5867de7ccf5fd28875526855111a8f",
+      "title": "Rivian brengt Claude en OpenAI-stem naar zijn elektrische auto's",
+      "summary": "Rivian integreert Claude van Anthropic en het spraakmodel GPT-Live van OpenAI in zijn softwareplatform Rivian Intelligence. Bestuurders kunnen met Claude berichten samenvatten, boodschappen toevoegen of uitjes plannen, terwijl de spraakassistent op GPT-Live draait.",
+      "url": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-09T13:15:00-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "tools"
+      ],
+      "importance": 1,
+      "why_relevant": "Toont hoe AI-assistenten in alledaagse producten terechtkomen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "f99947139a1a3a2b3f05312532fe693acc00fc84aa386329118cf1e8ba06d6a9",
+      "title": "Bibliotheekbestuur Wilmington verzet zich tegen plan voor Biden-presidentiële bibliotheek",
+      "summary": "Een dag nadat het plan werd bekendgemaakt om de Biden Presidential Library in de openbare bibliotheek van Wilmington te vestigen, keert het bibliotheekbestuur zich ertegen. Het zegt geschokt te zijn, omdat de gesprekken over het historische gebouw nog liepen. Het is onduidelijk of de staat het bestuur zou kunnen overrulen voor het project van 100 miljoen dollar.",
+      "url": "https://www.infodocket.com/2026/12/09/delaware-wilmington-library-board-opposes-biden-presidential-library-plan/",
+      "source_name": "Infodocket",
+      "source_type": "rss",
+      "published": "2026-12-09T15:34:24+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 1,
+      "why_relevant": "Toont spanning tussen lokale bibliotheekautonomie en grote politieke en culturele projecten.",
+      "also_covered_by": []
+    },
+    {
+      "id": "f975d05566dc168a6a1b5e9440e6a36fa2ab4c63cd96944244fc397337032212",
+      "title": "WhatsApp werkt volgens berichten aan AI om chatscreenshots op te sporen en te wissen",
+      "summary": "Volgens WABetaInfo test WhatsApp op Android een functie die screenshots van chatberichten herkent en laat verwijderen om opslagruimte vrij te maken. Het AI-model draait lokaal op het toestel. Het gaat nog om een gerapporteerde ontwikkeling, niet om een lancering.",
+      "url": "https://tweakers.net/nieuws/255426/whatsapp-wil-gebruikers-chatscreenshots-met-ai-laten-opsporen-en-wissen.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-09T16:02:00+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "tools"
+      ],
+      "importance": 1,
+      "why_relevant": "Voorbeeld van alledaagse, lokaal draaiende AI die bezoekers in hun telefoon tegenkomen.",
+      "also_covered_by": []
+    }
+  ]
+}
