@@ -1,36 +1,5 @@
 [
   {
-    "ts": "2026-11-27T14:30:59+00:00",
-    "source": "Emerce",
-    "stage": "collect",
-    "error": "ValueError: HTTP 200 maar 0 items (content-type: text/html)",
-    "url": "https://www.emerce.nl/nieuws/rss"
-  },
-  {
-    "ts": "2026-11-27T14:33:27+00:00",
-    "source": "enriched_02.json",
-    "stage": "validate_schema",
-    "error": "35215dafdca5: 'title_nl' is a required property"
-  },
-  {
-    "ts": "2026-11-27T14:33:27+00:00",
-    "source": "enriched_02.json",
-    "stage": "validate_schema",
-    "error": "8a9d898b25d1: 'title_nl' is a required property"
-  },
-  {
-    "ts": "2026-11-27T14:33:27+00:00",
-    "source": "enriched_02.json",
-    "stage": "validate_schema",
-    "error": "803beb022f0e: 'title_nl' is a required property"
-  },
-  {
-    "ts": "2026-11-27T14:33:27+00:00",
-    "source": "enriched_02.json",
-    "stage": "validate_schema",
-    "error": "18a4dae7b8dd: 'title_nl' is a required property"
-  },
-  {
     "ts": "2026-11-28T13:46:55+00:00",
     "source": "Emerce",
     "stage": "collect",
@@ -167,5 +136,12 @@
     "stage": "collect",
     "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.ifla.org/rss.xml'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "url": "https://www.ifla.org/news/feed/"
+  },
+  {
+    "ts": "2026-12-11T21:36:36+00:00",
+    "source": "Emerce",
+    "stage": "collect",
+    "error": "ValueError: HTTP 200 maar 0 items (content-type: text/html)",
+    "url": "https://www.emerce.nl/nieuws/rss"
   }
 ]
