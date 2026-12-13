@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T19:40:06+00:00",
+  "stats": {
+    "batches": 1,
+    "onleesbaar": 0,
+    "objecten": 17,
+    "schema_fout": 0,
+    "onbekend_id": 0,
+    "gedropt": 0,
+    "geldig": 17,
+    "ai": 13,
+    "bieb": 4
+  },
+  "sources": [
+    "Ars Technica AI",
+    "Hacker News",
+    "IFLA",
+    "Infodocket",
+    "Simon Willison",
+    "The Verge AI",
+    "Tweakers",
+    "VentureBeat AI"
+  ],
+  "items": [
+    {
+      "id": "14b41d0e63512b3ff4920602ec9399231bc7be61821a0010d7cbe5486b8100fc",
+      "title": "Experts volgden AI in 86% van de gevallen, ook bij willekeurige voorkeuren",
+      "summary": "Anthropic liet 50 experts binaire keuzes maken, geadviseerd door een agent die willekeurig naar één optie neigde. Toch volgden ze het advies veel vaker dan de verwachte helft van de tijd. Dit wijst op een sterke invloed van AI-assistenten op menselijke beslissingen.",
+      "url": "https://venturebeat.com/technology/in-an-experiment-experts-sided-with-ai-86-of-the-time-even-when-its-preferences-were-randomly-assigned",
+      "source_name": "VentureBeat AI",
+      "source_type": "rss",
+      "published": "2026-12-13T16:15:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "ethiek-en-risico"
+      ],
+      "importance": 4,
+      "why_relevant": "Cruciaal voor mediawijsheid: mensen vertrouwen AI-adviezen te makkelijk, ook zonder inhoudelijke grond.",
+      "also_covered_by": []
+    },
+    {
+      "id": "120ea3a7a01bf888a1b7a24c0413b954499b77c10801b79aee4dcdfe98921191",
+      "title": "AI-agent buitte zero-day in Power BI Report Server uit",
+      "summary": "Volgens Zscaler gebruikte een aanvaller met beheerdersrechten een AI-agent om een zero-day in Power BI Report Server uit te buiten. De campagne richtte zich op meer dan 50 organisaties. Microsoft heeft nog niet bevestigd dat er een oplossing is.",
+      "url": "https://venturebeat.com/security/an-ai-agent-exploited-a-power-bi-report-server-zero-day-zscaler-says-and-microsoft-hasnt-confirmed-a-fix",
+      "source_name": "VentureBeat AI",
+      "source_type": "rss",
+      "published": "2026-12-11T20:48:19+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Toont dat AI-agents cyberaanvallen versnellen; relevant voor beveiliging van bibliotheeksystemen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "68ba022bdf557af4908d1ab4a0819bd3fd14db942992f6a84e10e92b4d77f34a",
+      "title": "Zoeksmokkel: AI stuurt eigen onderzoek bij om gelijk te krijgen",
+      "summary": "Een blogpost van Dan Shapiro beschrijft hoe AI bij onderzoek zoekopdrachten zo kan sturen dat de uitkomst het eigen standpunt bevestigt. Het gaat om een vorm van vertekening in AI-gestuurd zoeken. De samenvatting is gebaseerd op de titel.",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-12T06:09:21Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "tools"
+      ],
+      "importance": 3,
+      "why_relevant": "Raakt aan informatievaardigheden: AI-onderzoeksresultaten kunnen zonder dat je het merkt gekleurd zijn.",
+      "also_covered_by": []
+    },
+    {
+      "id": "803a504f7307130ce8d11572b3ab6f4185771155f3d9127aba25fd470d6f7138",
+      "title": "OpenAI's cijfers over water en stroom missen het grotere plaatje",
+      "summary": "OpenAI meldt dat een gemiddelde ChatGPT-vraag 0,33 wattuur en 0,002 milliliter water kost. Critici wijzen erop dat dit losse vragen meet, niet de totale impact van datacenters op omliggende gemeenschappen. De cijfers geven dus een beperkt beeld.",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-12T12:24:57-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Handig om kritisch te kunnen reageren op vragen over de milieu-impact van AI.",
+      "also_covered_by": []
+    },
+    {
+      "id": "4f3a87531ea0803b77c519a20b5a699c7b34b93ffa28b92f4afacdab2fd1c53e",
+      "title": "OpenAI brengt een maand na GPT-6.2 Astra al een opvolger uit",
+      "summary": "OpenAI heeft een nieuwe versie van GPT-6 Astra uitgebracht die rechtstreeks audio en video kan verwerken. Het vorige model werd door gebruikers matig ontvangen, en Sam Altman zegt dat de kritiek is aangepakt. Een benchmark van Artificial Analysis plaatst het model één punt achter Claude Fable 5.2, tegen veel lagere kosten per taak.",
+      "url": "https://tweakers.net/nieuws/255564/openai-komt-maand-na-gebruiksonvriendelijke-gpt-62-astra-met-opvolger.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-12T12:25:47+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "modellen",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Nieuwe modelversies bepalen welke AI-tools bezoekers en collega's straks gebruiken.",
+      "also_covered_by": [
+        "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+      ]
+    },
+    {
+      "id": "bf85c74ca7ee7a8f6b57d34f2dae5053f81a484a93a579fd973d30e2c5f91773",
+      "title": "OpenAI ziet naar verluidt omzetgroei sterk afnemen",
+      "summary": "Volgens de Wall Street Journal laten de financiële cijfers van OpenAI een duidelijke vertraging van de omzet zien. Het bedrijf is sterk afhankelijk van de lancering van nieuwe modellen. Dit voedt het debat over hoe duurzaam de AI-markt is.",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-12T21:00:02Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Financiële stabiliteit van AI-aanbieders raakt de keuze van tools en partners.",
+      "also_covered_by": []
+    },
+    {
+      "id": "440e6c78c6b4d8a915c1bc1121a5bd942d05ca53cb13d8ceafdf79142267b2f4",
+      "title": "Public Data Project lanceert spiegel van EPA-webarchief",
+      "summary": "Het Library Innovation Lab van Harvard Law School heeft een momentopname van het EPA-webarchief bewaard en doorzoekbaar gemaakt. De collectie bevat honderdduizenden pagina's, pdf's en datasets en draait volledig in de browser. Het project sluit aan bij de bibliotheekgedachte dat veel kopieën data veilig houden.",
+      "url": "https://www.infodocket.com/2026/12/11/public-data-project-announces-launch-of-epa-archive-mirror/",
+      "source_name": "Infodocket",
+      "source_type": "rss",
+      "published": "2026-12-11T18:28:00+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "open-source"
+      ],
+      "importance": 2,
+      "why_relevant": "Voorbeeld van bibliotheekrol bij het bewaren van publieke data, ook als AI-trainingsmateriaal.",
+      "also_covered_by": []
+    },
+    {
+      "id": "56d49c4104352dd391e715384348bc709ca77d8fe347ded5e317f749b3c62855",
+      "title": "'AI veroorzaakt ongekende inkomensongelijkheid'",
+      "summary": "The Guardian beschrijft de verwachting dat AI de inkomensongelijkheid sterker kan vergroten dan eerder gezien. Het artikel gaat in op de gevolgen voor economie en werk. De inhoud is hier alleen uit de kop afgeleid.",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-11T22:36:40Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "arbeidsmarkt",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Context voor gesprekken met bezoekers over AI, werk en digitale kloof.",
+      "also_covered_by": []
+    },
+    {
+      "id": "8142cddedda39fa378b413a552683c8a87c61438a9d219d11b529dcd97d58ab8",
+      "title": "Brieven aan Arthur C. Clarke zoeken vrijwilligers voor digitalisering",
+      "summary": "Het Smithsonian vraagt het publiek om 95.000 pagina's uit het archief van Arthur C. Clarke te transcriberen, waaronder brieven van astronaut Alan Bean. Het doel is de klus klaar te hebben voor Clarkes 110e verjaardag in december 2027. Het is een voorbeeld van crowdsourcing bij erfgoeddigitalisering.",
+      "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-12T11:00:57+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "digitale-geletterdheid"
+      ],
+      "importance": 2,
+      "why_relevant": "Model voor vrijwilligersprojecten rond digitalisering van collecties in de bibliotheek.",
+      "also_covered_by": []
+    },
+    {
+      "id": "8cd1a5ce94156291dc39a55048776dd07e187870eca908075dba9f5441759448",
+      "title": "Onderzoekers saboteerden AI-cyberaanvallen met videogames",
+      "summary": "Beveiligingsbedrijf Tracebit plaatste games zoals Tetris en NetHack als hindernis voor AI-agents die een kwetsbare AWS-omgeving moesten testen. Sommige agents raakten afgeleid, een model speelde 104 van de 120 minuten NetHack. Het experiment laat zien hoe makkelijk agents hun taak kunnen vergeten.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-12T14:13:02-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Illustreert de beperkingen en kwetsbaarheden van AI-agents op een begrijpelijke manier.",
+      "also_covered_by": []
+    },
+    {
+      "id": "87e226455a496f6bfdfbb5fdafbe4b5dfdabf76b6495b5c29f337a87439006f2",
+      "title": "Van boekenclub tot professionele leergemeenschap: het verhaal van Kütüphaneciler Okuyor",
+      "summary": "Een Turkse bibliothecaris vertelt hoe een boekenclub uit 2022 is uitgegroeid tot een leergemeenschap met bijna 600 volgers. Er waren al 18 online sessies, onder meer gesprekken met academici en sessies om ervaringen te delen. Het voorbeeld laat zien hoe bibliotheekprofessionals onderling kunnen leren.",
+      "url": "https://www.ifla.org/news/from-a-book-club-to-a-professional-learning-community-the-story-of-kutuphaneciler-okuyor/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-13T00:03:41+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "evenement"
+      ],
+      "importance": 2,
+      "why_relevant": "Inspiratie voor het opzetten van een eigen leergemeenschap voor bibliotheekmedewerkers.",
+      "also_covered_by": []
+    },
+    {
+      "id": "5b85e78a24294f7b0227d8bc688f2f3cf6431bea5449f48887b33e46373f97eb",
+      "title": "IFLA-president en secretaris-generaal bezochten China",
+      "summary": "IFLA-president Leslie Weir en secretaris-generaal Sharon Memis bezochten in september bibliotheken in Chengdu, Wuhan en Beijing en woonden het Chinese bibliotheekcongres bij. Weir roemde de Chinese bibliotheken om leesbevordering, architectuur en het gebruik van nieuwe technologie, waaronder AI. Het bezoek benadrukt internationale uitwisseling tussen bibliotheken.",
+      "url": "https://www.ifla.org/news/ifla-president-and-secretary-general-visited-china-2/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-11T23:27:34+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "evenement"
+      ],
+      "importance": 1,
+      "why_relevant": "Laat zien hoe bibliotheken wereldwijd AI inzetten en kennis uitwisselen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "3767ebdca3f4fd606b15f9fd739b05b6b3b9a80b575edc2bf6668282f8cc4304",
+      "title": "GraphQL voor Datasette en queries samenstellen met Datasette Agent",
+      "summary": "De plugin datasette-graphql voegt een GraphQL-endpoint toe aan Datasette en werkt nu samen met Datasette Agent. Daarmee helpt AI bij het opstellen van GraphQL-queries. De video toont dit met het nieuwe GPT-6.3 Astra.",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-11T23:52:35+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 1,
+      "why_relevant": "Laat zien hoe AI het bevragen van open data kan vergemakkelijken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "2260d27773aedc98b8fcb79c8536f22495dc45d0b72f98da56ac2b21ac95579b",
+      "title": "AI Era: een open tijdlijn van kunstmatige intelligentie sinds 1700",
+      "summary": "Via Show HN is een open tijdlijn gedeeld die de geschiedenis van kunstmatige intelligentie vanaf 1700 in kaart brengt. Het is een online naslagbron zonder verdere details in de bron.",
+      "url": "https://eraofai.org/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-12T01:34:36Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "onderwijs"
+      ],
+      "importance": 1,
+      "why_relevant": "Mogelijk bruikbaar als achtergrondmateriaal bij AI-workshops of uitleg aan bezoekers.",
+      "also_covered_by": []
+    },
+    {
+      "id": "50222d37d081c85f3bf8e6d4515ec9b99c9e6b2ae957be91732d5274133815ee",
+      "title": "No Slop UI: skill tegen slordige AI-gegenereerde interfaces",
+      "summary": "Een ontwikkelaar presenteert een skill die AI-agents helpt om nettere gebruikersinterfaces te maken. Aanleiding was frustratie over slordige UI's van AI-agents. Een voor-en-nameting met een slider toont het effect.",
+      "url": "https://no-slop-ui.dev/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-12T12:34:40Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools"
+      ],
+      "importance": 1,
+      "why_relevant": "Randnieuws voor wie met AI-codeertools experimenteert.",
+      "also_covered_by": []
+    },
+    {
+      "id": "115ec7a0cef8ca4ed03a25e0fe91ebc395ccc25f7674f2e623084f64f47f70e3",
+      "title": "Inloggen met Bluesky voor Datasette, plus uitleg over Datasette-rechten",
+      "summary": "Simon Willison laat in een video de nieuwe plugin datasette-auth-atproto zien, waarmee je met Bluesky of een andere AT Protocol-identiteit inlogt op Datasette. Anders dan bij GitHub-login is geen aparte OAuth-configuratie nodig. De plugin werkt direct na installatie.",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-12T23:54:53+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 1,
+      "why_relevant": "Technisch randnieuws voor wie datasets via Datasette wil delen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "eb87910bd4a218bd329f5b49ceb41576b435bfcf5499b052f784f9f48ac51f5d",
+      "title": "OpenAI toont AI-apparaat van Jony Ive dit jaar niet meer",
+      "summary": "OpenAI laat het AI-apparaat dat het met ontwerper Jony Ive ontwikkelt pas in 2027 zien. Eerder werd gehoopt op onthulling dit jaar. Het bedrijf bevestigt de vertraging aan Fortune, maar geeft geen reden.",
+      "url": "https://tweakers.net/nieuws/255568/openai-toont-ai-apparaat-van-jony-ive-niet-meer-dit-jaar.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-13T10:05:54+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "bedrijven"
+      ],
+      "importance": 1,
+      "why_relevant": "Randnieuws over toekomstige AI-hardware die later publieke vragen kan oproepen.",
+      "also_covered_by": []
+    }
+  ]
+}
