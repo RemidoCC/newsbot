@@ -1,0 +1,654 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T21:55:12+00:00",
+  "stats": {
+    "batches": 2,
+    "onleesbaar": 0,
+    "objecten": 72,
+    "schema_fout": 0,
+    "onbekend_id": 0,
+    "gedropt": 38,
+    "geldig": 34,
+    "ai": 27,
+    "bieb": 7
+  },
+  "sources": [
+    "Ars Technica AI",
+    "Bibliotheeknetwerk (KB)",
+    "Computable",
+    "ECP | Platform voor de InformatieSamenleving",
+    "Hacker News",
+    "IFLA",
+    "Infodocket",
+    "MIT Technology Review — AI",
+    "NOS Tech",
+    "OpenAI",
+    "Simon Willison",
+    "TLDR AI",
+    "The Verge AI",
+    "Tweakers",
+    "VentureBeat AI"
+  ],
+  "items": [
+    {
+      "id": "36f69b9bba569b8009a09041d569d3b45dd778e8f4834ab1f443049e765b8940",
+      "title": "GPT-6.3 Astra blinkt uit in video en 3D-modellering",
+      "summary": "Zo'n 48 uur na de algemene release blijkt OpenAI's nieuwe GPT-6.3 Astra sterk in 2D- en 3D-animatie. Simon Willison laat zien dat het model dit doet met code in combinatie met een afbeeldingsmodel, nu OpenAI's videomodel Sora is gestopt. Volgens de nieuwsbrief TLDR is Astra het nieuwe vlaggenschip van OpenAI en scoort het op benchmarks hoger dan concurrenten tegen veel lagere kosten.",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-13T22:16:51+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "bedrijven"
+      ],
+      "importance": 5,
+      "why_relevant": "Nieuw topmodel dat bezoekers en collega's binnenkort zullen gebruiken en waarover vragen komen.",
+      "also_covered_by": [
+        "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/klku0ljf4zj5h0ggkb2mkddho0i8mzrzrr58f485.html"
+      ]
+    },
+    {
+      "id": "f4540c1c9d2237f1cf5cead28e2e5798dd6d374658c4673456ddf24088f812b6",
+      "title": "Overheid moet eind 2027 plan voor digitale autonomie hebben",
+      "summary": "Het kabinet wil minder afhankelijk zijn van niet-Europese techbedrijven en heeft een routekaart voor 2026 tot 2030 opgesteld. Alle overheidsorganisaties moeten uiterlijk eind 2027 een eigen actieplan hebben en vaker kiezen voor Nederlandse, Europese en open alternatieven. Volledige onafhankelijkheid wordt niet haalbaar geacht.",
+      "url": "https://www.computable.nl/2026/12/14/overheid-moet-eind-2027-plan-voor-digitale-autonomie-hebben/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-14T06:15:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "open-source"
+      ],
+      "importance": 4,
+      "why_relevant": "Bibliotheken met gemeentelijke banden kunnen met dit beleid te maken krijgen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "838918bef1629a84ca38171965ff1e1849cd43a26575626748604910e974b946",
+      "title": "Uitgevers: Meta wilde miljoenen boeken scannen om AI te trainen",
+      "summary": "Volgens documenten uit rechtszaken plande Meta met Project Vellum om tot 20 miljoen fysieke boeken te kopen en industrieel te scannen, om piraterijverwijten te vermijden. De boeken zouden daarbij mogelijk vernietigd worden. Uitgevers en auteurs klagen Meta aan wegens vermeende auteursrechtschending.",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-14T10:27:04-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 4,
+      "why_relevant": "Raakt aan auteursrecht, boeken en collecties, kernthema's voor bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "b450f62d8f5af02c7a1080101d12f5e8de4929a24b85966741ab03dbd49cd0f4",
+      "title": "OpenAI brengt GPT-6.3 Astra uit tegen dezelfde prijs",
+      "summary": "OpenAI heeft GPT-6.3 Astra uitgebracht, tegen dezelfde prijs als de voorganger. Abonnees van ChatGPT Plus, Pro en Business krijgen drie keer zoveel gebruiksruimte, en de API is 25 procent sneller geworden. Het past bij de jaarafsluitende race om gebruikers.",
+      "url": "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/ivgs58ty6n912iiq3sz9jpn82pmja8gqx4iw9dfs.html",
+      "source_name": "TLDR AI",
+      "source_type": "newsletter",
+      "published": "2026-12-14T11:59:34+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "bedrijven"
+      ],
+      "importance": 4,
+      "why_relevant": "Het meest gebruikte AI-model wordt beter en ruimer beschikbaar voor bezoekers en medewerkers.",
+      "also_covered_by": [
+        "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/pvnirr8kf9qk7ocejxcbuteo0yxniusgfigp9k28.html"
+      ]
+    },
+    {
+      "id": "3a679e817f1077d929f526ace9983626a14eae2107f20c89a79fc0104ae775d5",
+      "title": "OpenAI lanceert Skydive: ChatGPT bedient je computer razendsnel",
+      "summary": "OpenAI brengt Skydive uit voor de ChatGPT-app op macOS. Het draait op het nieuwe GPT-6.1 Terra en kan apps bedienen, bestanden bewerken en in de browser werken, naar eigen zeggen 17 keer sneller dan eerdere functies. Anthropic, Google en Microsoft bieden vergelijkbare functies.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-14T14:00:00-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "modellen"
+      ],
+      "importance": 4,
+      "why_relevant": "AI die computers bedient verandert hoe bezoekers en medewerkers digitale taken uitvoeren.",
+      "also_covered_by": [
+        "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime"
+      ]
+    },
+    {
+      "id": "73d6990133de167071ca8619d64d5203a8137938f2828f47e25451ffc53fcff8",
+      "title": "Project Vellum: Meta wilde miljoenen boeken scannen om AI te trainen",
+      "summary": "Vrijgegeven interne documenten tonen dat Meta plande om tot 20 miljoen boeken te kopen en te scannen via leveranciers, met een voorkeurslijst vol studieboeken. Er werd ook gekeken naar samenwerking met het Institutional Data Initiative van Harvard en de Library of Congress. Vergelijkbare geheime scanprojecten van andere techbedrijven kwamen eerder via rechtszaken aan het licht.",
+      "url": "https://www.infodocket.com/2026/12/14/report-project-vellum-inside-metas-effort-to-train-ai-on-millions-of-books-without-paying-the-authors/",
+      "source_name": "Infodocket",
+      "source_type": "rss",
+      "published": "2026-12-14T14:57:19+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "beleid-en-regelgeving",
+        "bedrijven"
+      ],
+      "importance": 4,
+      "why_relevant": "Raakt auteursrecht en de rol van bibliotheekcollecties als trainingsdata.",
+      "also_covered_by": []
+    },
+    {
+      "id": "978fdd44d26593c36019b23ca0ce2623089998b9672e74eca541785a2e4d6dc8",
+      "title": "AI schrijft elke 15 dagen evenveel tekst als het openbare internet",
+      "summary": "Onderzoek van Sid.ai schat dat AI-modellen in ongeveer 15 dagen net zoveel tekst produceren als er op het openbare internet staat. Dat zegt veel over de omvang van AI-gegenereerde tekst. De tekst was niet beschikbaar, dus dit is afgeleid uit de titel.",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-13T19:06:06Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderzoek"
+      ],
+      "importance": 3,
+      "why_relevant": "Raakt aan de betrouwbaarheid van informatie en de rol van bibliotheken daarbij.",
+      "also_covered_by": []
+    },
+    {
+      "id": "3aa0c39d2f9798e4c04321c0a7fcb60861d17a71cae84bd3f18175aaae519885",
+      "title": "Recordaantal ransomware-aanvallen door nieuwe AI-gedreven groep",
+      "summary": "Check Point telde in november 1.123 opgeëiste ransomware-aanvallen, 54 procent meer dan een jaar eerder. De groep n0n werd in twee maanden de actiefste en zou software met meer dan 150 AI-modellen gebruiken. Toegang komt vooral via zwakke of gestolen wachtwoorden; één op de vijf slachtoffers zit in Europa.",
+      "url": "https://www.computable.nl/2026/12/14/record-voor-ransomware-door-ai-bende/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-14T06:00:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "ethiek-en-risico",
+        "onderzoek"
+      ],
+      "importance": 3,
+      "why_relevant": "Onderstreept het belang van wachtwoordhygiëne en cyberweerbaarheid bij bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "7c59c352fde849b360112078a19902040b3085f79bdd249485028aa4ed4cb892",
+      "title": "Artsen verdienen $500 per uur aan AI-klonen van zichzelf",
+      "summary": "Startups als Brox laten artsen interviewen en trainen daarmee AI-klonen die farmaceutische bedrijven kunnen bevragen voor marktonderzoek, goedkoper dan met echte artsen. Het is onduidelijk of de klonen de standpunten van individuen betrouwbaar voorspellen bij nieuwe vragen. De sector trekt inmiddels honderden miljoenen aan investeringen.",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "source_name": "MIT Technology Review — AI",
+      "source_type": "rss",
+      "published": "2026-12-14T10:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Laat zien hoe AI-simulaties van mensen een verdienmodel worden, met vragen over betrouwbaarheid.",
+      "also_covered_by": [
+        "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+        "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/"
+      ]
+    },
+    {
+      "id": "b0f6a68e63c755ea0d3c713d2155a879d46603466949f3484f73323953d3968f",
+      "title": "Gemini krijgt een nieuwe agent-tab, geïnspireerd op Meta's Muse",
+      "summary": "Google geeft Gemini een nieuwe Agent-tab die proactief taken moet uitvoeren, vergelijkbaar met Meta's Muse. Het eerdere Spark is hernoemd naar Tasks en gratis gemaakt. Google probeert zo terrein goed te maken in de race om AI-agents.",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-14T12:00:00-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Gratis AI-agents komen binnen bereik van bezoekers en vragen om uitleg.",
+      "also_covered_by": []
+    },
+    {
+      "id": "a5d2413de4f4855e5ac7c84c931f1a1cd7481969292481e52e388ace5dbfd452",
+      "title": "AI-bedrijven kopen data van failliete bedrijven, inclusief gegevens van medewerkers",
+      "summary": "Google bood 10 miljoen dollar voor het bedrijfsdata-archief van het failliete Spirit Airlines, om AI-modellen mee te trainen. Medewerkers kwamen in verzet omdat mails, personeelsdossiers en gezondheidsgegevens zo zonder hun toestemming kunnen worden verhandeld. Het roept vragen op over privacy en vertrouwelijkheid.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-14T12:00:59+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 3,
+      "why_relevant": "Illustreert privacyrisico's van AI-training, nuttig voor voorlichting over data en digitale geletterdheid.",
+      "also_covered_by": []
+    },
+    {
+      "id": "050531955e6e3c091bb9e2093e4002c8cec62b2c54de2c82d61a738e44a25eb0",
+      "title": "DeepSeek publiceert gewichten van V4.1-Flash-1214",
+      "summary": "DeepSeek heeft de modelgewichten van V4.1-Flash-1214 openbaar gemaakt op Hugging Face. Volgens een andere bron gebeurt dit onder een MIT-licentie en kan het model zelfstandig een desktop bedienen. Open modellen maken zelf draaien en experimenteren makkelijker.",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-14T12:06:02Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "open-source"
+      ],
+      "importance": 3,
+      "why_relevant": "Open modellen zijn bruikbaar voor eigen AI-experimenten en workshops in de bibliotheek.",
+      "also_covered_by": [
+        "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"
+      ]
+    },
+    {
+      "id": "72810a9b8c7c6caeca6282df85764dfd41348a5b74f4f47f5151fb6291bdca78",
+      "title": "Landelijke visie 'Burgerschap in de bibliotheek' gepubliceerd",
+      "summary": "De landelijke visie op burgerschap in de bibliotheek is verschenen, met een definitie van burgerschap en tips om het thema in de organisatie te verankeren. De provinciale ondersteuningsinstellingen vertalen de visie samen met bibliotheken naar de praktijk.",
+      "url": "https://www.bibliotheeknetwerk.nl/nieuws/ontdek-de-landelijke-visie-burgerschap-in-de-bibliotheek",
+      "source_name": "Bibliotheeknetwerk (KB)",
+      "source_type": "rss",
+      "published": "2026-12-14T15:01:31+01:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 3,
+      "why_relevant": "Landelijk kader voor bibliotheekwerk rond burgerschap, ook relevant bij digitale vaardigheden.",
+      "also_covered_by": [
+        "https://www.stichtingspn.nl/nieuws/landelijke-visie-burgerschap-in-de-bibliotheek/"
+      ]
+    },
+    {
+      "id": "60fae0839d948748ccc229cb0118e33ce8568b4ab12ffebefe1e27250b4136da",
+      "title": "Ithaka S+R: hoe docenten en studenten AI-geletterdheid invullen op de CSU",
+      "summary": "Ithaka S+R interviewde 123 docenten en 115 studenten op 15 campussen van de California State University over hun begrip van AI-geletterdheid en hun ondersteuningsbehoefte. Het rapport komt uit een project met bibliothecarissen en docenten en zoekt praktische manieren om AI-geletterdheid in het onderwijs te verankeren.",
+      "url": "https://www.infodocket.com/2026/12/14/negotiating-ai-literacy-findings-from-faculty-and-student-interviews-across-the-csu-system-new-report-from-ithaka-sr/",
+      "source_name": "Infodocket",
+      "source_type": "rss",
+      "published": "2026-12-14T15:17:09+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "digitale-geletterdheid",
+        "onderwijs",
+        "onderzoek"
+      ],
+      "importance": 3,
+      "why_relevant": "Concrete inzichten over AI-geletterdheid en de rol van bibliothecarissen daarbij.",
+      "also_covered_by": []
+    },
+    {
+      "id": "2c8bc515745677214090b98b4ac3d1fde7d67e13f5c5cfe4108f4aec640f969f",
+      "title": "Gratis Gemini Agent wordt uitgerold in de Gemini-app",
+      "summary": "Google rolt de Gemini Agent uit in de VS, Canada, Australië en Zuid-Korea. Deze proactieve assistent werkt over apps heen en kan meerstapstaken uitvoeren, met toegang tot de Personal Intelligence-koppelingen van Gemini. Het is een herstart na de eerdere agent Spark, en chat en taken moeten op termijn samensmelten.",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-14T17:00:04+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "AI-agents die namens gebruikers handelen komen eraan; goed om vroeg te kennen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "db0dc8bb8f48915592025c28c6e31197ea47fc5450a04575c2b0304c9ec3c30e",
+      "title": "OpenAI presenteert Skydive: ChatGPT bedient je Mac",
+      "summary": "OpenAI introduceert Skydive, waarmee ChatGPT in realtime je Mac-scherm kan zien en bedienen. Gebruikers sturen het aan met getypte of gesproken instructies en kunnen bijsturen terwijl het werkt. Dit is een stap naar assistenten die zelfstandig taken op je computer uitvoeren.",
+      "url": "https://openai.com/index/meet-skydive",
+      "source_name": "OpenAI",
+      "source_type": "rss",
+      "published": "2026-12-14T18:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Computerbesturende AI raakt straks ook de publieke computers en hulpvragen in de bibliotheek.",
+      "also_covered_by": []
+    },
+    {
+      "id": "6d7a94693f62d823c398421e34a9d01be82f2d30c787dee8c5d73c0f699bdf2e",
+      "title": "Amodei: collega's als Huang en Zuckerberg onderschatten AI-risico's",
+      "summary": "In 60 Minutes zegt Anthropic-topman Dario Amodei dat andere techleiders onvoldoende beseffen dat AI-modellen onvoorspelbaar zijn en niet als een bug zijn bij te stellen. Volgens hem begrijpt niemand goed wat er binnenin de systemen gebeurt. Hij noemt de kans dat AI de mensheid uitroeit kleiner dan sommige collega's, maar geeft geen getal.",
+      "url": "https://nos.nl/l/2643870",
+      "source_name": "NOS Tech",
+      "source_type": "rss",
+      "published": "2026-12-14T22:49:38+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Maatschappelijk debat over AI-veiligheid waar bezoekers vragen over kunnen stellen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "3cdcdfe6834c68e4d989ee7aec2a448274ca6621d0f403ccd3af56f17c0cbfee",
+      "title": "AI Hulud: lopende kwaadaardige campagne richt zich op AI-agents",
+      "summary": "Beveiligingsbedrijf Air Security waarschuwt voor AI Hulud, een actieve campagne die zich op AI-agents richt en zich verspreidt. De tekst was niet beschikbaar, dus dit is afgeleid uit de titel.",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-13T18:47:49Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Relevant als de bibliotheek AI-agents of agent-tools gaat gebruiken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "26262658936a56a9b84007ee682a8ac2b1ccd7b03e8f6ca2d070a8691b0af26a",
+      "title": "Jonge kijkers verliezen interesse in AI-gemaakte content",
+      "summary": "Een rapport meldt dat jonge kijkers snel minder geïnteresseerd raken in content die met AI is gemaakt. Het artikel dateert van mei 2026 en is hier pas later gesignaleerd. De tekst was niet beschikbaar, dus dit is afgeleid uit de titel.",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-14T01:37:28Z",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "onderzoek"
+      ],
+      "importance": 2,
+      "why_relevant": "Zegt iets over mediagebruik van jongeren, nuttig voor mediawijsheidsprogramma's.",
+      "also_covered_by": []
+    },
+    {
+      "id": "deda461cdf1607b7dc5b97f6d80bb7f44747fb9a63c6f7b612694c6b7b3237b7",
+      "title": "WSJ: hoe AI de wiskundecursus Math 55 van Harvard beïnvloedt",
+      "summary": "De Wall Street Journal bekijkt wat AI betekent voor Math 55, een beroemd veeleisend wiskundevak op Harvard. Het stuk gaat over hoe onderwijs verandert nu AI zulke opgaven kan oplossen. De tekst zelf was niet beschikbaar, dus dit is afgeleid uit de titel.",
+      "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-14T06:52:28Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderwijs"
+      ],
+      "importance": 2,
+      "why_relevant": "Geeft inzicht in hoe onderwijs op AI reageert, relevant voor cursusaanbod.",
+      "also_covered_by": []
+    },
+    {
+      "id": "871ce80471d91ec2a11a85cd18d6535e4b0391b97248c361606f8266f5153daa",
+      "title": "Alfaversie van Linux-nieuwkomer Gravity draait op M4-Macs en MacBook Neo",
+      "summary": "Een vroege alfaversie van het met AI gemaakte Linux Gravity draait nu op Macs met M4-chip en op de MacBook Neo. De testversie mist nog functionaliteit. Het laat zien dat AI ook wordt ingezet om besturingssystemen te bouwen.",
+      "url": "https://tweakers.net/nieuws/255578/alfaversie-van-linux-nieuwkomer-gravity-draait-op-m4-macs-en-macbook-neo.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-14T10:21:31+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 2,
+      "why_relevant": "Randnieuws over AI-gebouwde software; weinig directe gevolgen voor bibliotheekwerk.",
+      "also_covered_by": []
+    },
+    {
+      "id": "70d8d7603377213fe3c9b9d21e3e2c83f740079e9bdbd0fffca6dd95eb90981d",
+      "title": "Apple stelt Siri Recap en Live Rewind uit",
+      "summary": "Apple stelt de publieke release van Siri Recap en Live Rewind uit, twee functies waarmee Apple Watches continu zouden kunnen luisteren. Apple wil ze eerst verfijnen en reageert op feedback. De functies blijven beschikbaar in de ontwikkelaars- en publieke bèta's.",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-14T13:16:12-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Raakt aan privacyvragen rond AI-apparaten die altijd luisteren.",
+      "also_covered_by": []
+    },
+    {
+      "id": "c924ad84290fcd1bff76b8416f9ff814547f092bd768bce71b164ad7dcbca765",
+      "title": "iOS 27.3 breidt Siri AI uit",
+      "summary": "Apple heeft iOS 27.3 uitgebracht, waarmee Siri AI meer handelingen kan uitvoeren in apps als Berichten, Mail, Muziek, Foto's en Agenda. Het gaat dus verder dan vragen beantwoorden. Volgend jaar worden grotere updates verwacht met iOS 28.",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-14T13:32:19-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Veel bezoekers hebben een iPhone, dus Siri-vragen kunnen vaker bij de balie komen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "fdfc48b11ef0dc2880905469d1e6fba0507c1a5b1db247ddde5f0f07fec0dc61",
+      "title": "Opensourceprojecten moeten it-managers helpen budget vrij te maken",
+      "summary": "Veel bedrijven gebruiken opensource, maar de projecten hebben te weinig middelen voor onderhoud. Met NIS2, DORA en de Cyber Resilience Act, en nu AI kwetsbaarheden sneller vindt, wordt dat een bestuurlijk risico. Projecten kunnen it-managers argumenten geven om geld en mensen vrij te maken.",
+      "url": "https://www.computable.nl/2026/12/14/opensource-projecten-moeten-it-managers-helpen-budget-vrij-te-maken/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-14T14:00:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "open-source",
+        "subsidie-of-financiering"
+      ],
+      "importance": 2,
+      "why_relevant": "Bibliotheken gebruiken veel opensourcesoftware en delen dit financieringsrisico.",
+      "also_covered_by": []
+    },
+    {
+      "id": "cbd60536ca8a6c2a967c7c0ee2c5f8646a5a605db606290fc94dd487799a0721",
+      "title": "Hoe krijg je digitale ethiek van beleidsstuk naar werkvloer?",
+      "summary": "De Community of Practice Digitale Ethiek voor Overheden sprak met gemeente Utrecht, de Nationale Politie en Provincie Zuid-Holland over het levend maken van ethische kaders. Utrecht werkt al ongeveer tien jaar met een ethisch team en de assessmentmethode Uthiek, en past de aanpak aan per doelgroep: bestuurders, collega's en IT'ers.",
+      "url": "https://ecp.nl/hoe-krijg-je-digitale-ethiek-van-beleidsstuk-naar-werkvloer/",
+      "source_name": "ECP | Platform voor de InformatieSamenleving",
+      "source_type": "rss",
+      "published": "2026-12-14T14:38:05+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "ethiek-en-risico",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 2,
+      "why_relevant": "Praktijkvoorbeelden om digitale ethiek en AI-beleid in je eigen organisatie te verankeren.",
+      "also_covered_by": []
+    },
+    {
+      "id": "b7efba34aab39a2c6b84ad97cc334bb6d7dab24d9bb6bc1bc8942f2363cfb225",
+      "title": "IFLA PressReader Award 2027: inzenden kan nu",
+      "summary": "De IFLA-sectie Management & Marketing opent de inzendperiode voor de International Library Marketing Award 2027, gesponsord door PressReader. De drie finalisten winnen €3.500, €2.500 en €2.000, waarmee de winnaar naar het WLIC 2027 in Londen kan reizen.",
+      "url": "https://www.ifla.org/news/inviting-entries-the-2027-ifla-pressreader-international-marketing-award/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-14T14:43:37+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "evenement"
+      ],
+      "importance": 2,
+      "why_relevant": "Kans voor je bibliotheek om marketingwerk internationaal zichtbaar te maken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "03804cdfa13879b7a9432d54bfa65db6a2e89095893b827934dc1f9959266eb5",
+      "title": "AI-gegenereerde datapijplijnen kunnen een demo doorstaan en toch productiedata in gevaar brengen",
+      "summary": "Een ontwikkelaar beschrijft hoe hij een AI-product voor juridische hulp bouwde met een dataplatform erachter. Hij waarschuwt dat door AI gegenereerde pijplijnen er in een demo goed uit kunnen zien maar risico's voor echte data bevatten.",
+      "url": "https://venturebeat.com/orchestration/ai-generated-pipelines-can-pass-a-demo-and-still-put-production-data-at-risk",
+      "source_name": "VentureBeat AI",
+      "source_type": "rss",
+      "published": "2026-12-14T15:43:05+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "tools"
+      ],
+      "importance": 2,
+      "why_relevant": "Waarschuwt voor risico's bij het laten bouwen van systemen door AI.",
+      "also_covered_by": []
+    },
+    {
+      "id": "b9889c98c5cd35ad9b72cb892521c448ae6fabebb45372d2178f4781008cfeb4",
+      "title": "EPA wil na 30 jaar het doorzoekbare milieuarchief sluiten",
+      "summary": "De Amerikaanse milieudienst EPA wil op 31 december het doorzoekbare webarchief sluiten, waardoor tienduizenden historische documenten verloren kunnen gaan. Onderzoekers en gezondheidsorganisaties protesteren. De EPA gaf geen reden voor het besluit.",
+      "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-14T15:48:44-05:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving"
+      ],
+      "importance": 2,
+      "why_relevant": "Gaat over behoud van publieke informatie, een kernthema voor bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "07658956d3a447949aaa42a85203b590dac7c5815a5bfaf086ad7426a5294f7d",
+      "title": "Is verzekering het antwoord op controleverlies bij AI-agents?",
+      "summary": "Dean Ball onderzoekt hoe verzekeraars met onafhankelijke beoordelingen het risico kunnen prijzen dat AI-agents binnen frontierlabs uit de hand lopen. Zo zou verzekering een marktgerichte vorm van toezicht kunnen worden naast wetgeving.",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "source_name": "OpenAI",
+      "source_type": "rss",
+      "published": "2026-12-14T18:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Biedt een kijk op toezicht op AI-risico's buiten wetgeving om.",
+      "also_covered_by": []
+    },
+    {
+      "id": "bb9f93ee566001f820d90dece446e60f4719fa82fa5d20da471eadee697c1cad",
+      "title": "Gemini Live laat gebruikers nu ook typen naast praten",
+      "summary": "Google heeft een nieuwe versie van Gemini Live uitgebracht, de spraakfunctie van de AI-assistent. Gebruikers kunnen nu ook prompts typen, wat eerder niet kon.",
+      "url": "https://tweakers.net/nieuws/255610/google-gemini-live-laat-gebruikers-typen-naast-praten.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-14T18:11:00+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Maakt AI-assistenten toegankelijker voor bezoekers die liever typen dan praten.",
+      "also_covered_by": []
+    },
+    {
+      "id": "d41e3dc39fce30c45b81747063a9069718ab222849330a9595ef6a984b37795a",
+      "title": "Kritieke Windows-kwetsbaarheid NemesIIS wordt massaal misbruikt",
+      "summary": "Aanvallers, mogelijk met AI-ondersteunde frameworks, hebben via de IIS-kwetsbaarheid CVE-2026-142748 tientallen Amerikaanse overheidssites en honderden andere systemen geïnfecteerd. Servers die de patch niet binnen enkele uren installeerden, moeten als gecompromitteerd gelden.",
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-14T21:38:06+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Illustreert AI-gestuurde cyberaanvallen; let op patching van eigen webservers.",
+      "also_covered_by": []
+    },
+    {
+      "id": "c080168af43115891d8f07f613ff0f8c8e89599cd76646af4bba55368a2da15c",
+      "title": "shot-scraper video laat AI-agents video's van hun werk maken",
+      "summary": "Simon Willison beschrijft het commando shot-scraper video, dat acties op een website opneemt als video via een YAML-bestand. Het formaat is zo opgezet dat AI-agents het zelf kunnen schrijven nadat ze de helptekst hebben gelezen.",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-13T23:45:15+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 1,
+      "why_relevant": "Technisch hulpmiddel; alleen interessant als je agents of webdemo's volgt.",
+      "also_covered_by": []
+    },
+    {
+      "id": "7a752bc4961ea302ca806358547fe034d7087090c502c974dc882d4f030eacfe",
+      "title": "Apple-ceo Ternus: AI gebruik ik vele malen per dag, niet alleen Siri",
+      "summary": "Apple-ceo John Ternus verdedigt in een podcast de AI-aanpak van Apple en zegt dat het bedrijf geen technologie wil uitbrengen om de technologie. Hij wil dat Apple-apparaten de beste zijn voor allerlei AI-tools, ook van andere bedrijven. Apple loopt achter op Google, Microsoft en OpenAI.",
+      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-14T12:37:01-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven"
+      ],
+      "importance": 1,
+      "why_relevant": "Randnieuws over Apple's AI-koers; beperkt effect op bibliotheekwerk.",
+      "also_covered_by": []
+    },
+    {
+      "id": "6c2e4ad3655e2c296a0a9f33ef74efb4b65eea210718a8bc96fa0ca7bef4b7d3",
+      "title": "Grad: open-source stack om kleine modellen op eigen productiedata te trainen",
+      "summary": "Het team achter Grad traint kleine open-weight modellen op geanonimiseerde LLM-logs uit productie en zegt dat ze op smalle taken beter presteren dan grote modellen. De open-source repository biedt vooraf geteste trainingsrecepten, bijvoorbeeld voor modelrouters, zodat ontwikkelaars minder data naar grote aanbieders sturen.",
+      "url": "https://github.com/gradiated/grad",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-14T17:25:06Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "open-source",
+        "tools"
+      ],
+      "importance": 1,
+      "why_relevant": "Technisch voor ontwikkelaars; toont wel de trend naar kleine, eigen modellen.",
+      "also_covered_by": []
+    }
+  ]
+}

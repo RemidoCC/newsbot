@@ -1,812 +1,4 @@
 {
-  "2053de078f05bd0a49e004a6f8c9f68c0154a94b7ea14d0b9adeb94b91e8f334": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "0",
-      "19",
-      "cluster",
-      "datasette",
-      "map"
-    ]
-  },
-  "a840b1604a3a5e19683a3aaca3bf6ae147c54af5ac713ce71b1c1f85e0148471": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "0",
-      "3",
-      "datasette",
-      "leaflet"
-    ]
-  },
-  "3bab4ef181aaa566e215d5c15179f74f5449da91719e94c7198724a2d14b50f9": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "broadband",
-      "coalition",
-      "comments",
-      "e",
-      "fcc",
-      "files",
-      "health",
-      "highlighting",
-      "libraries",
-      "overwhelming",
-      "rate",
-      "record",
-      "reply",
-      "schools",
-      "shlb",
-      "support"
-    ]
-  },
-  "7d4d71d056da02862d0b2ec1b87dadd7019731481c576401840bf8ff718ee663": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "chatgpt",
-      "introducing",
-      "wallet"
-    ]
-  },
-  "b31d728db4587791eeeacef813c70f3e18592aa8db087b77aad31f099aaefdab": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "blind",
-      "chip",
-      "download",
-      "nvidia",
-      "plan",
-      "s",
-      "silicon",
-      "spot",
-      "tracking",
-      "valley"
-    ]
-  },
-  "a99dfdd20d85acbbb850aa77912a8df97b492b8fb6a1e7bebe1dab199cebab4f": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "hand",
-      "helps",
-      "legacy",
-      "off",
-      "openai",
-      "portal",
-      "shield",
-      "technicians",
-      "work"
-    ]
-  },
-  "8bcc38c9d8522a69e26fa4d983fb7c60e39a2b6fc9af592c655c690b35a2edc2": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "2025",
-      "2026",
-      "al",
-      "bugs",
-      "cve",
-      "dan",
-      "geregistreerd",
-      "keer",
-      "meer",
-      "twee",
-      "werden",
-      "zoveel"
-    ]
-  },
-  "eb0bf6c46f93764a8b25db8e2a2194c3bda3a5ae14f4c1bb2ea7077a67e6c550": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "36",
-      "365",
-      "helemaal",
-      "microsoft",
-      "na",
-      "ruim",
-      "storing",
-      "uur",
-      "voorbij"
-    ]
-  },
-  "01b281f4771f764f3c08c263eeebcf9d11d5d91a27b387b6a6c102a8f4df6f5d": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "ai",
-      "allegedly",
-      "buy",
-      "engineered",
-      "funding",
-      "gpus",
-      "nvidia",
-      "scarcity",
-      "startups"
-    ]
-  },
-  "1b95d3d772c741e3eeb475a18eb03d28620dd52b0417d6d23c5dc867d1c96f3d": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "15",
-      "catch",
-      "flight",
-      "orbit",
-      "possible",
-      "powers",
-      "saturday",
-      "setting",
-      "starship",
-      "up"
-    ]
-  },
-  "60e5719ddad5001df4ba0fd2b2ddd066ffdf97801510114d45404ff22ff03a7c": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "ai",
-      "anthropic",
-      "claude",
-      "code",
-      "parallel",
-      "projects",
-      "run",
-      "upgrades",
-      "workers"
-    ]
-  },
-  "8b981141b76904904e870a0e5c44c3a2eae1852e5fdd792b134b61442627312e": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "1",
-      "27b",
-      "8",
-      "dynamic",
-      "quantizations",
-      "qwen3",
-      "unsloth",
-      "update",
-      "v3"
-    ]
-  },
-  "bc782e87585c2bc12d9bf570144fbac77008736ba88351dfa8b41f78d7e21a88": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "ever",
-      "faa",
-      "ground",
-      "has",
-      "lifted",
-      "nationwide",
-      "stop",
-      "third"
-    ]
-  },
-  "282df205597a8a736fd0747016d47bdb637c885cfca072ab63a5b7caab6cbccc": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "airband",
-      "all",
-      "also",
-      "ca",
-      "frequencies",
-      "ground",
-      "kors",
-      "live",
-      "stopped",
-      "victoria"
-    ]
-  },
-  "b90e5ec0cd5c8a7a2ebce801d7a41661ce4602490e12c934d2a25a624c22a509": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "1",
-      "americans",
-      "drugs",
-      "glp",
-      "millions",
-      "not",
-      "prescribed",
-      "taking",
-      "their"
-    ]
-  },
-  "cdfd26896257823e516e31a31ded355e64b3ee9baf2a51d7ca408f25f935b929": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "airports",
-      "all",
-      "currently",
-      "ground",
-      "stopped",
-      "us"
-    ]
-  },
-  "7b0b0a977258a5022d313d47327aa24c0f4ccf1649e9837048d76c2d9eb1c689": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "communities",
-      "elephants",
-      "has",
-      "limits",
-      "resilience"
-    ]
-  },
-  "2a9d27b39f8268069c52a1148a3df1fcfde860ad88c3250849c05fb035d91678": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "ai",
-      "manifesto",
-      "no",
-      "slop"
-    ]
-  },
-  "c31a72e0b5baa7d0499b26ff5f0e89cb4474ca2db92502f4f0ed484f1e66a73b": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "admitted",
-      "advisor",
-      "ceo",
-      "ditches",
-      "good",
-      "jr",
-      "kalshi",
-      "optics",
-      "t",
-      "trump",
-      "weren"
-    ]
-  },
-  "e21547ba4ae860ccb694effd7501013d72e21c6f2ddd2f9eafb4c4367c86d0c6": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "3",
-      "cases",
-      "decider",
-      "eval",
-      "perplexity",
-      "training",
-      "use",
-      "v1"
-    ]
-  },
-  "bdb98f16d97d3a071abbb157f45bcc9df3f3db512aa6f77d12e63ff389990d1d": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "ai",
-      "avalanche",
-      "coming",
-      "development",
-      "hit",
-      "math"
-    ]
-  },
-  "e21562733af2923ebb039acde6854aef31d7d71158ad70607ca97c79a0fab9ad": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "axelera",
-      "bestaande",
-      "chip",
-      "datacenters",
-      "geheugen",
-      "lpddr",
-      "past",
-      "s",
-      "titania",
-      "werkt"
-    ]
-  },
-  "d8a9c78361ac1d03883ff358b181f29b9299b8f3302dd5e3d25262e60ac4a556": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "ai",
-      "books",
-      "destroyed",
-      "going",
-      "ignore",
-      "just",
-      "we"
-    ]
-  },
-  "cdc8eef67bc55a0d0fa5ca86f75a39576cb4cd55b8ad20129c59ea60f80062cd": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "assets",
-      "build",
-      "pick",
-      "place",
-      "robot",
-      "simready",
-      "simulation"
-    ]
-  },
-  "5a6d642f80f5ed0c38885f075daeb8c6877e448f6ecf862367ad8a93887d7619": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "ai",
-      "bedrijven",
-      "bugs",
-      "fixen",
-      "geeft",
-      "google",
-      "korter",
-      "tijd",
-      "vanwege"
-    ]
-  },
-  "5bfca8e96e5185cfd340076983fdc9fb4a974978d5d26432e16c093124bfd1af": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "ai",
-      "contain",
-      "gödel",
-      "hundreds",
-      "notebooks",
-      "proved",
-      "s",
-      "said",
-      "theorems",
-      "unlocks"
-    ]
-  },
-  "4513c6ea6021e8f29c3821c0eaadcf6fcb7d5c9606746aa3485fcbc080294108": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "ai",
-      "away",
-      "board",
-      "could",
-      "member",
-      "months",
-      "openai",
-      "society",
-      "takeover",
-      "worries"
-    ]
-  },
-  "2e6e6b354ac02806399bc1f172307e8050a7ffcf88d84831d994be071e75f7f2": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "biedt",
-      "excuses",
-      "meer",
-      "microsoft",
-      "na",
-      "onder",
-      "outlook",
-      "storing",
-      "urenlange"
-    ]
-  },
-  "96c7f67bef86f8316048a87fd511efdf23e6f81e02406769c1ce381b73c81b1f": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "behind",
-      "helping",
-      "problem",
-      "question",
-      "xybench"
-    ]
-  },
-  "728d91208d49dea51a0f8fd719247b69c0a73204ced98114633b521243907b32": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "0",
-      "day",
-      "disgruntled",
-      "dropped",
-      "hackers",
-      "hands",
-      "researcher",
-      "rights",
-      "system",
-      "windows"
-    ]
-  },
-  "0d4c924e64373813139c6f4102115e56791fa42cc7712f94c4fd2cec8448b7d2": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "ai",
-      "cutting",
-      "free",
-      "google",
-      "here",
-      "off",
-      "schools",
-      "search",
-      "some",
-      "theories",
-      "why"
-    ]
-  },
-  "c686db44040ed87ba6f862af088244cc81a8e9affb9051615935d7ea2a9a4959": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "amazon",
-      "crowdstrike",
-      "expert",
-      "global",
-      "may",
-      "microsoft",
-      "or",
-      "outage",
-      "s",
-      "says",
-      "than",
-      "worse"
-    ]
-  },
-  "650d65519942a6569d177ee90d69d17cf9ac3ac4b35bec6fcbb5dccaf598118a": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "1960",
-      "end",
-      "know",
-      "per",
-      "physicist",
-      "prediction",
-      "s",
-      "we",
-      "world"
-    ]
-  },
-  "af1a164c41f652f9cc9c52424476349152c00a914a171a6bfdb94733e484bcd9": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "ai",
-      "blow",
-      "coding",
-      "if",
-      "jonathan",
-      "my",
-      "same",
-      "software",
-      "solved",
-      "still",
-      "video",
-      "why"
-    ]
-  },
-  "e5bd41642efc7663f95254ba83e5bbb45c29b812885c5f93bc54ad6c4592dca2": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "4",
-      "agent",
-      "agents",
-      "claude",
-      "commerce",
-      "gemini",
-      "hosted",
-      "hydrogen",
-      "replit",
-      "self"
-    ]
-  },
-  "2e6c8fd3389553985d6a899752692954a3cdafc6f80c2964cfd069d10bfe1726": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "atlas",
-      "auto",
-      "gps",
-      "remember",
-      "road",
-      "says",
-      "screenless",
-      "slate"
-    ]
-  },
-  "458976d7c3fd0cb7f01d71527777eb76981b628ae85884a23958a5995c05a732": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "2",
-      "24b",
-      "gr00t",
-      "huang",
-      "launches",
-      "musk",
-      "nvidia",
-      "plans",
-      "resigns",
-      "s",
-      "supercomputer"
-    ]
-  },
-  "1b44af7715670c1a3ef8398c70d8805f6a35ac9006ac7dad8b44d885cbf0c24b": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "2",
-      "59",
-      "5m",
-      "ai",
-      "apache",
-      "bugs",
-      "extortion",
-      "flaw",
-      "http",
-      "kernel",
-      "linux",
-      "maersk"
-    ]
-  },
-  "9072a5ad3b0a42fdac6b5df787b2df11dfe01b2f8c9bfa25e5f700ce79fe8242": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "1",
-      "2029",
-      "5",
-      "arrive",
-      "c",
-      "change",
-      "climate",
-      "could",
-      "scientists",
-      "threshold",
-      "warn"
-    ]
-  },
-  "6841e619fcd7e8d9370258a227590a244c9afe604f7f173c18d14806c323db86": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "0",
-      "ai",
-      "cpp",
-      "ecosystem",
-      "foundation",
-      "llama",
-      "local",
-      "stronger",
-      "v1"
-    ]
-  },
-  "841817db101a301d56e26d5a9cae887b5f6e3c8307a4bf7b7d982f1fbe1bf5bd": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "365",
-      "ai",
-      "bots",
-      "gemini",
-      "hits",
-      "microsoft",
-      "no",
-      "passenger",
-      "says",
-      "seat",
-      "takes",
-      "united",
-      "wall"
-    ]
-  },
-  "ce54bc4175b8c432db63e464eab553b22764055a5314c1da8ba6a1510a8402ee": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "ai",
-      "co",
-      "data",
-      "ending",
-      "rebundling",
-      "saas",
-      "stacks",
-      "tactics",
-      "team"
-    ]
-  },
-  "d202dfbb95a9ff0b25219c4592ac7714b5abba4215c01b8f3afe0205dfc58fd0": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "contacts",
-      "digital",
-      "eu",
-      "fairness",
-      "gemini",
-      "video",
-      "whatsapp"
-    ]
-  },
-  "526ad5942b61b07532d8c8cd449dd9bd1cd24c5dc4af97833be61959bf08a55e": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "ai",
-      "crime",
-      "crypto",
-      "drama",
-      "elastic",
-      "ethereum",
-      "perp",
-      "powered",
-      "stock"
-    ]
-  },
-  "1c7a60ea54f0a1cca5fde5fbeb6558a954604dc2b0f811d0d4b8d52ce14bcc55": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "4",
-      "ai",
-      "flash",
-      "gemini",
-      "goedkoper",
-      "google",
-      "hydrogen",
-      "introduceert",
-      "model",
-      "vervanger"
-    ]
-  },
-  "ae3943fd2aede136fbacede64b7ed0d044c2bafe799ad4556defad260dcc2638": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "ai",
-      "between",
-      "destroying",
-      "readers",
-      "trust",
-      "writers"
-    ]
-  },
-  "cf14d9f186a2331efa8b9e730b168c6153bb5b533146164af53e8e7d95c4e71f": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "air",
-      "cloud",
-      "coway",
-      "ditch",
-      "engineering",
-      "my",
-      "purifier",
-      "reverse"
-    ]
-  },
-  "2b40b585359d01240fbcc64a17ac837dcd189e4377ba008ed831cab70434e017": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "data",
-      "enterprise",
-      "hn",
-      "iterative",
-      "kapso",
-      "learning",
-      "show"
-    ]
-  },
-  "e8f433570b963492bfbe4dd516e986992adf6378fc6bc372b2ffccfa58cf04b4": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "blocked",
-      "faa",
-      "ground",
-      "hours",
-      "lifts",
-      "nationwide",
-      "stop",
-      "takeoffs"
-    ]
-  },
-  "05808b99d7479e670d45d051f5507097ed651e4a4eae8484171a6cbc540024c4": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "amazon",
-      "data",
-      "has",
-      "index",
-      "online",
-      "plan",
-      "s",
-      "shopping",
-      "world"
-    ]
-  },
-  "e626a6ba37c5cdca0443a22cee943e2c1860dd1f76d586aeba5572a53fbfbe10": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "agents",
-      "chatgpt",
-      "dots",
-      "lets",
-      "make",
-      "openai",
-      "purchases",
-      "s",
-      "wallet",
-      "you"
-    ]
-  },
-  "f0b8133cec7da007075f0c2a00abd64f63e5921c74d601661860ce94194c822e": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "bluetooth",
-      "carton",
-      "cmf",
-      "down",
-      "low",
-      "milk",
-      "price",
-      "s",
-      "shaped",
-      "speaker"
-    ]
-  },
-  "0a7aa41707a5370d205d2b2e4060716bd3abfbe2887cb79eaa51c6c060c800bf": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "ahead",
-      "can",
-      "gta",
-      "here",
-      "how",
-      "launch",
-      "preorder",
-      "s",
-      "save",
-      "vi",
-      "you",
-      "your"
-    ]
-  },
-  "35a27ced7372237b63604b7280eb4fb6736de743bde3fc56bf8bb320983ef0ba": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "adjust",
-      "can",
-      "keychron",
-      "mouse",
-      "position",
-      "s",
-      "trackball",
-      "wireless",
-      "you"
-    ]
-  },
-  "35b8abbda815f70b41eb1fc9e37c391329005f12e5cb354299162f4b776beca5": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "environment",
-      "huang",
-      "jensen",
-      "reckless",
-      "too",
-      "was"
-    ]
-  },
-  "fc303af572ea46839c092776eb5cd0d5e50acb7a6baeaae8665ed130d9f62efb": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "camcorder",
-      "camp",
-      "digital",
-      "fits",
-      "keychain",
-      "retro",
-      "s",
-      "smallest",
-      "snap",
-      "version",
-      "your"
-    ]
-  },
-  "f7652cf4b9ccde1cf680365bc6676feaf2b3d27ffecca98ea1ed82a8a9625de6": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "apple",
-      "has",
-      "problem",
-      "tv",
-      "youtube"
-    ]
-  },
-  "31fcaf77b9913d6246593b6de2d6914c378f66f6da61278b70b5e7e4ef0ce0f6": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "massive",
-      "microsoft",
-      "might",
-      "outage",
-      "outlook",
-      "s"
-    ]
-  },
-  "52fe6be547cdc577cf33db38e7d20391438830f2cb57a5dd200ec347f15865cb": {
-    "ts": "2026-11-14T11:53:03+00:00",
-    "kop": [
-      "rotterdam",
-      "sluit",
-      "vestiging",
-      "visa"
-    ]
-  },
   "9c481a0931060f36109eb2e6cd0ae316dc4877c8ea8000c5378e44dc8dc77b2d": {
     "ts": "2026-11-15T12:23:45+00:00",
     "kop": [
@@ -22245,6 +21437,1000 @@
       "t",
       "zero",
       "zscaler"
+    ]
+  },
+  "974ad9b2839a5e5f6e747d1b846e20bd9010fda999333e476faaa061c472365a": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "bring",
+      "holiday",
+      "magic",
+      "more",
+      "norad",
+      "openai",
+      "santa",
+      "tracks"
+    ]
+  },
+  "c3d57bb15614846d81d6d815ea0e814e0d333e88185b81a4cbf866dd209e8b98": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "ai",
+      "clone",
+      "economy"
+    ]
+  },
+  "db0dc8bb8f48915592025c28c6e31197ea47fc5450a04575c2b0304c9ec3c30e": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "meet",
+      "skydive"
+    ]
+  },
+  "07658956d3a447949aaa42a85203b590dac7c5815a5bfaf086ad7426a5294f7d": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "answer",
+      "insurance"
+    ]
+  },
+  "60fae0839d948748ccc229cb0118e33ce8568b4ab12ffebefe1e27250b4136da": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "across",
+      "ai",
+      "csu",
+      "faculty",
+      "findings",
+      "interviews",
+      "ithaka",
+      "literacy",
+      "negotiating",
+      "r",
+      "report",
+      "s",
+      "student",
+      "system"
+    ]
+  },
+  "73d6990133de167071ca8619d64d5203a8137938f2828f47e25451ffc53fcff8": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "ai",
+      "authors",
+      "books",
+      "effort",
+      "inside",
+      "meta",
+      "millions",
+      "paying",
+      "project",
+      "report",
+      "s",
+      "train",
+      "vellum",
+      "without"
+    ]
+  },
+  "b7efba34aab39a2c6b84ad97cc334bb6d7dab24d9bb6bc1bc8942f2363cfb225": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "2027",
+      "award",
+      "entries",
+      "ifla",
+      "international",
+      "inviting",
+      "marketing",
+      "pressreader"
+    ]
+  },
+  "72810a9b8c7c6caeca6282df85764dfd41348a5b74f4f47f5151fb6291bdca78": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "bibliotheek",
+      "burgerschap",
+      "landelijke",
+      "ontdek",
+      "visie"
+    ]
+  },
+  "b55381befb1187e60a25d7dab2fdcb9d293b41351fa890629c8dbc5ea246a0db": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "ai",
+      "breakthroughs",
+      "clones",
+      "doctors",
+      "download",
+      "not",
+      "quite"
+    ]
+  },
+  "7c59c352fde849b360112078a19902040b3085f79bdd249485028aa4ed4cb892": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "500",
+      "ai",
+      "clones",
+      "create",
+      "doctors",
+      "getting",
+      "hour",
+      "paid",
+      "themselves"
+    ]
+  },
+  "5410625b4f9dcddccce55f13986ae0f550c7b16b6aab3a93828994a8c4636573": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "coderabbit",
+      "codex",
+      "designer",
+      "ideas",
+      "into",
+      "software",
+      "turns"
+    ]
+  },
+  "c080168af43115891d8f07f613ff0f8c8e89599cd76646af4bba55368a2da15c": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "13",
+      "advent",
+      "agents",
+      "datasette",
+      "day",
+      "help",
+      "make",
+      "scraper",
+      "shot",
+      "their",
+      "video",
+      "videos",
+      "work"
+    ]
+  },
+  "36f69b9bba569b8009a09041d569d3b45dd778e8f4834ab1f443049e765b8940": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "3",
+      "3d",
+      "6",
+      "astra",
+      "beast",
+      "creation",
+      "gpt",
+      "modeling",
+      "video"
+    ]
+  },
+  "227cc7531f91ba329ec0cb52b84216692c125f8d9f3c099323749a13f77a1b01": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "compiling",
+      "inference",
+      "into",
+      "programmatic",
+      "programs",
+      "requests",
+      "self",
+      "verifying"
+    ]
+  },
+  "6d7a94693f62d823c398421e34a9d01be82f2d30c787dee8c5d73c0f699bdf2e": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "ai",
+      "amodei",
+      "anthropic",
+      "collega",
+      "huang",
+      "niet",
+      "risico",
+      "s",
+      "topman",
+      "zien",
+      "zuckerberg"
+    ]
+  },
+  "d41e3dc39fce30c45b81747063a9069718ab222849330a9595ef6a984b37795a": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "critical",
+      "ever",
+      "getting",
+      "hammered",
+      "keeps",
+      "most",
+      "one",
+      "vulnerabilities",
+      "windows"
+    ]
+  },
+  "58803a4184c7fc3f410134f03179b07ea3e067dd20273354cca977a1dd9ac180": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "1",
+      "down",
+      "earlier",
+      "engines",
+      "flight",
+      "main",
+      "next",
+      "s",
+      "second",
+      "shut",
+      "spacex",
+      "starship",
+      "will"
+    ]
+  },
+  "3ff0e67e7202a6d53af8aaad21423425f41c421f6a51d8fbdc32b389b08b6354": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "apple",
+      "compliance",
+      "country",
+      "developers",
+      "hits",
+      "left",
+      "messy",
+      "russia",
+      "s",
+      "sanctions",
+      "who"
+    ]
+  },
+  "8cb634bc3aad8b47bab45bb328050789f2e2a052cd7e830747161dfb026e719c": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "dollar",
+      "i",
+      "lee",
+      "majors",
+      "man",
+      "million",
+      "our",
+      "p",
+      "r",
+      "remembering",
+      "six"
+    ]
+  },
+  "80887b3652abfdb60fc10218750d72d39dfda173053d961128c75f58b21baebb": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "astronaut",
+      "longer",
+      "looming",
+      "no",
+      "shortage",
+      "theoretical",
+      "transportation"
+    ]
+  },
+  "60cb40264908a7a8cbf842ea7235768766acbd055b750150e9a0032e74a1df1e": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "after",
+      "another",
+      "code",
+      "declaring",
+      "microsoft",
+      "month",
+      "outage",
+      "red",
+      "suffers"
+    ]
+  },
+  "624eccd8d74d2d896628ab61945abee67c30e964c69ebac9e5927bce31a945d9": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "ars",
+      "california",
+      "compliant",
+      "emissions",
+      "lab",
+      "mods",
+      "s",
+      "sema",
+      "those",
+      "visits"
+    ]
+  },
+  "bb8b32c7523168645fcefff8190f32c65cabe0eaecdcb9c5545016c7043ceace": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "achievement",
+      "exploit",
+      "get",
+      "gta",
+      "moderation",
+      "players",
+      "suspended",
+      "trolls",
+      "vi",
+      "xbox"
+    ]
+  },
+  "6c2e4ad3655e2c296a0a9f33ef74efb4b65eea210718a8bc96fa0ca7bef4b7d3": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "developers",
+      "grad",
+      "hn",
+      "open",
+      "post",
+      "show",
+      "source",
+      "stack",
+      "training"
+    ]
+  },
+  "72fd60eaa4b6906e150637f53d394afae603ceb5a930261896aa282db7cb895a": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "car",
+      "good",
+      "how",
+      "make",
+      "nissan",
+      "remembered",
+      "review",
+      "sentra",
+      "someone"
+    ]
+  },
+  "bb9f93ee566001f820d90dece446e60f4719fa82fa5d20da471eadee697c1cad": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "gebruikers",
+      "gemini",
+      "google",
+      "laat",
+      "live",
+      "naast",
+      "praten",
+      "typen"
+    ]
+  },
+  "d66c4e93dadda0de932b668b330f6cc37a67b65e0487e967a934d678d78337f2": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "algorithms",
+      "approaches",
+      "knapsack",
+      "like",
+      "monkeys",
+      "problem",
+      "solve",
+      "using"
+    ]
+  },
+  "2c8bc515745677214090b98b4ac3d1fde7d67e13f5c5cfe4108f4aec640f969f": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "agent",
+      "app",
+      "begins",
+      "free",
+      "gemini",
+      "out",
+      "rolling",
+      "today"
+    ]
+  },
+  "10012007c59bf3b392427f010fb8be91632b54d0729f8729d790595a4ef2d60e": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "appear",
+      "but",
+      "harbor",
+      "illusion",
+      "life",
+      "may",
+      "planets",
+      "zombie"
+    ]
+  },
+  "f808e3f16b8de0b0dc6e944a563bdb39d6dbe608faeb2473952d45a383694485": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "algorithmic",
+      "destabilize",
+      "experiments",
+      "nursing",
+      "wage"
+    ]
+  },
+  "448633e6d39052ed5fb62afa247733941ee1d4907c4845a30155b1b60e6ae66c": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "compiling",
+      "fast",
+      "hn",
+      "language",
+      "pomar",
+      "programming",
+      "show",
+      "small",
+      "system"
+    ]
+  },
+  "662e3630b675f0e55e457dae9f5a6513359c62bbd339ba0a7866e8e01e6f5af1": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "2",
+      "3",
+      "6",
+      "abc",
+      "astra",
+      "base",
+      "conjecture",
+      "gpt",
+      "inkling",
+      "mini"
+    ]
+  },
+  "3491838ed9902d144405fe01f07c7f34a6e50ef3b41772321ccdfe43986460d1": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "2027",
+      "blijven",
+      "hele",
+      "hoog",
+      "prijzen",
+      "productiecapaciteit",
+      "seagate",
+      "verkoopt",
+      "waarmee"
+    ]
+  },
+  "29e073ec73aecee1483db8a1a9c82b1538764c860d0f4317259eb82866f444ae": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "born",
+      "moon",
+      "nasa",
+      "part",
+      "program",
+      "s",
+      "soviet",
+      "space",
+      "there",
+      "was"
+    ]
+  },
+  "cfcf886565751b0217ba5edc2191d9b8d3bc2de17d9665aed8173f70233516e3": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "ai",
+      "anxiety",
+      "ask",
+      "deal",
+      "do",
+      "hn",
+      "how",
+      "you"
+    ]
+  },
+  "705533391c7d4c4d4f6142017090c6adf1a6e1c952e3f922338e73ee3be7ea0f": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "1ms",
+      "2027",
+      "chip",
+      "co2",
+      "cooling",
+      "device",
+      "karman",
+      "openai",
+      "ping",
+      "rocket",
+      "s",
+      "slips",
+      "smuggling",
+      "style",
+      "test",
+      "vs"
+    ]
+  },
+  "cbd60536ca8a6c2a967c7c0ee2c5f8646a5a605db606290fc94dd487799a0721": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "beleidsstuk",
+      "digitale",
+      "ethiek",
+      "hoe",
+      "je",
+      "krijg",
+      "werkvloer"
+    ]
+  },
+  "afe5b52683e453662d8676bf9b8b2fb8bdef7384336380695de1bbec7a64ba1f": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "11m",
+      "agency",
+      "avant",
+      "breach",
+      "data",
+      "hack",
+      "halts",
+      "hashicorp",
+      "hcp",
+      "nuclear",
+      "uk"
+    ]
+  },
+  "c53278536c1a564dbaaa8dd09925d4f401103b4c5e08f28eb3d2083d54e459ed": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "frictions",
+      "imaginaries",
+      "media"
+    ]
+  },
+  "b226f23f9be6d9219fe20c737e11e097e273eef7a88950086213eed908663728": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "1",
+      "1214",
+      "after",
+      "deepseek",
+      "flash",
+      "hour",
+      "use",
+      "v4"
+    ]
+  },
+  "c76b3c89555af07ac3a57e07c9ce9fb513e4ceffc871265a5f92e2fb33f5fa5b": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "10",
+      "5",
+      "azure",
+      "claude",
+      "duet",
+      "global",
+      "goes",
+      "jump",
+      "outage",
+      "pc",
+      "prices",
+      "s",
+      "sunday"
+    ]
+  },
+  "0e95cf9a325409613f80218587baf16e3df50231d7defbbb0ee59ebb1ec09907": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "coding",
+      "fde",
+      "hardware",
+      "playbook",
+      "saas",
+      "slump",
+      "vibe"
+    ]
+  },
+  "781bbeb778dc726c9a972936299657436a8a48fb9b353711ac8e7e79a3a3be2f": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "all",
+      "android",
+      "auto",
+      "figma",
+      "glass",
+      "iphone",
+      "patent",
+      "prototypes",
+      "redesign"
+    ]
+  },
+  "e5130479e19af9c3d324b749a377154f27f56ea63477067ae1bd0c3c5b4f4d33": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "agreement",
+      "bitcoin",
+      "cryptography",
+      "digital",
+      "euro",
+      "improvements",
+      "plans",
+      "quantum",
+      "s"
+    ]
+  },
+  "76affba97f07b3146622179f436fb08f890a08864d446f33588bedfbca4e379b": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "3",
+      "6",
+      "ai",
+      "astra",
+      "cash",
+      "devs",
+      "gpt",
+      "rewrite",
+      "rust",
+      "s",
+      "shopify",
+      "train"
+    ]
+  },
+  "1407383feec04c71867636b0e40943f3b5f28d4ce610d12ac460875e577aa593": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "500k",
+      "ai",
+      "breach",
+      "ci",
+      "grafana",
+      "hashicorp",
+      "s",
+      "servers"
+    ]
+  },
+  "f3b1cb7a9a76808e19b23c38537882b7abe616a1ccbf9ec2e767b9be986ec4d0": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "ai",
+      "analog",
+      "audio",
+      "dials",
+      "display",
+      "e",
+      "ga",
+      "ink",
+      "radio",
+      "replaces",
+      "screens"
+    ]
+  },
+  "050531955e6e3c091bb9e2093e4002c8cec62b2c54de2c82d61a738e44a25eb0": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "1",
+      "1214",
+      "deepseek",
+      "flash",
+      "out",
+      "v4",
+      "weights"
+    ]
+  },
+  "a5d2413de4f4855e5ac7c84c931f1a1cd7481969292481e52e388ace5dbfd452": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "ai",
+      "bankrupt",
+      "companies",
+      "data",
+      "devour",
+      "employee",
+      "feast",
+      "remains",
+      "vultures"
+    ]
+  },
+  "b450f62d8f5af02c7a1080101d12f5e8de4929a24b85966741ab03dbd49cd0f4": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "3",
+      "6",
+      "agents",
+      "apple",
+      "gpt",
+      "languages",
+      "roadmap",
+      "s"
+    ]
+  },
+  "871ce80471d91ec2a11a85cd18d6535e4b0391b97248c361606f8266f5153daa": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "alfaversie",
+      "draait",
+      "gravity",
+      "linux",
+      "m4",
+      "macbook",
+      "macs",
+      "neo",
+      "nieuwkomer"
+    ]
+  },
+  "deda461cdf1607b7dc5b97f6d80bb7f44747fb9a63c6f7b612694c6b7b3237b7": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "55",
+      "ai",
+      "harvard",
+      "how",
+      "impacting",
+      "math",
+      "wsj"
+    ]
+  },
+  "26262658936a56a9b84007ee682a8ac2b1ccd7b03e8f6ca2d070a8691b0af26a": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "ai",
+      "content",
+      "interest",
+      "losing",
+      "made",
+      "viewers",
+      "young"
+    ]
+  },
+  "978fdd44d26593c36019b23ca0ce2623089998b9672e74eca541785a2e4d6dc8": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "15",
+      "ai",
+      "days",
+      "equivalent",
+      "every",
+      "internet",
+      "public",
+      "writing"
+    ]
+  },
+  "3cdcdfe6834c68e4d989ee7aec2a448274ca6621d0f403ccd3af56f17c0cbfee": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "agents",
+      "ai",
+      "campaign",
+      "hulud",
+      "live",
+      "malicious",
+      "spreading",
+      "targeting"
+    ]
+  },
+  "b9889c98c5cd35ad9b72cb892521c448ae6fabebb45372d2178f4781008cfeb4": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "30",
+      "about",
+      "environmental",
+      "epa",
+      "plug",
+      "pull",
+      "records",
+      "years"
+    ]
+  },
+  "e89dad9f1332a8e2089090bfdc0ba67de7453ea04edcbd75fb5ffb4041a503aa": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "agent",
+      "audio",
+      "computer",
+      "controls",
+      "entire",
+      "near",
+      "openai",
+      "persistent",
+      "realtime",
+      "skydive",
+      "unveils",
+      "visual",
+      "voice",
+      "your"
+    ]
+  },
+  "1ff5afe52381b0d59694c3dd38218234b9626b53cf9d9099e28f97a0fc0e0438": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "about",
+      "change",
+      "how",
+      "label",
+      "one",
+      "online",
+      "shop",
+      "you"
+    ]
+  },
+  "3a679e817f1077d929f526ace9983626a14eae2107f20c89a79fc0104ae775d5": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "can",
+      "chatgpt",
+      "claims",
+      "computer",
+      "faster",
+      "openai",
+      "skydive",
+      "than",
+      "use",
+      "will",
+      "you",
+      "your"
+    ]
+  },
+  "c924ad84290fcd1bff76b8416f9ff814547f092bd768bce71b164ad7dcbca765": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "27",
+      "3",
+      "ai",
+      "apple",
+      "expands",
+      "ios",
+      "s",
+      "siri",
+      "update"
+    ]
+  },
+  "b036eae3b8b7ff367a0a5caa70e4371ae63456f91e4a020f16641d370822afd6": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "360",
+      "back",
+      "beats",
+      "best",
+      "headphones",
+      "price",
+      "resistant",
+      "sweat",
+      "their"
+    ]
+  },
+  "70d8d7603377213fe3c9b9d21e3e2c83f740079e9bdbd0fffca6dd95eb90981d": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "apple",
+      "delaying",
+      "live",
+      "recap",
+      "rewind",
+      "siri"
+    ]
+  },
+  "7a752bc4961ea302ca806358547fe034d7087090c502c974dc882d4f030eacfe": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "ai",
+      "apple",
+      "ceo",
+      "day",
+      "he",
+      "john",
+      "just",
+      "many",
+      "not",
+      "says",
+      "siri",
+      "ternus",
+      "times",
+      "uses"
+    ]
+  },
+  "b0f6a68e63c755ea0d3c713d2155a879d46603466949f3484f73323953d3968f": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "agentic",
+      "ai",
+      "gemini",
+      "getting",
+      "like",
+      "makeover",
+      "muse"
+    ]
+  },
+  "81f57fc16c556e44c24b75edb22156e7331ef61daccffd045fb3117fc5a0464e": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "5",
+      "back",
+      "out",
+      "playstation",
+      "pro",
+      "ps5",
+      "sold",
+      "stock",
+      "update"
+    ]
+  },
+  "03804cdfa13879b7a9432d54bfa65db6a2e89095893b827934dc1f9959266eb5": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "ai",
+      "can",
+      "data",
+      "demo",
+      "generated",
+      "pass",
+      "pipelines",
+      "production",
+      "put",
+      "risk",
+      "still"
+    ]
+  },
+  "838918bef1629a84ca38171965ff1e1849cd43a26575626748604910e974b946": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "ai",
+      "book",
+      "meta",
+      "millions",
+      "operation",
+      "planned",
+      "publishers",
+      "say",
+      "scanning",
+      "titles",
+      "train"
+    ]
+  },
+  "79da689ea6c2c7bb995b71651572837215324d30fbe9a6724090ab632ec5d8c5": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "cadeaukaarten",
+      "deel",
+      "diensten",
+      "hervat",
+      "intersolve",
+      "nog",
+      "onbruikbaar"
+    ]
+  },
+  "fdfc48b11ef0dc2880905469d1e6fba0507c1a5b1db247ddde5f0f07fec0dc61": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "budget",
+      "helpen",
+      "maken",
+      "managers",
+      "moeten",
+      "opensource",
+      "projecten",
+      "vrij"
+    ]
+  },
+  "b4fd4075209aeade33e20f623adfbae1e1c090c572109b8a84b01dcba3c845ab": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "bezoekt",
+      "groei",
+      "ict",
+      "koning",
+      "kort",
+      "meer",
+      "qatar",
+      "sector",
+      "talent",
+      "vrouwelijk",
+      "zet"
+    ]
+  },
+  "f4540c1c9d2237f1cf5cead28e2e5798dd6d374658c4673456ddf24088f812b6": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "2027",
+      "autonomie",
+      "digitale",
+      "eind",
+      "hebben",
+      "moet",
+      "overheid",
+      "plan"
+    ]
+  },
+  "3aa0c39d2f9798e4c04321c0a7fcb60861d17a71cae84bd3f18175aaae519885": {
+    "ts": "2026-12-14T21:52:29+00:00",
+    "kop": [
+      "ai",
+      "bende",
+      "ransomware",
+      "record"
     ]
   }
 }
