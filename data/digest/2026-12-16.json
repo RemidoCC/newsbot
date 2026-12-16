@@ -1,29 +1,35 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T00:54:09+00:00",
+  "generated_at": "2026-12-16T15:45:24+00:00",
   "stats": {
     "batches": 2,
     "onleesbaar": 0,
-    "objecten": 71,
+    "objecten": 50,
     "schema_fout": 0,
     "onbekend_id": 0,
-    "gedropt": 36,
-    "geldig": 35,
-    "ai": 31,
-    "bieb": 4
+    "gedropt": 27,
+    "geldig": 58,
+    "ai": 47,
+    "bieb": 11
   },
   "sources": [
     "Ars Technica AI",
     "Bibliotheeknetwerk (KB)",
+    "Bits of Freedom",
+    "Computable",
+    "ECP | Platform voor de InformatieSamenleving",
     "Google DeepMind",
     "Hacker News",
     "Hugging Face",
     "IFLA",
+    "Infodocket",
     "MIT Technology Review — AI",
     "NOS Tech",
+    "Nederlandse AI Coalitie",
     "Netwerk Mediawijsheid",
     "OpenAI",
     "Probiblio",
+    "SPN (Stichting Samenwerkende POI's Nederland)",
     "Simon Willison",
     "TLDR AI",
     "The Verge AI",
@@ -68,6 +74,83 @@
       "also_covered_by": []
     },
     {
+      "id": "5635442919a6045ddad7716f6280c33a8fe3f11503ad834c74c8beff7e6eb43b",
+      "title": "Nederlands AI-veiligheidsinstituut broodnodig",
+      "summary": "De Digitale Doetank adviseert Nederland een eigen AI Impact & Safety Institute (NL-Aisi) op te richten, te beginnen als wendbaar onderzoekslab. Het instituut moet AI-modellen onderzoeken, risico's monitoren, overheden adviseren en evaluatiemethoden ontwikkelen. Het advies kwam naar buiten via bijlagen bij een brief van staatssecretaris Aerdts aan de Tweede Kamer.",
+      "url": "https://www.computable.nl/2026/12/16/nederlands-ai-veiligheidsinstituut-broodnodig/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-16T07:00:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico",
+        "onderzoek"
+      ],
+      "importance": 4,
+      "why_relevant": "Een Nederlands AI-instituut kan richting geven aan beleid waar bibliotheken mee te maken krijgen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "68603b7724a6e8d029cf802788e5c8d188d645c8b5633b723d1f19ce83cc13d7",
+      "title": "Vier Amerikaanse staten dagen AI-bedrijven voor de rechter om 'ultragevaarlijke' AI-ontwikkeling",
+      "summary": "De procureurs-generaal van New Mexico, Rhode Island, Kentucky en New Hampshire klagen onder meer OpenAI, Anthropic, Google, Meta en SpaceX aan. Ze willen de ontwikkeling van steeds krachtigere AI-modellen stoppen omdat die een gevaar voor de openbare veiligheid zouden vormen. De zaak speelt tegen de achtergrond van zorgen dat regelgeving de technologie niet bijhoudt.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-16T08:13:06-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico",
+        "bedrijven"
+      ],
+      "importance": 4,
+      "why_relevant": "Uitkomst kan bepalen welke AI-diensten beschikbaar blijven voor bibliotheken en hun publiek.",
+      "also_covered_by": []
+    },
+    {
+      "id": "a14611b56be83cae4cbdcba4194228da667e4ff1ecf1897bffe63f81b569a4a6",
+      "title": "Bots zijn voor het eerst in de meerderheid op het internet",
+      "summary": "Uit het jaaroverzicht van Cloudflare blijkt dat bots nu voor het eerst meer webverkeer genereren dan mensen. Ongeveer drie op de vijf verzoeken komt van bots, en het trainen van AI-modellen is daarbij groter geworden dan zoekmachines. Dat verandert wie en wat websites daadwerkelijk bezoekt.",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source_name": "MIT Technology Review — AI",
+      "source_type": "rss",
+      "published": "2026-12-16T14:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "ethiek-en-risico"
+      ],
+      "importance": 4,
+      "why_relevant": "Bibliotheeksites en catalogi krijgen veel AI-crawlers te verwerken; dit beïnvloedt statistieken en kosten.",
+      "also_covered_by": [
+        "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+        "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/"
+      ]
+    },
+    {
+      "id": "9e57d1cca21980852ff23ff9d5a1992243f556ac6fc981c9c035b2011a6aa3f0",
+      "title": "Nederlands kabinet onderzoekt risico's van AI-speelgoed",
+      "summary": "Het kabinet laat onderzoeken welke risico's AI-speelgoed voor kinderen meebrengt. Het onderzoek moet ook duidelijk maken op basis van welke wetten toezichthouders kunnen optreden.",
+      "url": "https://tweakers.net/nieuws/255710/nederlands-kabinet-gaat-risicos-van-ai-speelgoed-onderzoeken.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-16T14:35:19+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico"
+      ],
+      "importance": 4,
+      "why_relevant": "Ouders en kinderen komen met vragen over AI-speelgoed naar de bibliotheek; beleid zet de toon.",
+      "also_covered_by": []
+    },
+    {
       "id": "b1a04f6fd32e60fd33501479efdd9d2789a119acf9cf01ed823bbb440ec4cc21",
       "title": "Nieuw: inspiratiegids 'Maatschappelijke weerbaarheid'",
       "summary": "Bibliotheeknetwerk heeft een inspiratiegids gepubliceerd over de rol van bibliotheken voor, tijdens en na een maatschappelijke crisis. De gids bevat ook tips om de eigen organisatie voor te bereiden op een noodsituatie.",
@@ -82,6 +165,23 @@
       ],
       "importance": 3,
       "why_relevant": "Praktische gids voor de maatschappelijke rol van je bibliotheek bij crises.",
+      "also_covered_by": []
+    },
+    {
+      "id": "c5f3462100ef43805a8ba00dc999ec8608629ca62d9edc87ce8dca8a1c664758",
+      "title": "Hoe lezen jongeren? Magazine 'Lees iets!' geeft antwoord",
+      "summary": "Volgens Probiblio lezen jongeren wel degelijk, maar anders dan vaak gedacht. Het magazine 'Lees iets!' van de POI helpt bibliotheken te zien wat jongeren aanspreekt en hoe ze daarop kunnen inspelen.",
+      "url": "https://www.bibliotheeknetwerk.nl/nieuws/hoe-lezen-jongeren-ontdek-het-in-het-magazine-lees-iets",
+      "source_name": "Bibliotheeknetwerk (KB)",
+      "source_type": "rss",
+      "published": "2026-12-14T16:25:52+01:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 3,
+      "why_relevant": "Praktische inzichten voor jeugdaanbod en leesbevordering in de openbare bibliotheek.",
       "also_covered_by": []
     },
     {
@@ -275,6 +375,61 @@
       "also_covered_by": []
     },
     {
+      "id": "5be72a7b2b83a87b493297f438ed97d9355d1e0f2ee3a4a458cd396f324f25f0",
+      "title": "Gratis lidmaatschap: wat levert het op en wat kost het?",
+      "summary": "SPN en VOB hebben laten doorrekenen wat een gratis bibliotheeklidmaatschap voor 18 tot en met 27 jaar landelijk kost: structureel 7 tot 13,2 miljoen euro per jaar, ongeveer 20 miljoen bij actieve werving. Met een nieuw rekenmodel kunnen bibliotheken de kosten voor hun eigen werkgebied berekenen. Zo kunnen ze het gesprek met de gemeente onderbouwen.",
+      "url": "https://www.stichtingspn.nl/nieuws/gratis-lidmaatschap-wat-levert-het-op-en-wat-kost-het/",
+      "source_name": "SPN (Stichting Samenwerkende POI's Nederland)",
+      "source_type": "rss",
+      "published": "2026-12-16T08:00:15+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek",
+        "subsidie-of-financiering",
+        "digitale-inclusie"
+      ],
+      "importance": 3,
+      "why_relevant": "Biedt een rekenmodel om gratis lidmaatschap bij de gemeente te onderbouwen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "e197d199adbd03b0a9051d8f81fd9a9e9c3a68452d484f723ab93b416aed6f2f",
+      "title": "Wayback Labs lanceert doorzoekbaar archief van EPA-websites",
+      "summary": "Het Internet Archive heeft met Wayback Labs een zoekfunctie gebouwd voor ruim 2,5 miljoen webpagina's van de Amerikaanse milieudienst EPA. Voor het grootste deel is ook de volledige tekst doorzoekbaar. Dit gebeurt omdat het officiële EPA-archief op 31 december 2026 offline gaat.",
+      "url": "https://www.infodocket.com/2026/12/16/wayback-labs-launches-epa-archives-search/",
+      "source_name": "Infodocket",
+      "source_type": "rss",
+      "published": "2026-12-16T11:04:36+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bibliotheek"
+      ],
+      "importance": 3,
+      "why_relevant": "Voorbeeld van webarchivering met AI-samenvattingen en OCR, ook relevant voor erfgoed- en bibliotheekwerk.",
+      "also_covered_by": []
+    },
+    {
+      "id": "96476df30ebad320c905681204e12c3dd05bd2e03c3c721a845a479266195e9d",
+      "title": "Man voert juridisch conflict met Airbnb met ChatGPT, maar dat kan hem opbreken",
+      "summary": "Een Amerikaanse ondernemer vertegenwoordigt zichzelf in een merkenzaak tegen Airbnb en gebruikt ChatGPT voor al zijn juridische stukken. Een rechter onderzoekt of het delen van vertrouwelijke documenten met een AI-systeem rechterlijke bevelen schendt.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-16T12:15:53+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 3,
+      "why_relevant": "Bezoekers gebruiken AI voor juridische hulp; privacy van gedeelde documenten is een bruikbaar aandachtspunt.",
+      "also_covered_by": []
+    },
+    {
       "id": "1e8315f87ebad291c6264fd015e0004a0a92eaa0295ec3b476650b720b7c6ace",
       "title": "Diffusers.js: afbeeldingen, video en muziek genereren lokaal in de browser",
       "summary": "Hugging Face introduceert Diffusers.js, waarmee generatieve modellen voor beeld, video en muziek lokaal in de browser draaien. Gebruikers hoeven daardoor geen gegevens naar een externe server te sturen.",
@@ -308,6 +463,23 @@
       ],
       "importance": 2,
       "why_relevant": "Praktische update voor bibliotheken die met deze managementrapportage werken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "aec1a8e10e37215f2840e9ee2a099abdaf223db8233ece96942c703003dd5b80",
+      "title": "Samen zijn we Bnetwerk",
+      "summary": "Bibliotheeknetwerk geeft een update over het Bnetwerk en vraagt deelnemers actiever mee te doen. Er staat beschreven hoe het netwerk samen met de deelnemers verbeterd wordt.",
+      "url": "https://www.bibliotheeknetwerk.nl/nieuws/samen-zijn-we-bnetwerk",
+      "source_name": "Bibliotheeknetwerk (KB)",
+      "source_type": "rss",
+      "published": "2026-12-15T11:48:10+01:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 2,
+      "why_relevant": "Gaat over samenwerking binnen het Nederlandse bibliotheekveld waar je zelf onderdeel van bent.",
       "also_covered_by": []
     },
     {
@@ -565,6 +737,149 @@
       "also_covered_by": []
     },
     {
+      "id": "57f14d5726303361e5619f450e61a02a2da829ad88f30f83338d6c67b8e0fe8c",
+      "title": "Big Brother Awards 2026: genomineerden bekend en stemmen geopend",
+      "summary": "Bits of Freedom reikt op 15 februari 2027 in Amsterdam de Big Brother Awards uit aan de grootste schenders van digitale rechten. Genomineerd zijn onder meer Meta, de ministers van Binnenlandse Zaken, Defensie en Justitie, en Randstad en YoungCapital vanwege gezichtsscans.",
+      "url": "https://www.bitsoffreedom.nl/2026/12/16/we-zijn-live-big-brother-awards-2026/",
+      "source_name": "Bits of Freedom",
+      "source_type": "rss",
+      "published": "2026-12-16T07:00:39+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "ethiek-en-risico",
+        "evenement"
+      ],
+      "importance": 2,
+      "why_relevant": "Goed aanknopingspunt voor gesprekken over privacy en digitale rechten met bezoekers.",
+      "also_covered_by": []
+    },
+    {
+      "id": "59143b3a6617a21674633d0532a07bde49cd8e5e369c39e2bb35c7ebfbfaf118",
+      "title": "ChatGPT Skydive: spraakbesturing als blik op de computer van de toekomst",
+      "summary": "OpenAI test Skydive, een spraakbesturingsmodus in de ChatGPT-desktopapp voor macOS, alleen voor Pro-abonnees van 100 dollar per maand. De functie luistert mee en leest het scherm, wat volgens de recensent verrassend goed werkt. Dat vraagt wel veel toegang tot microfoon en schermcontent.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-16T08:00:00-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Toont waar AI-assistenten heen gaan en welke privacyvragen bezoekers daarbij kunnen stellen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "c199466ddb00dacba99f337832759d5af54f0bb03abc455bb9d5c3b9a48a8286",
+      "title": "Meta beperkt tieners tot twee uur scrollen per dag en schermt gebruik 's nachts en tijdens school af",
+      "summary": "Na een schikking met Amerikaanse openbaar aanklagers voert Meta de eerste beperkingen in voor tieners op Instagram en Facebook. Zij krijgen elke 15 minuten een pauzemelding en ouders en tieners kunnen een chronologische feed instellen. Grotere wijzigingen volgen volgend jaar.",
+      "url": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-16T08:30:00-05:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "digitale-geletterdheid",
+        "beleid-en-regelgeving",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Nuttig aanknopingspunt voor mediawijsheidsactiviteiten voor jongeren en ouders in de bibliotheek.",
+      "also_covered_by": []
+    },
+    {
+      "id": "484ee1aeea63f39a0a39430376a993378d671d145e62978e1a83aa4860baf6de",
+      "title": "IFLA-verkiezingen 2027: recordaantal aanmeldingen, nominaties starten in januari",
+      "summary": "Voor de IFLA-verkiezingen 2027 meldden zich meer dan 1.400 mensen uit 132 landen aan, een record. Op 6 januari 2027 start de nominatiefase, die tot 17 februari loopt. Leden en aangesloten organisaties bepalen dan welke kandidaten zich verkiesbaar kunnen stellen.",
+      "url": "https://www.ifla.org/news/expressions-of-interest-phase-closes-nominations-open-in-january-2027/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-16T09:10:29+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 2,
+      "why_relevant": "Laat zien hoe de wereldwijde bibliotheeksector zich organiseert en wie straks de koers bepaalt.",
+      "also_covered_by": []
+    },
+    {
+      "id": "969d532d58e8a241288ddae4aae73a1ad805ac882edc28ae91e83c8128c3cef5",
+      "title": "Kort: Jaarbeurs haalt robotica-top naar Utrecht, TU/e besteedt gpu-rekenkracht uit (en meer)",
+      "summary": "In 2030 organiseert de Jaarbeurs in Utrecht de internationale robotica- en AI-conferentie Iros, het grootste wetenschappelijke congres uit haar geschiedenis. De TU/e kiest ServerDirect als leverancier van servers en gpu-rekenknopen. Verder bevat het overzicht bedrijfsnieuws over onder meer een soevereine cloud en een overname.",
+      "url": "https://www.computable.nl/2026/12/16/kort-jaarbeurs-haalt-robotica-top-naar-utrecht-tu-e-besteedt-gpu-rekenkracht-uit-en-meer/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-16T12:00:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "evenement",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Randnieuws over Nederlandse AI-infrastructuur en een groot congres, ver weg van de bibliotheekpraktijk.",
+      "also_covered_by": []
+    },
+    {
+      "id": "46485009f96c695460b24110658b1f051d649b19c0dedddd112b26321d9560eb",
+      "title": "ECP: nieuwe directeur en terugblik op Nederland Digitaal Festival",
+      "summary": "Marjolijn Bonthuis wordt per 1 januari 2027 directeur-bestuurder van ECP, als opvolger van de huidige directie. Daarnaast blikt ECP terug op de eerste editie van het Nederland Digitaal Festival in Den Haag, met aandacht voor onder meer AI en digitale autonomie.",
+      "url": "https://ecp.nl/december/",
+      "source_name": "ECP | Platform voor de InformatieSamenleving",
+      "source_type": "rss",
+      "published": "2026-12-16T12:48:27+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "evenement"
+      ],
+      "importance": 2,
+      "why_relevant": "ECP is een betrokken partij bij digitale samenleving en digitale vaardigheden in Nederland.",
+      "also_covered_by": []
+    },
+    {
+      "id": "2879cf6a3d3a5d6f6b92d74b15732862dd416a2485c0416eebdb735b8fcac9da",
+      "title": "China: Trump en Xi willen samenwerken op het gebied van chips",
+      "summary": "Volgens Chinese staatsmedia hebben Trump en Xi tijdens de G20 in Miami afgesproken te willen samenwerken op chipgebied. Trump zou hebben aangeboden meer chips naar China te exporteren, ondanks strengere Amerikaanse exportcontroles.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-16T15:14:56+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Chipbeleid bepaalt mede de prijs en beschikbaarheid van AI-diensten waar bibliotheken gebruik van maken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "67536d0d8154f6ca9a6e8276d6ecfecfcd72373a8b64ca23f4fc10bdc7b2782a",
+      "title": "Gartner: Google, Microsoft en AWS voorop in enterprise-AI",
+      "summary": "Uit Gartners 'AI Frontier Vendor Landscape' blijkt dat Google, Microsoft en AWS de breedste AI-ecosystemen hebben, zonder overall winnaar. OpenAI en Anthropic zijn sterk in modellen en programmeertools, maar scoren zwakker op governance en integratie.",
+      "url": "https://www.computable.nl/2026/12/16/gartner-google-microsoft-en-aws-domineren-enterprise-ai/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-16T15:28:51+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "onderzoek"
+      ],
+      "importance": 2,
+      "why_relevant": "Helpt bij het inschatten van leveranciers als je AI-diensten voor je bibliotheek overweegt.",
+      "also_covered_by": []
+    },
+    {
       "id": "46472ac689c155d96089636ec9d231c6c4db8eef98ee5b0e58e836c1a2b51b32",
       "title": "Tabellen herstructureren in Datasette met 'extract columns'",
       "summary": "Datasette krijgt een functie om een ongenormaliseerde tabel op te splitsen door kolommen naar een aparte gekoppelde tabel te verplaatsen. Het is een gebruikersinterface bovenop sqlite-utils en nog niet in een alfarelease verschenen.",
@@ -671,6 +986,116 @@
       "importance": 1,
       "why_relevant": "Privacyinstellingen zijn bruikbaar voor tips aan bezoekers over online privacy.",
       "also_covered_by": []
+    },
+    {
+      "id": "a7a8d60a7c5cf62b75e14a5bc44df83c024ec4994c7d35a8cc765130decefa5d",
+      "title": "Datasette Agent-plugin laat agents code uitvoeren in sandbox",
+      "summary": "Er is een nieuwe plugin voor Datasette Agent waarmee agentsessies code kunnen draaien in een afgeschermde omgeving op basis van Fly Sprites 2.0. Het is een eerste alfaversie.",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-15T22:58:14+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 1,
+      "why_relevant": "Randnieuws voor technische teams die met AI-agents op eigen data experimenteren.",
+      "also_covered_by": [
+        "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"
+      ]
+    },
+    {
+      "id": "603302508d064f5ec378347788736c66c3953b33274af67791e841c4a37b7653",
+      "title": "Datasette 1.0a49: kolommen extraheren en nieuwe API-verkenner",
+      "summary": "De nieuwe alfa-release van Datasette laat gebruikers kolommen uit een tabel naar een aparte tabel verplaatsen met een verwijzing via een foreign key. Er is ook een API-verkenner en een overzichtelijker systeem om rechtencontroles te debuggen.",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-16T05:30:37+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 1,
+      "why_relevant": "Handig open-sourcegereedschap voor wie bibliotheekdata wil verkennen en publiceren.",
+      "also_covered_by": []
+    },
+    {
+      "id": "88139806e652e382dd7b7fa3743bf5f3b598b95c333c0be34bdc637e95803632",
+      "title": "Computable 100: Nederlandse technologiebedrijven winnen terrein",
+      "summary": "In het jaarlijkse imago-onderzoek van Computable blijft ASML nummer één, terwijl Afas Software Microsoft en Apple voorbijstreeft. Adyen en KPN komen de top tien binnen en bij niet-ict-organisaties pakt ABN Amro de koppositie van Defensie. De ranglijst laat zien hoe ict-professionals technologiebedrijven waarderen.",
+      "url": "https://www.computable.nl/2026/12/16/computable-100-nederlandse-technologiebedrijven-winnen-terrein/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-16T06:00:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "bedrijven"
+      ],
+      "importance": 1,
+      "why_relevant": "Imago-ranglijst van ict-bedrijven, nauwelijks raakvlak met AI in de bibliotheek.",
+      "also_covered_by": []
+    },
+    {
+      "id": "4298eff3354dfa8f565f00557f496297050981a4b7b1a56f76ebeb1efe0515d7",
+      "title": "Siri AI maakt de HomePod Mini 2 slimmer, maar trager",
+      "summary": "Met iOS 27.3 krijgt de HomePod Mini 2 de nieuwe Siri AI, die dankzij brede wereldkennis vragen beter beantwoordt dan het oude Siri. De recensent merkt wel dat het antwoord langer op zich laat wachten. De update komt drie maanden na de iPhone-versie.",
+      "url": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-16T08:00:00-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 1,
+      "why_relevant": "Laat zien hoe generatieve AI in consumentenapparaten terechtkomt die bezoekers thuis gebruiken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "73f417d77cf937acbaaeec1222f652eeb96f804bcf4a1e504f5fdc176a6951bd",
+      "title": "LLM-BRIDGE opent gratis programma voor Europese AI-startups",
+      "summary": "Europese AI-startups in de pre-seed- of seedfase kunnen zich tot 15 februari 2027 aanmelden voor een gratis programma van twaalf weken. Het bestaat uit workshops en begeleiding over onder meer investeringen, verkoop en verantwoorde AI.",
+      "url": "https://aic4nl.nl/nieuws/llm-bridge-opent-entrepreneurial-education-programme/",
+      "source_name": "Nederlandse AI Coalitie",
+      "source_type": "rss",
+      "published": "2026-12-16T09:29:45+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "cursus-of-workshop",
+        "bedrijven"
+      ],
+      "importance": 1,
+      "why_relevant": "Weinig relevant voor bibliotheken, tenzij je lokale AI-startups wilt ondersteunen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "02fd8a5286b37d880a5b1e749b1d651f6f3b8c29808e89569b72a4659214f53c",
+      "title": "Politie vindt voor 200 miljoen dollar aan gestolen Nvidia-chips",
+      "summary": "Na de achtervolging van een gestolen vrachtwagen in Zuid-Californië vond de politie twee trailers met AI-chips van Nvidia ter waarde van meer dan 200 miljoen dollar. Het toont hoe waardevol AI-hardware is geworden.",
+      "url": "https://tweakers.net/nieuws/255700/achtervolging-leidt-politie-naar-200-miljoen-dollar-aan-gestolen-nvidia-chips.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-16T13:46:48+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven"
+      ],
+      "importance": 1,
+      "why_relevant": "Randnieuws over de waarde van AI-hardware, weinig impact op bibliotheekwerk.",
+      "also_covered_by": [
+        "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california"
+      ]
     }
   ]
 }
