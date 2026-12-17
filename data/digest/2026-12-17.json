@@ -1,0 +1,599 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T11:24:00+00:00",
+  "stats": {
+    "batches": 2,
+    "onleesbaar": 0,
+    "objecten": 52,
+    "schema_fout": 0,
+    "onbekend_id": 0,
+    "gedropt": 21,
+    "geldig": 31,
+    "ai": 24,
+    "bieb": 7
+  },
+  "sources": [
+    "Ars Technica AI",
+    "Autoriteit Persoonsgegevens",
+    "Bibliotheekblad",
+    "Bibliotheeknetwerk (KB)",
+    "Computable",
+    "Google DeepMind",
+    "Hacker News",
+    "IFLA",
+    "MIT Technology Review — AI",
+    "Simon Willison",
+    "The Verge AI",
+    "Tweakers",
+    "VentureBeat AI"
+  ],
+  "items": [
+    {
+      "id": "4dc029e28a9fcd700d77920d3b6def69ff7f96fd5fea144369227893e440a1d7",
+      "title": "Extra subsidie voor hulp bij belastingen en toeslagen",
+      "summary": "De KB start samen met de Belastingdienst en Dienst Toeslagen een extra subsidieregeling. Bibliotheken met een plan om inwoners te helpen bij belasting- en toeslagzaken kunnen van 1 januari tot en met 28 februari 2027 maximaal 10.000 euro aanvragen.",
+      "url": "https://www.bibliotheeknetwerk.nl/nieuws/extra-subsidie-voor-hulp-met-belastingen-en-toeslagen",
+      "source_name": "Bibliotheeknetwerk (KB)",
+      "source_type": "rss",
+      "published": "2026-12-14T16:35:14+01:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "subsidie-of-financiering",
+        "digitale-inclusie"
+      ],
+      "importance": 4,
+      "why_relevant": "Concrete financiering met korte aanvraagperiode voor bibliotheken die inwoners digitaal helpen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "85e64f749e5622a8bf94596d8b240d02cc41c63a4b326f363a7719c35452247a",
+      "title": "Google draait verplichte AI-samenvattingen in zoekopdrachten voor scholen terug",
+      "summary": "Na een schikking met de Amerikaanse toezichthouder FTC laat Google schoolbeheerders straks een zoekversie kiezen zonder AI Overviews, AI Mode en Lens. Ook ouders krijgen zulke opties voor de accounts van hun kinderen. Het laat zien dat toezichthouders druk zetten op AI in onderwijsproducten.",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-16T13:20:59-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "onderwijs",
+        "bedrijven"
+      ],
+      "importance": 4,
+      "why_relevant": "Raakt aan AI-keuzes voor jongeren en de voorlichting die bibliotheken daarover geven.",
+      "also_covered_by": []
+    },
+    {
+      "id": "b4084054f71590c7a299c4b0792f6b3ec6e8a6ad71976fa42772f847dd927bbe",
+      "title": "AP: veel meer datalekken door cyberaanvallen",
+      "summary": "De Autoriteit Persoonsgegevens ziet het aantal datalekken door cyberaanvallen razendsnel stijgen. Vorig jaar waren het er bijna 2.500, nu telt de AP er in één week al meer dan 500. Uit de meldingen blijken aanwijzingen dat de aanvallers AI gebruiken, waardoor ze sneller en op grotere schaal opereren.",
+      "url": "https://www.autoriteitpersoonsgegevens.nl/actueel/ap-veel-meer-datalekken-door-cyberaanvallen",
+      "source_name": "Autoriteit Persoonsgegevens",
+      "source_type": "rss",
+      "published": "2026-12-17T08:30:00+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "ethiek-en-risico",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 4,
+      "why_relevant": "Bibliotheken verwerken persoonsgegevens van leden en lopen dezelfde risico's op datalekken.",
+      "also_covered_by": [
+        "https://www.computable.nl/2026/12/17/kort-fiscus-blijft-maar-kiezen-voor-amerikaanse-cloud-en-ap-ziet-forse-groei-datalekken/"
+      ]
+    },
+    {
+      "id": "70b267dbba8ca7eeb8134bbb4356e54e0f9d184cdc8aa29b519d261eb1786cb6",
+      "title": "Google betaalt 1 miljard dollar en laat scholen AI-functies uitzetten",
+      "summary": "Google dwingt scholen toch niet om AI-tools af te nemen. Het bedrijf biedt een versie van Google Zoeken zonder AI-overzichten, AI-modus en Google Lens. Ook betaalt Google 1 miljard dollar aan de Amerikaanse toezichthouder FTC, die het bedrijf verweet Gemini zonder goede waarborgen aan kinderen onder de 13 aan te bieden.",
+      "url": "https://tweakers.net/nieuws/255742/google-betaalt-1-miljard-dollar-boete-en-laat-scholen-ai-diensten-uitzetten.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-17T09:22:25+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "onderwijs",
+        "ethiek-en-risico"
+      ],
+      "importance": 4,
+      "why_relevant": "Raakt AI en kinderen en geeft precedent voor keuzevrijheid bij AI in onderwijs.",
+      "also_covered_by": [
+        "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+        "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+      ]
+    },
+    {
+      "id": "4becd7734bb75d75d882d5df562c2d2d3272de18ec3c1c79014209c88152bfa5",
+      "title": "OpenAI wil AI-agents eenvoudiger maken",
+      "summary": "Thibault Sottiaux van OpenAI stelt dat 2027 het jaar wordt waarin agentische AI zo simpel mogelijk te gebruiken moet worden. OpenAI en andere labs hopen zo hun klantenkring te vergroten, ondanks maatschappelijke zorgen over AI.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-16T11:33:19-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "tools"
+      ],
+      "importance": 3,
+      "why_relevant": "Eenvoudiger agents bereiken sneller gewone gebruikers en dus ook uw bezoekers.",
+      "also_covered_by": []
+    },
+    {
+      "id": "9da62632ce94a2c23778257fc230c3bd5711055b72e06eb36d9fc963f7667d2c",
+      "title": "Google presenteert Gemini Titanium, AI-model voor cyberbeveiliging",
+      "summary": "Google introduceert Gemini Titanium, een AI-model voor cyberbeveiliging. Volgens de kop vond het binnen 48 uur meer dan honderd kritieke kwetsbaarheden. Het artikel zelf is in de aangeleverde tekst niet uitgewerkt.",
+      "url": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
+      "source_name": "VentureBeat AI",
+      "source_type": "rss",
+      "published": "2026-12-16T16:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Laat zien hoe AI ook voor digitale veiligheid wordt ingezet.",
+      "also_covered_by": []
+    },
+    {
+      "id": "4cebee8e00bfdb0d777c3d233e5e45cf1edb306e3a08ed9decd6c5e5e63e66c5",
+      "title": "Gemini Titanium moet cyberverdediging naar een hoger niveau tillen",
+      "summary": "Google DeepMind kondigt Gemini Titanium aan, gericht op geavanceerde cyberverdediging. De brontekst bevat geen details over werking of beschikbaarheid. Het past in een week waarin AI-gedreven cyberaanvallen veel aandacht krijgen.",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source_name": "Google DeepMind",
+      "source_type": "rss",
+      "published": "2026-12-16T16:00:35+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "AI voor cyberverdediging raakt de digitale veiligheid van bibliotheken en hun gegevens.",
+      "also_covered_by": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      ]
+    },
+    {
+      "id": "edf02c61e79383a2cf110fee9d82d1682ba0ad4f1bdf88d3c4f9144bd2bfd8b2",
+      "title": "Rusland wierf buitenlanders voor de oorlog met behulp van AI-tools uit Silicon Valley",
+      "summary": "Anthropic, OpenAI en Meta meldden dat een Russische frontorganisatie hun tools gebruikte om kwetsbare werkzoekenden in landen als Zimbabwe, Congo en Ecuador te werven voor het leger. Er werden AI-beelden, gegenereerde software en sociale media ingezet. De bedrijven zeggen het gebruik te hebben verstoord.",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-16T18:47:34+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Toont misbruik van AI voor misleiding, relevant voor mediawijsheid.",
+      "also_covered_by": []
+    },
+    {
+      "id": "c4d17b29e480cf5714f0ed6a442f17ef90451d00483a6d613a3313cca6546d29",
+      "title": "Langzaam vooruit, maar hoopvol: WIPO SCCR 49",
+      "summary": "Bij de WIPO-commissie voor auteursrecht werd na ruim tien jaar weer inhoudelijk gesproken over een tekst over uitzonderingen voor bibliotheken. Die gaat over behoud, onderwijs en toegang voor mensen met een beperking. IFLA pleitte ervoor dat uitzonderingen voor behoud altijd samengaan met uitzonderingen voor toegang.",
+      "url": "https://www.ifla.org/news/inching-forward-but-with-promise-wipo-sccr-49/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-16T23:53:23+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "bibliotheek"
+      ],
+      "importance": 3,
+      "why_relevant": "Auteursrechtuitzonderingen bepalen wat bibliotheken met collecties en digitale diensten mogen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "3b12ccbeba6c3f8a0e1c02688375f2dcbe7325847c3f7420f30e9b3b80717adf",
+      "title": "Meta's Muse Video 2 scoort hoger dan Google als AI-videomodel",
+      "summary": "Meta introduceert Muse Video 2 en Muse Image 2, waarmee je van een foto, schets of ruwe animatie tot 30 seconden video maakt, inclusief dialoog, muziek en geluidseffecten. Volgens het bericht scoort het model het hoogst van alle videomodellen, tegen ongeveer 2,40 dollar per clip.",
+      "url": "https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40",
+      "source_name": "VentureBeat AI",
+      "source_type": "rss",
+      "published": "2026-12-17T02:57:26+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Realistische AI-video vergroot de noodzaak van mediawijsheid bij bezoekers.",
+      "also_covered_by": []
+    },
+    {
+      "id": "0abb063feef28a7b50c2ccdec82c8767f25f58bdd21dca9bc33a05313ab084bb",
+      "title": "Tien grafieken laten zien wat er in 2026 veranderde in AI",
+      "summary": "MIT Technology Review blikt terug op AI in 2026 aan de hand van tien grafieken. Het schaalvergrotingsmodel komt onder druk door schaarse data en dure chips, terwijl macht zich concentreert bij enkele landen en bedrijven en China dichter bij de VS komt. Tegelijk groeit de maatschappelijke tegenstem, terwijl het publiek weinig invloed heeft op het bestuur van AI.",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source_name": "MIT Technology Review — AI",
+      "source_type": "rss",
+      "published": "2026-12-17T09:40:09+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "bedrijven",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Handig jaaroverzicht om de ontwikkelingen van het afgelopen AI-jaar te duiden.",
+      "also_covered_by": []
+    },
+    {
+      "id": "546906645ea0c320d0099688505fe63957402430ca1b6f797d6e0edb716841bf",
+      "title": "Rijksoverheid niet klaar voor grote cyberaanval",
+      "summary": "Tijdens een Kamerdebat uitten meerdere partijen zorgen dat de overheid onvoldoende is voorbereid op AI-gestuurde cyberaanvallen. Staatssecretaris Aerdts kon niet zeggen hoe de ministeries ervoor staan en verwees naar de afwezige minister Van Weel. De Kamer mist regie en een concreet plan.",
+      "url": "https://www.computable.nl/2026/12/17/rijksoverheid-niet-klaar-voor-grote-cyberaanval/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-17T10:14:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Toont de Nederlandse beleidsdiscussie over AI-dreigingen die ook publieke instellingen raken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "0ef2a0b0c18af7dd641c98366171f30aebf532831634cfc264fd71f9a5716a48",
+      "title": "Praten met Muse op de AI-brillen van Meta",
+      "summary": "Meta rolt in de VS als bètafunctie de AI-assistent Muse uit op zijn slimme brillen. Gebruikers kunnen die wakker maken met een naam en bijvoorbeeld herinneringen, agenda-items of reisstappen laten regelen. Gesprekken lopen door tussen bril en telefoon.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-16T13:30:00-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Draagbare AI-assistenten kunnen straks ook bij bibliotheekbezoekers in beeld komen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "84570ccacb8db9008a32a7fc2b37644519fe32f1560364ab73a6274f0e873cbf",
+      "title": "Alexa komt naar de Amazon Photos-app",
+      "summary": "Amazon voegt Alexa toe aan de Photos-app, zodat gebruikers met gewone zinnen foto's kunnen zoeken en er albums van kunnen maken. De functie wordt de komende weken in de VS uitgerold voor Prime-leden en abonnees van Alexa Plus. Zo komt AI-zoeken in persoonlijke fotobibliotheken bij een breed publiek.",
+      "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-16T15:06:29-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Voorbeeld van natuurlijke taal als zoekmethode in alledaagse apps die bezoekers gebruiken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "5eb938b457ccb21caca9c14223d3f2308538e9cb1bd8ed1fafb9eaca0843a4b0",
+      "title": "Zo zet Rochdale ai in voor slimmer onderhoud van vastgoed",
+      "summary": "Woningcorporatie Rochdale ontwikkelde met Wortell het Vastgoed Kompas, een AI-oplossing die data uit veel systemen en documenten samenbrengt. Daarmee kan de corporatie onderhouds- en verduurzamingsscenario's doorrekenen tot ver na 2050. Het project moet vooral betere investeringsbeslissingen opleveren.",
+      "url": "https://www.computable.nl/2026/12/16/zo-zet-rochdale-ai-in-voor-slimmer-onderhoud-van-vastgoed/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-16T16:00:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Praktijkvoorbeeld van AI die verspreide documenten en data doorzoekbaar maakt voor besluiten.",
+      "also_covered_by": []
+    },
+    {
+      "id": "2d4264c2aceb6155bb2c590e059c1a8114d8b0331b3b0d75ac5b2ab9d63ab284",
+      "title": "Allstate wordt bijna voortdurend aangevallen met AI-tools",
+      "summary": "Verzekeraar Allstate meldt via een servicebericht dat het bedrijf bijna continu doelwit is van aanvallen met AI-tools. De beschikbare tekst bevat geen verdere details. Het sluit aan bij de bredere stijging van AI-gedreven cyberaanvallen.",
+      "url": "https://www.allstate.com/serviceupdate",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-16T16:22:03Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Illustreert de dreiging van AI-aanvallen op organisaties die persoonsgegevens beheren.",
+      "also_covered_by": []
+    },
+    {
+      "id": "649847bd81a948e3ef6829031878b2350884ac50daf5d668f60469191546137c",
+      "title": "AI ondermijnt tientallen jaren onderzoek naar effectief probleemoplossen",
+      "summary": "Een artikel op fast.ai betoogt dat AI de bevindingen over effectief probleemoplossen onder druk zet. De beschikbare tekst bevat alleen de titel, dus de precieze argumentatie is onbekend. Het onderwerp raakt hoe mensen leren denken met AI-hulp.",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-16T16:23:17Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "onderwijs"
+      ],
+      "importance": 2,
+      "why_relevant": "Raakt aan hoe je burgers leert om kritisch met AI te werken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "0f1f3859357e804464349a9cc0e6c90f036184d7464b1dcb36cd60dfe6238ffb",
+      "title": "Nieuwe DeepSeek Flash verslaat Sonnet 5.5 en GPT-6 Astra op codeerbenchmark",
+      "summary": "Volgens de eigen codeerbenchmark van Requesty scoort de nieuwe DeepSeek V4.1 Flash hoger dan Sonnet 5.5 en GPT-6 Astra. Het gaat om een claim van één aanbieder, zonder onafhankelijke bevestiging in de beschikbare tekst.",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-16T16:53:55Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "open-source"
+      ],
+      "importance": 2,
+      "why_relevant": "Goedkopere modellen die concurreren met de top maken AI toegankelijker.",
+      "also_covered_by": []
+    },
+    {
+      "id": "79b52d3b7ac8fd7411537d29b00531a5743d7b905210bd7b4f2c55848aa729e3",
+      "title": "Meta brengt AI-agent Muse uit als Windows-app",
+      "summary": "Meta heeft een Windows-app voor zijn AI-agent Muse uitgebracht, beschikbaar in de Store voor x86- en Arm-systemen. Muse was al beschikbaar op vrijwel alle andere platforms en in WhatsApp.",
+      "url": "https://tweakers.net/nieuws/255706/meta-brengt-ai-agent-muse-uit-als-windows-app.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-16T17:23:17+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Een extra AI-assistent op pc's die bezoekers ook thuis of in de bieb gebruiken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "426d0015ac9915237d670771b8358e1381d0be7482963a410ca2abd077a2e9fd",
+      "title": "Google DeepMind introduceert Gemini Live 1 en Gemini Live Duplex 1 voor natuurlijkere gesprekken",
+      "summary": "Google DeepMind presenteert twee nieuwe modellen voor gesproken gesprekken met Gemini: Gemini Live 1 en Gemini Live Duplex 1. De beschikbare tekst bevat geen details, maar de titel wijst op natuurlijkere gespreksvoering met AI. Google publiceerde ook een eigen blog over Duplex 1.",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source_name": "Google DeepMind",
+      "source_type": "rss",
+      "published": "2026-12-16T20:03:38+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Spraakassistenten kunnen later invloed hebben op hoe bezoekers informatie zoeken.",
+      "also_covered_by": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+      ]
+    },
+    {
+      "id": "2934b9bf608131d3178ca5ff71444cfba15fa17fc681bec62f40fe2eeacbdada",
+      "title": "Canada keurt privacy-ingrijpende wet C-22 goed, bedrijven vertrekken",
+      "summary": "Volgens een forumpost op Hacker News, die zich baseert op de Canadese burgerrechtenorganisatie CCLA, kan de Canadese overheid met wet C-22 digitale diensten verplichten surveillancemogelijkheden in te bouwen, zonder rechterlijke toestemming. VPN-aanbieder Windscribe zegt zich uit Canada terug te trekken. Het bericht is niet onafhankelijk geverifieerd.",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-16T23:44:46Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Privacy en surveillance zijn kernthema's voor bibliotheken en digitale geletterdheid.",
+      "also_covered_by": []
+    },
+    {
+      "id": "a27507b04db39e804be976f3f2d7d83d7c7601152bae2650107afd73a575186d",
+      "title": "OpenAI: GPT-6 Cyber buitte NGINX-lek uit onder zware belasting waar een script faalde",
+      "summary": "Beveiligingsbedrijf StepSecurity ontdekte in november dat al achtergrondverkeer van vier clients een gepubliceerde exploit voor een ernstige NGINX-kwetsbaarheid liet falen. OpenAI zegt dat GPT-6 Cyber het lek onder die omstandigheden toch wist te misbruiken. Dat laat zien dat AI-modellen soms succesvol zijn waar vaste scripts stuklopen.",
+      "url": "https://venturebeat.com/security/openai-says-gpt-6-cyber-exploited-an-nginx-flaw-under-heavy-traffic-that-stopped-its-scripted-exploit",
+      "source_name": "VentureBeat AI",
+      "source_type": "rss",
+      "published": "2026-12-17T00:35:34+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Laat zien hoe capabel AI wordt in cyberaanvallen en -verdediging.",
+      "also_covered_by": []
+    },
+    {
+      "id": "718c3fe9e7936ab2220dc7580e9b1be5a7582b769f3f955c6d5e563fa3f99581",
+      "title": "IFLA Futures Club 7: toekomstgeletterdheid in je gereedschapskist",
+      "summary": "In de zevende Futures Club bespraken twee makers van het Britse rapport en de toolkit Come Rain or Shine hun aanpak. Het project wilde geen kant-en-klare antwoorden geven, maar bibliotheken leren zelf de onzekere toekomst te verkennen. Zo moeten bibliotheekleiders wendbaarder worden in hun besluitvorming.",
+      "url": "https://www.ifla.org/news/ifla-futures-club-7-making-futures-literacy-part-of-our-individual-and-collective-toolkits/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-17T01:30:19+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "evenement"
+      ],
+      "importance": 2,
+      "why_relevant": "Bruikbare toolkit om scenario's rond AI en bibliotheekbeleid te verkennen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "5c02b2c0538f84630008ed4aa6130e75ae9d4002c85bfe2b35bd5b95bfc1a6e4",
+      "title": "Probiblio brengt eenmalig magazine Lees iets! uit over lezende jongeren",
+      "summary": "Probiblio heeft een gratis, eenmalig magazine uitgebracht dat bibliotheekmedewerkers handvatten geeft om jongeren te bereiken die graag lezen. Het is bedoeld als tegenwicht tegen de negatieve berichtgeving over leesvaardigheid en put uit gesprekken met onderzoekers, makers, een boekverkoper en jongeren. Het magazine is gedrukt en digitaal beschikbaar.",
+      "url": "https://bibliotheekblad.nl/probiblio-lanceert-eenmalig-magazine-lees-iets-over-lezende-jongeren/",
+      "source_name": "Bibliotheekblad",
+      "source_type": "rss",
+      "published": "2026-12-17T08:56:42+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 2,
+      "why_relevant": "Praktische inspiratie voor jongerenwerk in de bibliotheek, los van AI.",
+      "also_covered_by": []
+    },
+    {
+      "id": "53981c6acd8b337edc583e92ff5b42a18e567e645a29d40c1d3842e995b8d240",
+      "title": "Community Librarians on tour bezoekt De Bibliotheek Gouda op 21 januari 2027",
+      "summary": "Op 21 januari 2027 komt de landelijke bijeenkomst Community Librarians on tour naar Gouda. Community librarian Anita Ootjers vertelt hoe de bibliotheek in bijna vijf jaar een grote lees- en schrijverscommunity opbouwde. Daarnaast bespreken deelnemers de samenwerking met sociale partners en het belang van creativiteit in het vak.",
+      "url": "https://bibliotheekblad.nl/community-librarians-on-tour-bezoekt-de-bibliotheek-gouda-21-januari-2027/",
+      "source_name": "Bibliotheekblad",
+      "source_type": "rss",
+      "published": "2026-12-17T10:53:35+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek",
+        "evenement"
+      ],
+      "importance": 2,
+      "why_relevant": "Praktijkvoorbeeld en netwerkmoment voor bibliotheekmedewerkers die aan community's werken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "bb31b466909a0c8873e072a3f6fd27b24216a84fe5074fba74fc5c80fc3a20e5",
+      "title": "Ask HN: waarom is er zoveel enthousiasme dat AI de mensheid overneemt?",
+      "summary": "Een Hacker News-gebruiker vraagt zich af waarom veel mensen online enthousiast lijken over AI die kunstenaars, animators en muzikanten vervangt. Hij ervaart zelf vooral verdriet, onder meer over training op ongevraagd gebruikt werk. Het is een opiniërende discussie zonder nieuwe feiten.",
+      "url": "https://news.ycombinator.com/item?id=50922488",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-16T17:10:35Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico"
+      ],
+      "importance": 1,
+      "why_relevant": "Geeft een beeld van de maatschappelijke weerstand tegen generatieve AI.",
+      "also_covered_by": []
+    },
+    {
+      "id": "c81a3d17ff63a6c8a387b6181ee3619ee0b442915fa23807f226bc9d4b5633ec",
+      "title": "Tachtigjarige bouwt met AI een 'wijsheidstafel' waar historische stemmen antwoorden",
+      "summary": "Een 80-jarige niet-programmeur bouwde met Claude op zijn iPad een gratis site waar je een vraag voorlegt aan maximaal tien van 79 stemmen, van de Boeddha tot Hannah Arendt. De antwoorden zijn door AI verbeeld en worden nadrukkelijk niet als echte citaten gepresenteerd. De site draait zonder accounts of opslag.",
+      "url": "https://wisdomtable.ai/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-16T23:02:25Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "ethiek-en-risico"
+      ],
+      "importance": 1,
+      "why_relevant": "Mooi voorbeeld van laagdrempelig bouwen met AI door een niet-technische senior.",
+      "also_covered_by": []
+    },
+    {
+      "id": "1986f8ffe7740a502eefad5d11f0fa1d4aad43c45ff8c7b82a499d50a95936fd",
+      "title": "Datasette Enrichments krijgt ondersteuning voor Datasette Agent",
+      "summary": "Met Datasette Enrichments pas je bewerkingen per rij toe op een tabel, zoals geocoderen of gegevens ophalen met reguliere expressies. De nieuwste release werkt samen met Datasette Agent, zodat een AI-agent zelf verrijkingen kan voorstellen en instellen. Het is een korte videodemo uit een adventsreeks.",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-16T23:54:15+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 1,
+      "why_relevant": "Interessant voor wie collectie- of open data met AI wil verrijken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "d956253beb069bd0946a06f0ca3428458b29298d3f71563c23c755babd6061b4",
+      "title": "Bericht van de IFLA-president, december 2026 (deel 1)",
+      "summary": "De IFLA-president blikt terug op bezoeken aan leden in Europa en op de bestuursvergadering van 2 tot en met 4 december in Den Haag. Op de agenda stonden onder meer financiën, risicobeheer, ledentrends en toekomstige wereldcongressen. Ook werd gesproken over hoe de organisatie vooruit plant.",
+      "url": "https://www.ifla.org/news/ifla-presidents-message-december-2026-part-1/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-17T01:45:12+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 1,
+      "why_relevant": "Geeft inzicht in de koers van de internationale bibliotheekkoepel.",
+      "also_covered_by": []
+    },
+    {
+      "id": "2fbba99ee94c9107f4837e8ef897b699ed470453f856687e44eda34ce17d8ab6",
+      "title": "Bouwen aan een bibliotheekveld met toekomstgeletterdheid",
+      "summary": "IFLA heeft samen met ICESCO een groep opkomende leiders getraind in 'futures literacy'. Zij kunnen daarmee in hun eigen regio workshops geven en input verzamelen voor het eeuwfeest van IFLA. Het doel is dat bibliothecarissen beter omgaan met aannames over de toekomst bij beslissingen van nu.",
+      "url": "https://www.ifla.org/news/building-a-futures-literate-library-field/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-17T03:33:09+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "cursus-of-workshop"
+      ],
+      "importance": 1,
+      "why_relevant": "Toekomstdenken helpt bibliotheken om onzekerheid rond AI beter te plannen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "3d390c18efc3bce349c0f73bede031dedb5b918cdb5d598b10cbbf98daefc24c",
+      "title": "Opus 5.5-beveiliging slaat aan bij vraag over Huawei-GPU en lokale modellen",
+      "summary": "Een gebruiker meldt dat een vraag over het draaien van lokale modellen op Huawei Atlas 300i-kaarten door de veiligheidsmaatregelen van Opus 5.5 werd gemarkeerd als 'Frontier AI'. De vraag werd doorgestuurd naar een ander model. Het is een losse ervaring, maar laat zien hoe voorzichtig providers filteren.",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-17T09:18:12Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "ethiek-en-risico"
+      ],
+      "importance": 1,
+      "why_relevant": "Illustreert dat veiligheidsfilters onverwacht legitieme vragen kunnen blokkeren.",
+      "also_covered_by": []
+    }
+  ]
+}
