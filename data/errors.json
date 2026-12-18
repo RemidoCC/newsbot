@@ -1,12 +1,5 @@
 [
   {
-    "ts": "2026-12-04T05:40:01+00:00",
-    "source": "Emerce",
-    "stage": "collect",
-    "error": "ValueError: HTTP 200 maar 0 items (content-type: text/html)",
-    "url": "https://www.emerce.nl/nieuws/rss"
-  },
-  {
     "ts": "2026-12-05T13:56:11+00:00",
     "source": "Emerce",
     "stage": "collect",
@@ -155,5 +148,55 @@
     "stage": "collect",
     "error": "ValueError: HTTP 200 maar 0 items (content-type: text/html)",
     "url": "https://www.emerce.nl/nieuws/rss"
+  },
+  {
+    "ts": "2026-12-18T10:53:22+00:00",
+    "source": "The Rundown AI",
+    "stage": "collect",
+    "error": "ValueError: HTTP 200 maar 0 items (content-type: application/atom+xml; charset=utf-8)",
+    "url": "https://kill-the-newsletter.com/feeds/7b87u0i8h3vypjvvprgc.xml"
+  },
+  {
+    "ts": "2026-12-18T10:53:24+00:00",
+    "source": "Emerce",
+    "stage": "collect",
+    "error": "ValueError: HTTP 200 maar 0 items (content-type: text/html)",
+    "url": "https://www.emerce.nl/nieuws/rss"
+  },
+  {
+    "ts": "2026-12-18T10:56:15+00:00",
+    "source": "enriched_02.json",
+    "stage": "validate_schema",
+    "error": "183fa43b1706: 'title_nl' is a required property"
+  },
+  {
+    "ts": "2026-12-18T10:56:15+00:00",
+    "source": "enriched_02.json",
+    "stage": "validate_schema",
+    "error": "7a6323ace349: 'title_nl' is a required property"
+  },
+  {
+    "ts": "2026-12-18T10:56:15+00:00",
+    "source": "enriched_02.json",
+    "stage": "validate_schema",
+    "error": "ad7231ac6389: 'title_nl' is a required property"
+  },
+  {
+    "ts": "2026-12-18T10:56:15+00:00",
+    "source": "enriched_02.json",
+    "stage": "validate_schema",
+    "error": "1c58c246e5b9: 'title_nl' is a required property"
+  },
+  {
+    "ts": "2026-12-18T10:56:15+00:00",
+    "source": "enriched_02.json",
+    "stage": "validate_schema",
+    "error": "eebe3edb36c7: 'title_nl' is a required property"
+  },
+  {
+    "ts": "2026-12-18T10:56:15+00:00",
+    "source": "enriched_02.json",
+    "stage": "validate_schema",
+    "error": "d2e706af5308: 'title_nl' is a required property"
   }
 ]
