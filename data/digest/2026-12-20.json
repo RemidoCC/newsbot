@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T10:33:29+00:00",
+  "stats": {
+    "batches": 1,
+    "onleesbaar": 0,
+    "objecten": 21,
+    "schema_fout": 0,
+    "onbekend_id": 0,
+    "gedropt": 9,
+    "geldig": 12,
+    "ai": 9,
+    "bieb": 3
+  },
+  "sources": [
+    "Hacker News",
+    "IFLA",
+    "SPN (Stichting Samenwerkende POI's Nederland)",
+    "Simon Willison",
+    "The Verge AI",
+    "Tweakers"
+  ],
+  "items": [
+    {
+      "id": "1cb62bd532b7b4eb7539696c3ec7872aa7753baac73f637c5bfd92571b54f16e",
+      "title": "Ontdek de landelijke visie 'Burgerschap in de bibliotheek'",
+      "summary": "De landelijke visie op burgerschap in de bibliotheek is gepubliceerd. Ze definieert burgerschap en onderscheidt een digitale, democratische en sociaal-maatschappelijke dimensie. De POI's gaan samen met bibliotheken aan de slag om de visie in de praktijk te brengen.",
+      "url": "https://www.stichtingspn.nl/nieuws/landelijke-visie-burgerschap-in-de-bibliotheek/",
+      "source_name": "SPN (Stichting Samenwerkende POI's Nederland)",
+      "source_type": "rss",
+      "published": "2026-12-14T13:00:52+00:00",
+      "channel": "bieb",
+      "region": "nl",
+      "topics": [
+        "bibliotheek",
+        "digitale-geletterdheid",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 4,
+      "why_relevant": "Landelijk kader voor de rol van de bibliotheek bij desinformatie en digitaal meedoen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "09348bfe4214d341d9ed812b0b1bf516073a33bca2c95eb8162055860a6056d8",
+      "title": "Jongeren vrezen dat AI hun banen inpikt, en steeds meer bewijs wijst die kant op",
+      "summary": "Volgens Reuters groeit het bewijs dat AI vooral de kansen van jonge werkzoekenden raakt. De angst van jongeren om hun baan aan AI te verliezen lijkt dus gegrond. Het artikel zelf was niet beschikbaar, dus deze samenvatting volgt de titel.",
+      "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-19T20:04:52Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "arbeidsmarkt",
+        "onderzoek"
+      ],
+      "importance": 3,
+      "why_relevant": "Raakt jongeren die de bibliotheek bezoeken voor loopbaan- en digitale vaardigheden.",
+      "also_covered_by": []
+    },
+    {
+      "id": "53dd2707958c4f81413f5ddb793be896fdfd47d50c56ebf7e9689cb0808a7e9c",
+      "title": "Notities van een AI-top: de kloof tussen code en tekst",
+      "summary": "Maciej Cegłowski beschrijft een verdeeldheid onder deelnemers aan een AI-top. Wie met AI-hulp code schrijft of data bewerkt, vindt AI een omwenteling. Mensen uit de geestes- en sociale wetenschappen zien vooral hype en auteursrechtschending. Die kloof maakt het gesprek over AI moeilijk.",
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-18T13:52:39Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Verklaart waarom collega's zo verschillend over AI denken, ook in de bibliotheek.",
+      "also_covered_by": [
+        "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+      ]
+    },
+    {
+      "id": "c630d6115d45ff471b54dc7401939d9eebc8fd2d58050f301626b94d87c20b0a",
+      "title": "Coachingsinitiatief van IFLA verspreidt zich via bibliotheekverenigingen: ervaringen uit Slovenië",
+      "summary": "Op het congres van de Sloveense bibliotheekvereniging in september 2026 zijn 'Train-the-Coaches'-workshops gestart. Daarmee wil de IFLA-sectie voor professionele ontwikkeling het coachingsinitiatief regionaal vergroten. Volgens de blog gaat het niet om méér coaches, maar om meer onderling gesprek en leren. Dat versterkt het netwerk.",
+      "url": "https://www.ifla.org/news/the-multiplying-effect-1-spreading-the-coaching-initiative-at-a-regional-level-through-library-associations-slovenia-blog-post-published/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-18T20:50:30+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "cursus-of-workshop",
+        "bibliotheek"
+      ],
+      "importance": 2,
+      "why_relevant": "Voorbeeld van collegiale professionalisering die ook bij AI-vaardigheden van bibliotheekteams past.",
+      "also_covered_by": []
+    },
+    {
+      "id": "9052a0a184a38245fbb76dcf7be0b9583403109975c5a823b3f2889e0a580afe",
+      "title": "Het jaar waarin AI beter werd en de weerstand groeide",
+      "summary": "The Verge blikt in een podcast terug op 2026. AI ging van chatbots naar agents, de modellen werden veel capabeler en het publiek werd bozer over datacenters, geld en tech-ceo's. Anthropic ging naar de beurs en een nieuw Democratisch Congres wil de sector ter verantwoording roepen.",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-19T10:00:00-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "beleid-en-regelgeving",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Goede jaaroverzichtsachtergrond over maatschappelijke weerstand tegen AI, nuttig voor publieksgesprekken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "1f76063e51b390bc4d948098ac6f4ee5a1a21f901715ca2730bc067ab27de974",
+      "title": "Minister VS wil dat chipmakers gesmokkelde AI-chips op afstand bricken",
+      "summary": "De Amerikaanse handelsminister Howard Lutnick zei tijdens een verhoor in de senaat dat er nieuwe regels komen tegen chipsmokkel. Chipmakers zouden gesmokkelde AI-chips op afstand onbruikbaar moeten maken, bijvoorbeeld als die in China belanden. Het is een nieuwe stap in het Amerikaanse exportbeleid voor AI-hardware.",
+      "url": "https://tweakers.net/nieuws/255834/minister-vs-wil-dat-chipmakers-gesmokkelde-ai-chips-op-afstand-bricken.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-19T12:49:31+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Geeft inzicht in geopolitieke druk op AI-hardware, achtergrond bij AI-ontwikkelingen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "54c0130a11713aee3750dc7b4bbe4a9e3575a84b20a1cb0eed14439ff45c5dc7",
+      "title": "Google brengt open-source tool uit die het tokengebruik van codeeragenten verlaagt",
+      "summary": "Google publiceert een open-source hulpmiddel dat het tokengebruik van AI-codeeragenten moet verminderen, met code-grafen op Spanner. Dat moet de kosten van zulke agenten drukken. Het artikel zelf was niet beschikbaar, dus dit volgt de titel.",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-19T16:58:16Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 2,
+      "why_relevant": "Technisch nieuws over kosten van AI-agenten, vooral relevant voor ontwikkelaars.",
+      "also_covered_by": []
+    },
+    {
+      "id": "74ceec1c306f237acc37c7da7d9c96b0b8fd815228a8e5a78e622c67418f1b8b",
+      "title": "Gebruiker meldt dat Opus 5.5 code met een biologisch thema blokkeert",
+      "summary": "Een postdoc in biomedisch onderzoek zegt dat Opus 5.5 sinds kort zijn code voor machine learning op bloedceldata weigert. De sessie wordt gemarkeerd door veiligheidsfilters, terwijl het om onschuldige data van gezonde donoren gaat. Fable 5.2 werkt volgens de melding nog wel. Het is een enkele gebruikersmelding en niet bevestigd door de aanbieder.",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-19T18:29:30Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Laat zien dat veiligheidsfilters legitiem gebruik kunnen blokkeren, ook voor onderzoekers.",
+      "also_covered_by": []
+    },
+    {
+      "id": "a6c457e549d9920406eb5b60c57ae32148d8ad9d8c25180ad85670fe80565a28",
+      "title": "ALA-beurs voor bibliotheekprofessionals uit ontwikkelingslanden: gratis online cursusplek",
+      "summary": "Core, een afdeling van de American Library Association, biedt per sessie één gratis plek in de online Fundamentals-cursussen aan bibliotheekmedewerkers uit ontwikkelingslanden. De cursussen lopen van 26 januari tot en met 13 november 2027. Aanmelden kan van 11 december 2026 tot 8 januari 2027.",
+      "url": "https://www.ifla.org/news/american-library-association-core-online-course-scholarship-for-library-professionals-from-developing-countries/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-20T00:12:14+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "cursus-of-workshop",
+        "subsidie-of-financiering",
+        "bibliotheek"
+      ],
+      "importance": 2,
+      "why_relevant": "Internationaal scholingsaanbod voor bibliotheekmedewerkers, al is het niet gericht op Nederland.",
+      "also_covered_by": []
+    },
+    {
+      "id": "adef9b9e88356ba1da16f1defc7526e2907e2f973a0103acedc7e2519e9ddbf0",
+      "title": "Waarom AI GTA VI niet zomaar kan maken",
+      "summary": "The Verge stelt in een opiniestuk dat GTA VI, de grootste gamelancering ooit in de VS, juist door menselijk vakwerk bijzonder is. Het stuk zet dat af tegen AI-bedrijven die beweren zulke spellen met weinig menselijke inbreng te kunnen namaken.",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-19T09:00:00-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "bedrijven"
+      ],
+      "importance": 1,
+      "why_relevant": "Bijdrage aan het debat over menselijke creativiteit versus generatieve AI.",
+      "also_covered_by": []
+    },
+    {
+      "id": "4b2225bc7fd8a4f4c2aa18f1b534d82a7be62c31c1a91fcfc29ab6697a250370",
+      "title": "Manifold maakt Chicane open source als verdediging tegen AI-aanvallen",
+      "summary": "Beveiligingsbedrijf Manifold publiceert Chicane, een open-source lokwebsite die helpt bij het afweren van aanvallen met AI. Het artikel zelf was niet beschikbaar, dus de details zijn beperkt tot de titel.",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-19T17:41:33Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source",
+        "ethiek-en-risico"
+      ],
+      "importance": 1,
+      "why_relevant": "Randnieuws over beveiliging; relevant voor wie bibliotheekwebsites en -systemen beheert.",
+      "also_covered_by": []
+    },
+    {
+      "id": "5602dab254674f2cd18708f2605721da0a31d574febaab79cfcaf3a3ce61561c",
+      "title": "Hoe datasette.io en de Datasette-adventskalender op Datasette zelf draaien",
+      "summary": "Simon Willison laat achter de schermen zien hoe de site datasette.io op Datasette is gebouwd. Ook de adventskalender en de transcriptpagina's van video's komen aan bod. Voor die transcripten gebruikte hij MacWhisper en Claude Code.",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-19T23:56:01+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 1,
+      "why_relevant": "Praktijkvoorbeeld van open data-tooling, mogelijk interessant voor bibliotheken die zelf met data publiceren.",
+      "also_covered_by": []
+    }
+  ]
+}
