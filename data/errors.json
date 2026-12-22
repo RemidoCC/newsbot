@@ -1,12 +1,5 @@
 [
   {
-    "ts": "2026-12-07T16:31:54+00:00",
-    "source": "Emerce",
-    "stage": "collect",
-    "error": "ValueError: HTTP 200 maar 0 items (content-type: text/html)",
-    "url": "https://www.emerce.nl/nieuws/rss"
-  },
-  {
     "ts": "2026-12-08T16:06:05+00:00",
     "source": "Emerce",
     "stage": "collect",
@@ -269,5 +262,43 @@
     "stage": "collect",
     "error": "HTTPStatusError: Client error '454 ' for url 'https://princh.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/454",
     "url": "https://princh.com/feed/"
+  },
+  {
+    "ts": "2026-12-22T12:19:53+00:00",
+    "source": "The Rundown AI",
+    "stage": "collect",
+    "error": "ValueError: HTTP 200 maar 0 items (content-type: application/atom+xml; charset=utf-8)",
+    "url": "https://kill-the-newsletter.com/feeds/7b87u0i8h3vypjvvprgc.xml"
+  },
+  {
+    "ts": "2026-12-22T12:19:56+00:00",
+    "source": "Emerce",
+    "stage": "collect",
+    "error": "ValueError: HTTP 200 maar 0 items (content-type: text/html)",
+    "url": "https://www.emerce.nl/nieuws/rss"
+  },
+  {
+    "ts": "2026-12-22T12:20:22+00:00",
+    "source": "enriched_01.json",
+    "stage": "validate_parse",
+    "error": "geen JSON-array te vinden in de uitvoer"
+  },
+  {
+    "ts": "2026-12-22T12:20:23+00:00",
+    "source": "enriched_01.json",
+    "stage": "validate_parse",
+    "error": "geen JSON-array te vinden in de uitvoer"
+  },
+  {
+    "ts": "2026-12-22T12:20:24+00:00",
+    "source": "enriched_02.json",
+    "stage": "validate_parse",
+    "error": "geen JSON-array te vinden in de uitvoer"
+  },
+  {
+    "ts": "2026-12-22T12:20:25+00:00",
+    "source": "enriched_02.json",
+    "stage": "validate_parse",
+    "error": "geen JSON-array te vinden in de uitvoer"
   }
 ]
