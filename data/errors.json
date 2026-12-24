@@ -1,12 +1,5 @@
 [
   {
-    "ts": "2026-12-09T18:36:01+00:00",
-    "source": "Emerce",
-    "stage": "collect",
-    "error": "ValueError: HTTP 200 maar 0 items (content-type: text/html)",
-    "url": "https://www.emerce.nl/nieuws/rss"
-  },
-  {
     "ts": "2026-12-10T20:27:08+00:00",
     "source": "Emerce",
     "stage": "collect",
@@ -303,6 +296,20 @@
   },
   {
     "ts": "2026-12-23T11:56:09+00:00",
+    "source": "Emerce",
+    "stage": "collect",
+    "error": "ValueError: HTTP 200 maar 0 items (content-type: text/html)",
+    "url": "https://www.emerce.nl/nieuws/rss"
+  },
+  {
+    "ts": "2026-12-24T12:01:19+00:00",
+    "source": "The Rundown AI",
+    "stage": "collect",
+    "error": "ValueError: HTTP 200 maar 0 items (content-type: application/atom+xml; charset=utf-8)",
+    "url": "https://kill-the-newsletter.com/feeds/7b87u0i8h3vypjvvprgc.xml"
+  },
+  {
+    "ts": "2026-12-24T12:01:32+00:00",
     "source": "Emerce",
     "stage": "collect",
     "error": "ValueError: HTTP 200 maar 0 items (content-type: text/html)",
