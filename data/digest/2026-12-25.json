@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T11:54:00+00:00",
+  "stats": {
+    "batches": 1,
+    "onleesbaar": 0,
+    "objecten": 30,
+    "schema_fout": 0,
+    "onbekend_id": 0,
+    "gedropt": 14,
+    "geldig": 16,
+    "ai": 16,
+    "bieb": 0
+  },
+  "sources": [
+    "Computable",
+    "Hacker News",
+    "NOS Tech",
+    "Simon Willison",
+    "TLDR AI",
+    "The Verge AI"
+  ],
+  "items": [
+    {
+      "id": "722a48fbf900c9c05e41455fa58e11800f02476122bd440c7197e36f8d7676a4",
+      "title": "Mag je nog op straat filmen met een Meta-bril? Zes vragen over het verbod",
+      "summary": "De rechter heeft de verkoop van Meta's camerabrillen in Nederland verboden omdat ze heimelijk filmen te makkelijk maken. Bestaande brillen mogen nog gebruikt worden, en Meta riskeert vanaf 18 januari een dwangsom als de verkoop doorgaat. Het bedrijf gaat in beroep.",
+      "url": "https://nos.nl/l/2645268",
+      "source_name": "NOS Tech",
+      "source_type": "rss",
+      "published": "2026-12-24T18:51:06+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico",
+        "bedrijven"
+      ],
+      "importance": 5,
+      "why_relevant": "Bezoekers zullen vragen stellen; denk ook na over camerabrillen in de bibliotheek.",
+      "also_covered_by": [
+        "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+      ]
+    },
+    {
+      "id": "3fead39cf3ae66e4877e44c5bf14320e8d5fbb41a3e42a9a8df8d557e586ae81",
+      "title": "Meta-medewerkers wisten dat AI-antwoorden verkeer bij uitgevers konden weghalen",
+      "summary": "Uit een ongecensureerd processtuk in de auteursrechtzaak van Entrepreneur tegen Meta blijkt dat medewerkers het risico voor websites onderkenden. Ze erkenden dat Meta profiteert van andermans inhoud zonder de opbrengst te delen.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-24T08:08:03-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "ethiek-en-risico",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 4,
+      "why_relevant": "Raakt aan auteursrecht, bronvermelding en het voortbestaan van betrouwbare informatiebronnen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "02f39bd4f06842a425917805465d264d73ef5af9ff7c4330c6350348ff1b3dec",
+      "title": "Drie maanden onderzoek naar valse positieven van AI-detector Pangram",
+      "summary": "Een auteur van XDA onderzocht gedurende drie maanden wanneer detector Pangram teksten ten onrechte als AI-geschreven aanmerkt. Dat is van belang omdat zulke missers gevolgen kunnen hebben voor bijvoorbeeld leerlingen en schrijvers. De bevindingen zelf ontbreken in de aanlevering.",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-23T14:39:11Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "onderwijs",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Vragen over betrouwbaarheid van AI-detectoren spelen bij scholieren en docenten.",
+      "also_covered_by": []
+    },
+    {
+      "id": "09e303ba25330b193fc8e70d4d261785303e4531e529195974e3b2bab5f2d159",
+      "title": "De nachtelijke hemel is geen serverpark",
+      "summary": "SpaceX heeft van de Amerikaanse toezichthouder FCC toestemming om tot een miljoen satellieten met datacenters te lanceren. The Verge plaatst daar kritische kanttekeningen bij, onder meer vanwege de gevolgen voor de sterrenkunde.",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-24T07:00:00-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "beleid-en-regelgeving",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Laat zien hoe ver de honger naar AI-rekenkracht inmiddels reikt.",
+      "also_covered_by": []
+    },
+    {
+      "id": "9d42f3b9fa38032d97c995bfdba1002c7d0f7a3be20180c32b622c9a86925a56",
+      "title": "OpenAI voegt geluidsgeneratie toe en toont animatietool; Cohere en Aleph Alpha gaan samen",
+      "summary": "Betalende gebruikers van ChatGPT en Codex kunnen straks met tekstopdrachten geluidseffecten, muziek en spraak maken, voorzien van een watermerk. Ook toont OpenAI een systeem voor 3D-animatie, en hebben Cohere en Aleph Alpha hun samengaan afgerond als Canadees-Duits alternatief voor soevereine AI.",
+      "url": "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/ot3mkj6m4r7cy7f0bbyh961yw7tyluc22sqsnomp.html",
+      "source_name": "TLDR AI",
+      "source_type": "newsletter",
+      "published": "2026-12-24T14:24:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Synthetische audio wordt gewoner, wat herkennen van nepgeluid belangrijker maakt.",
+      "also_covered_by": []
+    },
+    {
+      "id": "97a16d254f71db6ac7156134ccdb0fbaf6389d02ccae9693aa6021794321333d",
+      "title": "Ik ben AI-onderzoeker en kreeg een AI-psychose",
+      "summary": "In The Walrus beschrijft een AI-onderzoeker een eigen ervaring met zogeheten AI-psychose, waarbij intensief chatbotgebruik samengaat met verlies van realiteitszin. Het laat zien dat ook deskundigen daar mogelijk niet immuun voor zijn.",
+      "url": "https://thewalrus.ca/ai-psychosis/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-24T15:18:54Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "digitale-geletterdheid"
+      ],
+      "importance": 3,
+      "why_relevant": "Nuttig bij voorlichting over gezond en kritisch omgaan met chatbots.",
+      "also_covered_by": []
+    },
+    {
+      "id": "29668dcbe1fd4609f14d16ca4b46df33960aeed25a54abf3118bfe029f54d346",
+      "title": "Overschot aan tweedehands AI-chips en hervat gebruik van experimenteel OpenAI-model",
+      "summary": "Geannuleerde Nvidia-bestellingen zorgen voor een overschot op de tweedehandsmarkt, wat risico's geeft voor beleggers in leningen met die chips als onderpand. Daarnaast gebruikt OpenAI een om veiligheidsredenen stilgelegd experimenteel model intern weer, nu onder strengere controles.",
+      "url": "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/ks21fi2t4glmrjvxem4qqmww5dah36omgc97g66k.html",
+      "source_name": "TLDR AI",
+      "source_type": "newsletter",
+      "published": "2026-12-25T11:04:37+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "ethiek-en-risico",
+        "modellen"
+      ],
+      "importance": 3,
+      "why_relevant": "Raakt aan de houdbaarheid van de AI-markt en de beheersbaarheid van modellen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "58aec233297bdea26385d61f0a8ad79f453510af39def5409164170111171ede",
+      "title": "Een oud-student misleidde me voor een NYT-verhaal over AI en miste de kern",
+      "summary": "In Wired reageert een docent op een oud-student die hen om de tuin leidde voor een verhaal in The New York Times over AI. Volgens de auteur ging dat voorbij aan waar het werkelijk om draait; de details ontbreken in de aanlevering.",
+      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-23T12:35:09Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderwijs",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Raakt aan het debat over AI, vertrouwen en leren in het onderwijs.",
+      "also_covered_by": []
+    },
+    {
+      "id": "a16141a8145304eea9b0968f6e30e13339447f1a25873f3258edb9ee7303996b",
+      "title": "Voorstanders van open-source AI bereiden zich voor op strijd in Washington",
+      "summary": "Volgens Semafor organiseren voorstanders van open-source AI zich om invloed uit te oefenen op de Amerikaanse politiek. De uitkomst kan bepalen hoe vrij open modellen beschikbaar blijven.",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-23T19:17:45Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "open-source",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 2,
+      "why_relevant": "Open modellen zijn belangrijk voor betaalbare en onafhankelijke AI bij publieke instellingen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "b3d835c00ab2fe2aece2c46a1c50e6148cd531d5d9b64e244c24c0e60b94d346",
+      "title": "‘Bedrijven moeten AI niet alleen inzetten om efficiënter te werken’",
+      "summary": "Jelle Prins, medeauteur van het Nationale AI Deltaplan, vindt dat organisaties AI te veel gebruiken om bestaande processen te verbeteren. Hij pleit voor fundamenteel andere werkwijzen; volgens KPMG zit slechts 4 procent van de Nederlandse organisaties in de meest volwassen fase van AI-gebruik.",
+      "url": "https://www.computable.nl/2026/12/24/bedrijven-moeten-ai-niet-alleen-inzetten-om-efficienter-te-werken/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-24T14:15:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "bedrijven",
+        "onderzoek"
+      ],
+      "importance": 2,
+      "why_relevant": "Prikkelt om verder te denken dan efficiëntie bij AI in de bibliotheek.",
+      "also_covered_by": []
+    },
+    {
+      "id": "9fbbe5b1c59521d6c89f971af19f7922ddd2f6cd4226b90c04c631d03a0d25f7",
+      "title": "Meta creëert een gesloten kringloop van AI-advertenties",
+      "summary": "404 Media stelt dat Meta een omgeving heeft gecreëerd waarin AI-advertenties in een kringloop van kunstmatige inhoud belanden. Alleen de titel is beschikbaar, dus de onderbouwing is niet te beoordelen.",
+      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-24T17:17:48Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Relevant voor lessen mediawijsheid over AI-inhoud op sociale media.",
+      "also_covered_by": []
+    },
+    {
+      "id": "6965defe8184a93479feed20e24256248349f85fc967e85052b3ccc5f5d505ba",
+      "title": "Silicon Valley debatteert over de vraag of AI over ons moet heersen",
+      "summary": "The Atlantic schrijft over een discussie in Silicon Valley over het overdragen van zeggenschap aan AI. De volledige tekst ontbreekt in de aanlevering, maar het onderwerp raakt aan fundamentele vragen over menselijke controle.",
+      "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-24T18:55:36Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Gespreksstof voor publieksavonden over de maatschappelijke toekomst van AI.",
+      "also_covered_by": []
+    },
+    {
+      "id": "9eea104e6f7cb6666baf19a4c516aba80f45de7f5ba170ab7bdb32a89d368e03",
+      "title": "Rabbit R1 krijgt nieuwe software met OS3",
+      "summary": "Rabbit heeft zijn slecht ontvangen AI-apparaatje R1 voorzien van OS3, dat het bedrijf een agentisch besturingssysteem noemt. De update moet profiteren van de vooruitgang in AI-agents sinds de lancering in 2024.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-24T13:00:00-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 1,
+      "why_relevant": "Laat zien hoe AI-agents ook in consumentenapparaten terechtkomen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "7d92af8bf3713448b624b01db43694a38a227eeebaf1b840bbe6278ff9e70432",
+      "title": "Gebruiker meldt geblokkeerd Anthropic-account en geweigerde terugbetaling",
+      "summary": "Volgens een op Hacker News gedeeld document blokkeerde Anthropic een account twee dagen na een betaling van 265,62 dollar en weigerde het bedrijf het geld terug te geven. Het gaat om de lezing van één klant, die op basis van de titel alleen niet te controleren is.",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-24T22:16:21Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven"
+      ],
+      "importance": 1,
+      "why_relevant": "Aandachtspunt bij betaalde AI-abonnementen: toegang kan plotseling wegvallen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "8fa5dc6547451b699068d8fb763fe75b3e141a6f7f2bf387f42dcdb533dcbec6",
+      "title": "SQLite-databases delen via dbshare.town",
+      "summary": "Alex Garcia toont dbshare.town, een dienst om SQLite-databases te publiceren via het AT Protocol, de techniek achter Bluesky. Daardoor hoeft de beheerder de gedeelde bestanden niet zelf te hosten.",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-24T22:58:15+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 1,
+      "why_relevant": "Mogelijk interessant voor wie open data eenvoudig en goedkoop wil delen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "ab31e03bd1d23021b73e5f01e909da8a1b9d6ceb8e5ebd75836c50f1a59c3b52",
+      "title": "Zo bouw en publiceer ik Datasette-plug-ins",
+      "summary": "Simon Willison laat in een video zien hoe die een nieuwe Datasette-plug-in maakt en uitbrengt, met een vast sjabloon, GitHub Actions en wat hulp van Claude Code. Het voorbeeld is een plug-in die reeksen getallen als kleine grafiekjes in een tabel toont.",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-25T11:31:54+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 1,
+      "why_relevant": "Praktijkvoorbeeld van programmeren met AI-hulp bij het ontsluiten van data.",
+      "also_covered_by": []
+    }
+  ]
+}
