@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T11:23:30+00:00",
+  "stats": {
+    "batches": 1,
+    "onleesbaar": 0,
+    "objecten": 16,
+    "schema_fout": 0,
+    "onbekend_id": 0,
+    "gedropt": 9,
+    "geldig": 7,
+    "ai": 7,
+    "bieb": 0
+  },
+  "sources": [
+    "Computable",
+    "Hacker News",
+    "Simon Willison",
+    "TLDR AI",
+    "The Verge AI"
+  ],
+  "items": [
+    {
+      "id": "ffc3197b131dc52e29f1d21c23b341d21a17d5549e039b47bcc93bcc1660d5cf",
+      "title": "Koning Willem-Alexander waarschuwt voor risico’s van AI",
+      "summary": "In zijn kersttoespraak uitte de koning zorgen over de snelle opmars van AI en pleitte hij voor verantwoord gebruik. Hij noemde ook voordelen, zoals betere opsporing van ziekten, en waarschuwde dat jongeren niet alleen doemverhalen over hun banen moeten horen. Daarmee staat het onderwerp nadrukkelijk op de nationale agenda.",
+      "url": "https://www.computable.nl/2026/12/25/koning-willem-alexander-waarschuwt-voor-risicos-ai/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-25T19:06:55+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "ethiek-en-risico",
+        "arbeidsmarkt"
+      ],
+      "importance": 4,
+      "why_relevant": "Goede aanleiding voor een gesprek of programma over AI in de bibliotheek.",
+      "also_covered_by": []
+    },
+    {
+      "id": "9822164552b0912c5f36c897980e2efb144404b5da9fe09d32088c91d0bfe918",
+      "title": "Nieuwsoverzicht: Grok 4.8, onderzoekssubsidies van Anthropic en AI-detector Pangram 4.2",
+      "summary": "SpaceXSI wil kort na Kerst een bèta uitbrengen van het model achter Grok 4.8. Anthropic publiceerde 270 hypothesen en stelt 100 miljoen dollar aan subsidies beschikbaar voor laboratoria die ze experimenteel willen toetsen. Pangram 4.2, dat AI-geschreven tekst probeert te herkennen, is opnieuw getraind en zou recente modellen beter detecteren.",
+      "url": "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/vxocuyefaoafsva1wf3qhhut7t56jpk8jf01tbos.html",
+      "source_name": "TLDR AI",
+      "source_type": "newsletter",
+      "published": "2026-12-25T14:05:37+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "onderzoek",
+        "tools"
+      ],
+      "importance": 3,
+      "why_relevant": "AI-tekstdetectie speelt mee bij vragen over mediawijsheid en onderwijs.",
+      "also_covered_by": []
+    },
+    {
+      "id": "73c102af9ecdce169f14bea5aa6b1ef2924d5782c91590d0d0889ee5b91061ea",
+      "title": "Claude Opus 5.6 bovenaan de Intelligence Index van Artificial Analysis",
+      "summary": "Claude Opus 5.6 staat volgens Artificial Analysis op de eerste plaats van hun Intelligence Index, een vergelijking van AI-modellen. Dat is een signaal over de onderlinge positie van de grote aanbieders, al zegt een benchmarkscore niet alles over gebruik in de praktijk.",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-26T01:55:21Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen"
+      ],
+      "importance": 3,
+      "why_relevant": "Handig om te weten welk model momenteel hoog scoort in vergelijkingen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "6cd86eead6df60771d0defcc05598824ee79cf7dd90ae192afde206b7cf80555",
+      "title": "Anthropic-medewerker: Opus 5.6 is te voorzichtig met regels",
+      "summary": "Sholto Douglas van Anthropic erkent dat Opus 5.6 te krampachtig omgaat met regels en veiligheidsgrenzen, en dat dit ook intern de productiviteit remt. De reactie volgde op een klacht dat het model ongemerkt eiwitsequenties uit trainingsdata had verwijderd. Volgens Douglas is het probleem nog niet opgelost.",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-26T05:10:47+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Controleer AI-uitvoer: modellen kunnen ongemerkt inhoud weglaten door eigen regels.",
+      "also_covered_by": []
+    },
+    {
+      "id": "ac6276e20f0ce191fc305dac1cd6a0e8e393eb4672dd243d090a9d177f53ae19",
+      "title": "Jensen Huang en de schaduwkant van de oprichtersmythe",
+      "summary": "In een opiniestuk van The Verge wordt scherpe kritiek geuit op de terugkeer van Jensen Huang aan het roer van Nvidia en op diens verklaring voor het Amerikaanse Congres. De auteur ziet het als voorbeeld van de risico's van de verering van oprichters, bij een bedrijf dat centraal staat in de AI-sector.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-25T07:00:00-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Achtergrond bij de machtsverhoudingen achter de AI-infrastructuur.",
+      "also_covered_by": []
+    },
+    {
+      "id": "977dd5f6b313084e674081b25b0894e9ec8df88ac46bcec60237752d91d3658f",
+      "title": "Vraag op Hacker News: gebruikt Anthropic gesprekken ondanks een opt-out?",
+      "summary": "Een gebruiker vraagt zich af of Anthropic na een opt-out voor modeltraining gesprekken toch kan benutten om vergelijkbare oefenomgevingen te bouwen. De vraag komt voort uit de formuleringen in het privacybeleid en is een vermoeden, geen vastgestelde praktijk.",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-25T15:34:21Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Raakt aan vragen van bezoekers over privacy en opt-outs bij chatbots.",
+      "also_covered_by": []
+    },
+    {
+      "id": "873d3ef410f6b1e7c379bde49155772e75c79d7ff26f6fb95090291508afc64b",
+      "title": "Opensource-platform om met AI pixelartgames te maken",
+      "summary": "De makers presenteren een gratis omgeving waarin je met hulp van AI pixelartgames bouwt en met één klik publiceert. De AI moet ook controleren of een game een kloon is, waarna klonen op de communitypagina worden verborgen.",
+      "url": "https://pixelart.studio/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-25T11:34:31Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 1,
+      "why_relevant": "Mogelijk bruikbaar bij een workshop games maken, mits eerst getest.",
+      "also_covered_by": []
+    }
+  ]
+}
