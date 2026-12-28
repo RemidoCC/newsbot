@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T13:49:47+00:00",
+  "stats": {
+    "batches": 1,
+    "onleesbaar": 0,
+    "objecten": 26,
+    "schema_fout": 0,
+    "onbekend_id": 0,
+    "gedropt": 18,
+    "geldig": 8,
+    "ai": 7,
+    "bieb": 1
+  },
+  "sources": [
+    "Ars Technica AI",
+    "Hacker News",
+    "Simon Willison",
+    "The Verge AI",
+    "Tweakers"
+  ],
+  "items": [
+    {
+      "id": "7eab846ea1f3b97603aaca90a84d5be16f50623c52be3d5714c72fc7984d2d7f",
+      "title": "Het jaar waarin AI het vertrouwen in geschreven tekst aantastte",
+      "summary": "Door AI gegenereerde teksten duiken overal op, van fanfiction tot grote kranten en literaire prijzen, en uitgevers halen verdachte boeken terug. De detectiedienst Pangram wil het vertrouwen herstellen, maar is volgens The Verge juist een symbool van de verdeeldheid geworden.",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-28T07:30:00-05:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "digitale-geletterdheid",
+        "tools"
+      ],
+      "importance": 4,
+      "why_relevant": "Raakt collectievorming, mediawijsheid en vragen over de betrouwbaarheid van AI-detectie.",
+      "also_covered_by": []
+    },
+    {
+      "id": "ef8ec742d78d6dd3ff2b0021af89d06b0b1219cf70540c6333fef3ea08150b84",
+      "title": "2026 was het jaar waarin AI digitale beveiliging blijvend veranderde",
+      "summary": "Ars Technica blikt terug op een jaar waarin AI zowel doelwit van aanvallen was als hulpmiddel om kwetsbaarheden te vinden en sneller aan te vallen. Als schrijnend voorbeeld noemt het Muse, de AI-assistent van Meta met verregaande rechten, waarin snel een ernstig lek werd gevonden. Ook werd de rol van AI volgens het medium sterk opgeblazen.",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-28T13:00:38+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 4,
+      "why_relevant": "Bezoekers die AI-assistenten gebruiken, lopen nieuwe veiligheidsrisico's.",
+      "also_covered_by": []
+    },
+    {
+      "id": "c775cab322220de4fb9996c5061264e4598ecb3a938cea534e45bcc5895a1a67",
+      "title": "Sony kan persoonlijke data van PlayStation-gebruikers inzetten om AI te trainen",
+      "summary": "Volgens het privacybeleid van Sony mag het bedrijf persoonsgegevens van PlayStation-gebruikers gebruiken voor het trainen van AI-modellen. Het beleid werd al op 29 september aangepast, maar gebruikers krijgen daar nu pas per e-mail bericht over.",
+      "url": "https://tweakers.net/nieuws/255970/sony-kan-persoonlijke-data-playstation-gebruikers-inzetten-om-ai-te-trainen.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-28T10:20:31+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "bedrijven",
+        "ethiek-en-risico",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 3,
+      "why_relevant": "Concreet voorbeeld voor gesprekken over privacy en AI, ook met jongeren.",
+      "also_covered_by": []
+    },
+    {
+      "id": "e47576676425218ae7ecc06c5104ebd0c2e1f2fe4a55e395196aa7ae2fd9eb0e",
+      "title": "Einde en begin: terugblik op programmeren met AI-agents",
+      "summary": "Ontwikkelaar Armin Ronacher blikt terug op een jaar werken met AI-agents en op wat er nu moet gebeuren. Volgens Ronacher zijn de zorgen in opensourcegemeenschappen terecht, maar is het juist belangrijk dat critici blijven meedenken over de richting. Simon Willison onderschrijft die zorg.",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-27T11:54:04+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "open-source",
+        "ethiek-en-risico",
+        "arbeidsmarkt"
+      ],
+      "importance": 2,
+      "why_relevant": "De spanning tussen open kennis en gesloten AI-bedrijven raakt ook bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "f9511df0ae99991e12bb95d6de97c07fdc0467feb863baf5a63dd5edf4d84886",
+      "title": "De AI-race, maar waarheen?",
+      "summary": "The Verge stelt kritische vragen bij de veelgebruikte metafoor van een AI-race. Die dient volgens het stuk als rechtvaardiging voor enorme investeringen en soepelere veiligheidsnormen, terwijl onduidelijk blijft wat het einddoel is.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-28T07:00:00-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "bedrijven",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 2,
+      "why_relevant": "Bruikbare invalshoek voor een publieksgesprek over de haast rond AI.",
+      "also_covered_by": []
+    },
+    {
+      "id": "cf4704b7d54bc23cb7e25e5fde33df6b7f8399836db46eb981a348235767608c",
+      "title": "Klaar om de mailbox aan AI over te laten",
+      "summary": "Een auteur van The Verge verwacht dat we binnenkort niet meer zelf door onze e-mail hoeven. AI-agents die de auteur testte, haalden belangrijke berichten naar boven die anders gemist waren. Het is vooral een persoonlijke beschouwing over waar e-mailbeheer naartoe gaat.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-28T08:00:00-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools"
+      ],
+      "importance": 2,
+      "why_relevant": "Bezoekers kunnen vragen krijgen of stellen over AI die hun mail leest.",
+      "also_covered_by": []
+    },
+    {
+      "id": "57aa2403c8e75b79c011007ae80da85413a27a8abbd30be4825ee0500a86120e",
+      "title": "Programmeeragents verlagen de tolerantie voor technische schuld",
+      "summary": "Simon Willison merkt dat het opruimen van rommelige code met programmeeragents nog maar weinig tijd kost. Daardoor is er volgens Willison minder reden om zulk achterstallig onderhoud te laten liggen.",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-27T10:05:56+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools"
+      ],
+      "importance": 1,
+      "why_relevant": "Laat zien hoe AI-agents onderhoud van software goedkoper kunnen maken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "24ff3761a4f77da4c75096d20ae5b3e775dde0608bfc26c2da99ed353a5ffbf2",
+      "title": "Ik ben uitgeput",
+      "summary": "Een softwareontwikkelaar met vijftien jaar ervaring beschrijft hoe vermoeiend de snelle opkomst van AI is, op het werk en daarbuiten. Volgens de auteur leidt het tot harder werken en minder contact met collega's. Het is een persoonlijk relaas, geen onderzoek.",
+      "url": "https://news.ycombinator.com/item?id=51083345",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-28T07:38:47Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "arbeidsmarkt",
+        "ethiek-en-risico"
+      ],
+      "importance": 1,
+      "why_relevant": "Geeft stem aan AI-moeheid die ook collega's en bezoekers kunnen ervaren.",
+      "also_covered_by": []
+    }
+  ]
+}
