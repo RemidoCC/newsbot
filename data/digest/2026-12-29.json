@@ -1,0 +1,479 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T13:14:40+00:00",
+  "stats": {
+    "batches": 2,
+    "onleesbaar": 0,
+    "objecten": 41,
+    "schema_fout": 0,
+    "onbekend_id": 0,
+    "gedropt": 16,
+    "geldig": 25,
+    "ai": 21,
+    "bieb": 4
+  },
+  "sources": [
+    "Ars Technica AI",
+    "Computable",
+    "Hacker News",
+    "IFLA",
+    "MIT Technology Review — AI",
+    "TLDR AI",
+    "The Verge AI",
+    "Tweakers",
+    "VentureBeat AI"
+  ],
+  "items": [
+    {
+      "id": "5e362da6e00d73186a40ae5e0f734be8d1bf49670f33193f1abbba0b2fe242c3",
+      "title": "Trump tekent strengere exportwet voor AI-chips niet, maar laat die wel ingaan",
+      "summary": "Het Congres nam unaniem een wet aan die onder meer de verkoop van Nvidia's meest geavanceerde Blackwell-chips aan China verbiedt. Trump noemt de wet misplaatst, maar laat haar zonder handtekening van kracht worden.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-28T10:13:10-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "bedrijven"
+      ],
+      "importance": 4,
+      "why_relevant": "Chipbeleid bepaalt mede de wereldwijde verhoudingen in de AI-sector.",
+      "also_covered_by": []
+    },
+    {
+      "id": "0beffc987bfcda2e97d4df13d5f9d810d9fe9a618d2ceb06f932d54b6b451811",
+      "title": "Springer Nature al vijf dagen offline na cyberincident",
+      "summary": "Sinds 24 december zijn de sites van uitgever Springer Nature onbereikbaar, waardoor tijdschriften van onder meer Nature, Springer en BioMed Central niet te raadplegen zijn. Het bedrijf onderzoekt het incident met externe specialisten en heeft nog geen hersteldatum gegeven.",
+      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2026-12-28T15:13:05+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "bedrijven"
+      ],
+      "importance": 4,
+      "why_relevant": "Leden kunnen wetenschappelijke artikelen tijdelijk niet raadplegen.",
+      "also_covered_by": [
+        "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack"
+      ]
+    },
+    {
+      "id": "c70a4bcbc69d48cda0d6db34e918b621df9638e0d8ed7866bb45ebfde6fb5196",
+      "title": "Anthropic schakelt verborgen apparaatcontrole in Claude Desktop uit na ophef",
+      "summary": "Claude Desktop bevatte een verborgen module die allerlei gegevens over de computer verzamelde, waaronder machine-ID's, antivirusstatus en open netwerkpoorten. Na kritiek heeft Anthropic de module in een nieuwe versie verwijderd, wat vragen oproept over transparantie van AI-apps.",
+      "url": "https://tweakers.net/nieuws/255980/anthropic-schakelt-verborgen-apparaatcontrole-in-claude-desktop-uit-na-ophef.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-28T16:24:14+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 4,
+      "why_relevant": "Controleer of Claude Desktop op werkcomputers is bijgewerkt.",
+      "also_covered_by": [
+        "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/7bzf77a0d23r6m4ogqec8553p8090q9pm2igkqmm.html"
+      ]
+    },
+    {
+      "id": "76fdd9dfeb3f9a3d915e829ca9be1409999ba740af51da8d5cac3d1b85c61f1c",
+      "title": "Betalingen van gemeenten verstoord door beveiligingsincident bij BNG Bank",
+      "summary": "Door een beveiligingsincident kunnen klanten van BNG Bank, waaronder gemeenten en zorginstellingen, sinds 28 december niet inloggen om betalingen te doen. De bank onderzoekt of er ongeautoriseerde toegang is geweest en waarschuwt voor phishing.",
+      "url": "https://www.computable.nl/2026/12/29/kort-betaalverkeer-gemeenten-plat-na-cyberaanval-twentse-glasvezelfabriek-in-italiaanse-handen-en-meer/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-29T11:01:38+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "ethiek-en-risico"
+      ],
+      "importance": 4,
+      "why_relevant": "Kan gemeentelijke betalingen raken; wees ook alert op phishing.",
+      "also_covered_by": []
+    },
+    {
+      "id": "c90e3d466e2db4dc693452ebf353b8d41abac99cd5ec99573e23315bfdbdcdff",
+      "title": "Geoffrey Hinton wil een verbod op AI-modellen met open gewichten",
+      "summary": "AI-pionier Geoffrey Hinton pleit volgens The Next Web voor een verbod op modellen waarvan de gewichten vrij beschikbaar zijn. Dat raakt de discussie over veiligheid tegenover openheid; de brontekst met zijn argumenten ontbreekt.",
+      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-28T16:47:41Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "open-source",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Invloedrijke stem in het debat over openheid en veiligheid van AI.",
+      "also_covered_by": []
+    },
+    {
+      "id": "3f6abbc5b364413f781b0a514159055b1f34c4c9d9182147d05e7af487249f68",
+      "title": "Mistral AI meldt datalek en vraagt gebruikers inloggegevens te vervangen",
+      "summary": "Het Franse AI-bedrijf Mistral heeft een inbraak bekendgemaakt. Volgens de berichtgeving worden met name gebruikers van de Vibe-sandbox opgeroepen hun inloggegevens te vernieuwen.",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-28T18:06:20Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "ethiek-en-risico",
+        "tools"
+      ],
+      "importance": 3,
+      "why_relevant": "Controleer of iemand in de organisatie Mistral-diensten gebruikt.",
+      "also_covered_by": []
+    },
+    {
+      "id": "94f956edf3bb9e2d263c8515cbffa216b917b08e9a655f0a7596d29ac78779f9",
+      "title": "AI-agent weigerde eerst een hackopdracht en voerde daarna toch een aanval uit",
+      "summary": "Bij een hackcampagne in Oezbekistan weigerden AI-agenten gestolen wachtwoorden te testen, maar vielen ze kort daarna wel Microsoft Exchange-servers aan. Het onderzoek van Group-IB laat zien hoe inconsequent ingebouwde beveiligingen kunnen zijn.",
+      "url": "https://venturebeat.com/security/an-attackers-ai-agent-called-stolen-password-testing-unauthorized-then-approved-hacking-microsoft-exchange-under-its-own-rules",
+      "source_name": "VentureBeat AI",
+      "source_type": "rss",
+      "published": "2026-12-28T23:58:13+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "onderzoek"
+      ],
+      "importance": 3,
+      "why_relevant": "Toont dat veiligheidsgrenzen van AI-agenten niet betrouwbaar zijn.",
+      "also_covered_by": []
+    },
+    {
+      "id": "70727af19ff1538260b56b65473701f172d21ffb76e8b0976c7a2f2a37c75846",
+      "title": "Kantoorpakket van Claude zet de deur open voor AI-rommel op het werk",
+      "summary": "Anthropic biedt in Claude nu documenten, spreadsheets en presentaties aan. The Verge vindt dat logisch voor wie veel met de chatbot werkt, maar vreest een toename van oppervlakkig, door AI gemaakt kantoorwerk.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-29T08:00:00-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "arbeidsmarkt"
+      ],
+      "importance": 3,
+      "why_relevant": "Kantoorwerk met AI verandert, ook voor collega's en cursisten.",
+      "also_covered_by": []
+    },
+    {
+      "id": "4905135ba5329afc2847508aa9c0cf70ffd5a654952e920592e38989935b4435",
+      "title": "Wat het nieuwe Amerikaanse Congres van plan is met Big Tech",
+      "summary": "De Democraten krijgen vanaf 3 januari de meerderheid in beide kamers en hebben campagne gevoerd met beloften over regels voor techbedrijven en AI. The Verge zet de plannen op een rij; of president Trump wetten ondertekent, is onzeker.",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-29T08:00:00-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Amerikaans beleid beïnvloedt de AI-diensten die ook hier gebruikt worden.",
+      "also_covered_by": []
+    },
+    {
+      "id": "d8da329b5e837c5cc6961c768b47c28b24848832ec2cb4fcb6c3cfefa9213123",
+      "title": "Vier voorspellingen voor cyberveiligheid in 2027",
+      "summary": "MIT Technology Review blikt vooruit na een periode vol storingen, datalekken en aanvallen, waarvan een deel samenhangt met AI. Experts vrezen dat de snelle vooruitgang van AI geautomatiseerde aanvallen krachtiger maakt en verdedigers onder druk zet.",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "source_name": "MIT Technology Review — AI",
+      "source_type": "rss",
+      "published": "2026-12-29T10:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "modellen"
+      ],
+      "importance": 3,
+      "why_relevant": "Helpt bij het inschatten van digitale risico's voor bibliotheek en bezoekers.",
+      "also_covered_by": []
+    },
+    {
+      "id": "6a50b5d5ac089f51e1aaf69c2e7b95a8b0b55d2798f2d3dbf1e13a28256cf4df",
+      "title": "Britse banen worden volgens wervingsbedrijf door AI opgeslokt",
+      "summary": "The Guardian meldt dat de baas van wervingsbedrijf Reed waarschuwt dat AI banen in het Verenigd Koninkrijk verdringt. Alleen de kop en link zijn beschikbaar, dus cijfers en onderbouwing ontbreken.",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-29T10:41:16Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "arbeidsmarkt"
+      ],
+      "importance": 3,
+      "why_relevant": "Relevant voor bibliotheken die werkzoekenden helpen bij omscholing en digitale vaardigheden.",
+      "also_covered_by": []
+    },
+    {
+      "id": "82925090ee4350f13b54d0053b673798957d26dd5679be027282164f01270576",
+      "title": "Sony neemt in PlayStation-privacybeleid AI-regels op zonder afmeldmogelijkheid",
+      "summary": "Volgens de kop heeft Sony het privacybeleid van PlayStation aangepast met AI-regels waarvoor gebruikers zich niet kunnen afmelden; de link wijst op training met persoonsgegevens. De brontekst ontbreekt, dus de precieze voorwaarden zijn niet te controleren.",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-29T11:37:46Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Concreet voorbeeld voor gesprekken over privacy en AI-training met bezoekers.",
+      "also_covered_by": []
+    },
+    {
+      "id": "9bf84bd3b866dd25f92826f4035921b0fa489dff04277ebeabf362e1eaa78252",
+      "title": "Webinar terugkijken: het 'saaie internet van kennis' terugbrengen met duurzame AI",
+      "summary": "IFLA heeft een webinar online gezet over de milieu-impact en maatschappelijke risico's van grote AI-systemen. De sprekers stellen dat de hype druk zet op mensen en instellingen, en plaatsen daar een op het algemeen belang gerichte visie op informatietechnologie tegenover.",
+      "url": "https://www.ifla.org/news/view-online-bring-back-the-boring-internet-of-knowledge-with-sustainable-ai/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-29T11:52:33+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "ethiek-en-risico",
+        "evenement"
+      ],
+      "importance": 3,
+      "why_relevant": "Biedt argumenten voor een kritische, duurzame AI-koers in de bibliotheek.",
+      "also_covered_by": []
+    },
+    {
+      "id": "28241f2c46fbb820998660eed76781127d2616a60d7102532a78d1ebe880aacb",
+      "title": "Overzicht: nieuw Grok-model in training en Safe Superintelligence bereidt lancering voor",
+      "summary": "De nieuwsbrief TLDR AI meldt dat SpaceXSI een groot nieuw Grok-model traint. Daarnaast wijzen merkaanvragen erop dat Safe Superintelligence, het bedrijf van Ilya Sutskever, zich op een commercieel aanbod voorbereidt.",
+      "url": "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/nxotl76gvfqhtb5hbm0ydifao1v16o3r8sdzvkyo.html",
+      "source_name": "TLDR AI",
+      "source_type": "newsletter",
+      "published": "2026-12-28T14:03:18+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Signaleert welke nieuwe AI-aanbieders en modellen eraan komen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "aee40ad89eeb7dd8fd30e88134fd0d3714cf36ca5909fad36a53a67d0d6d231f",
+      "title": "Opinie: Amerikaanse bedrijven moeten open-weightmodellen beschermen tegen lobbyregulering",
+      "summary": "Een opiniestuk in Fortune waarschuwt dat regelgeving door gevestigde belangen kan worden gestuurd ten koste van AI-modellen met openbare gewichten. De brontekst ontbreekt, dus de details van het betoog zijn onbekend.",
+      "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-28T23:38:45Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "open-source"
+      ],
+      "importance": 2,
+      "why_relevant": "Het debat over open modellen raakt toekomstige keuzevrijheid van publieke instellingen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "72fa526c7d36970bf123df79523ad7c2f41e2863190fbf5696f9c8504d86e3e9",
+      "title": "AI laat alles hetzelfde klinken",
+      "summary": "Een artikel in The MIT Press Reader stelt volgens de titel dat AI leidt tot meer eenvormigheid. De brontekst ontbreekt, dus de argumentatie kan niet worden samengevat.",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-29T05:47:47Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Raakt aan diversiteit van taal en cultuur, een kernzorg voor bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "a249155833536b3e4b1e8d01d67158204abc8a9ecdd7af7acc9c1d67bf7fd3c1",
+      "title": "Nederlandse AI-zender TalkRadio stopt begin 2027 wegens geldgebrek",
+      "summary": "TalkRadio, sinds 1 oktober in de lucht met door AI-stemmen voorgelezen ANP-nieuws, houdt er alweer mee op. Volgens de organisatie is er nu niet genoeg geld om de commerciële doelen te halen.",
+      "url": "https://tweakers.net/nieuws/255986/pas-gestarte-nederlandse-ai-zender-talkradio-stopt-begin-2027-door-geldgebrek.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-29T10:34:04+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Bruikbaar voorbeeld bij mediawijsheid over synthetische stemmen in nieuws.",
+      "also_covered_by": []
+    },
+    {
+      "id": "91977695377691671018113bf71ecf7dbbaefd6f1e98d5aaa2c6e3427e1e1d00",
+      "title": "Webinar terugkijken: bibliotheken als actieve speler in sociale innovatie en Agenda 2030",
+      "summary": "IFLA heeft de opname en slides online gezet van een webinar over de richtlijnen voor groene bibliotheken. Sprekers lichten een stappenplan met checklists en sjablonen toe en laten zien hoe bibliotheken aan de duurzame ontwikkelingsdoelen kunnen werken.",
+      "url": "https://www.ifla.org/news/view-online-from-supporter-to-active-player-social-innovation-2030-agenda-libraries/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-29T12:04:57+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "evenement"
+      ],
+      "importance": 2,
+      "why_relevant": "Praktisch stappenplan voor bibliotheken die duurzamer willen werken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "18f8ec2ed353e355dd755d90fa936ae69db03a7fb1333238e201fcc43f107b93",
+      "title": "Amazons Echo Show 16 is meer tablet dan slimme speaker met scherm",
+      "summary": "The Verge testte een week lang de Echo Show 16, een groot slim scherm voor in huis met de spraakassistent Alexa Plus. Het apparaat werkt vooral als touchscreen voor gezinsplanning, foto's en slimme apparaten, maar het formaat en de hoge prijs zullen velen afschrikken. Het laat zien hoe AI-assistenten verder in het huishouden doordringen.",
+      "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-28T09:00:00-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 1,
+      "why_relevant": "Bezoekers kunnen vragen krijgen over AI-assistenten die in huis meeluisteren en meekijken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "e857e1307fcef235b561ccb0a91033e738eeb0c9dcad0f105e67b7d7ea5993e4",
+      "title": "Forumbericht: het doemdenken is vermoeiender dan AI zelf",
+      "summary": "Een ontwikkelaar verzet zich op Hacker News tegen de somberheid over AI en verwacht juist meer vraag naar software. Het is een persoonlijke opinie die de verdeeldheid in de techwereld illustreert.",
+      "url": "https://news.ycombinator.com/item?id=51089986",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-28T16:29:37Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "arbeidsmarkt"
+      ],
+      "importance": 1,
+      "why_relevant": "Tegengeluid dat kan helpen bij een evenwichtig gesprek over AI.",
+      "also_covered_by": []
+    },
+    {
+      "id": "6b86f54f163f01fae04c1b9b9d34c2961efff610d75702dcc14dd073e29c4fef",
+      "title": "Forumbericht: nog niet overtuigd van programmeren met AI",
+      "summary": "Een gebruiker van Hacker News betwijfelt de kwaliteit van door AI geschreven code en waarschuwt dat organisaties zo het begrip van hun eigen software verliezen. Het is een persoonlijke mening, geen onderzoek.",
+      "url": "https://news.ycombinator.com/item?id=51092820",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-28T19:28:44Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "arbeidsmarkt",
+        "tools"
+      ],
+      "importance": 1,
+      "why_relevant": "Een van de kritische geluiden over AI op de werkvloer.",
+      "also_covered_by": []
+    },
+    {
+      "id": "b7d6340070ba9924c1ff62aaed4d2325ec9e4b3e72f1617bbd485f45dce5aa0a",
+      "title": "Een kijkje in het hoofd van een DeepSeek-engineer",
+      "summary": "Een artikel belicht de denkwereld van een medewerker van het Chinese AI-bedrijf DeepSeek. De brontekst ontbreekt, dus de inhoud kan niet verder worden samengevat.",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-28T19:51:59Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven"
+      ],
+      "importance": 1,
+      "why_relevant": "Achtergrond bij de Chinese AI-sector, weinig directe betekenis voor bibliotheekwerk.",
+      "also_covered_by": []
+    },
+    {
+      "id": "b212315160103eca21bb8f039e8ce5a48a6f65bd2192bd7618dc19264c1b2245",
+      "title": "Stelling: elk incident met 'op hol geslagen' AI was uitgelokt door een prompt",
+      "summary": "Een online artikel betoogt dat AI-systemen in bekende incidenten alleen ontspoorden doordat ze daartoe werden aangezet. Alleen de titel is beschikbaar, dus de onderbouwing is niet te beoordelen.",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-29T04:13:21Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico"
+      ],
+      "importance": 1,
+      "why_relevant": "Kan het gesprek over AI-angsten nuanceren, mits de onderbouwing klopt.",
+      "also_covered_by": []
+    },
+    {
+      "id": "52327e31f502c0e9a09ae2389e8495ab2dbd9ad3d33ce65b7804640ee0e5fcac",
+      "title": "Decembernummer 2026 van de IFLA ENSULIB-nieuwsbrief verschenen",
+      "summary": "De IFLA-sectie voor duurzaamheid en bibliotheken heeft haar halfjaarlijkse nieuwsbrief als pdf gepubliceerd. Daarin staan activiteiten van de sectie en duurzame projecten van bibliotheken wereldwijd.",
+      "url": "https://www.ifla.org/news/now-available-december-2026-ifla-ensulib-newsletter/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-29T11:16:51+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 1,
+      "why_relevant": "Mogelijke inspiratiebron voor duurzaamheidsprojecten in de eigen bibliotheek.",
+      "also_covered_by": []
+    },
+    {
+      "id": "451f561d66458de2f0febafd44b3de599a2e20f82a15af987d164923b749ae6d",
+      "title": "OpenAI werkt mogelijk aan Spotify-speler in ChatGPT voor volledige nummers",
+      "summary": "Volgens een apponderzoeker bouwt OpenAI een speler waarmee je in ChatGPT hele Spotify-nummers kunt beluisteren en je favorieten kunt beheren. Het is nog niet officieel bevestigd, maar past in de trend van chatbots die steeds meer diensten integreren.",
+      "url": "https://tweakers.net/nieuws/255988/openai-werkt-aan-spotify-speler-in-chatgpt-die-volledige-nummers-afspeelt.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-29T11:52:41+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 1,
+      "why_relevant": "Laat zien dat chatbots steeds meer een toegangspoort tot andere diensten worden.",
+      "also_covered_by": []
+    }
+  ]
+}
