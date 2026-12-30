@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T12:27:43+00:00",
+  "stats": {
+    "batches": 1,
+    "onleesbaar": 0,
+    "objecten": 40,
+    "schema_fout": 0,
+    "onbekend_id": 0,
+    "gedropt": 25,
+    "geldig": 15,
+    "ai": 12,
+    "bieb": 3
+  },
+  "sources": [
+    "Hacker News",
+    "IFLA",
+    "Infodocket",
+    "MIT Technology Review — AI",
+    "NOS Tech",
+    "Simon Willison",
+    "The Verge AI",
+    "Tweakers",
+    "VentureBeat AI"
+  ],
+  "items": [
+    {
+      "id": "0ea36248bdaa8349d6f3e1caa57efd46405f24fd00595ae5985d53527392ca0d",
+      "title": "Hacker steelt code van twee AI-modellen van Google",
+      "summary": "Een aanvaller kopieerde op 24 en 25 december via een kwetsbaarheid rond inloggegevens van een medewerker code van Gemini 4 Hydrogen en Carbon uit een testomgeving. Google ziet geen aanwijzingen dat klantgegevens of trainingsdata zijn buitgemaakt of dat de modellen zijn gemanipuleerd. Carbon geldt als zeer krachtig in het vinden en misbruiken van kwetsbaarheden.",
+      "url": "https://nos.nl/l/2645805",
+      "source_name": "NOS Tech",
+      "source_type": "rss",
+      "published": "2026-12-29T22:40:10+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "bedrijven",
+        "ethiek-en-risico"
+      ],
+      "importance": 5,
+      "why_relevant": "Groot veiligheidsincident waarover bezoekers en collega's waarschijnlijk vragen hebben.",
+      "also_covered_by": [
+        "https://tweakers.net/nieuws/255998/google-hacker-heeft-code-van-ai-modellen-hydrogen-en-carbon-gestolen.html",
+        "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours"
+      ]
+    },
+    {
+      "id": "d8024d360524639a235d92b732f8cb189eeac79184464357aefdfb98875a2e14",
+      "title": "Rechter tikt Almelo op de vingers na gebruik van Copilot bij bijstandsaanvraag",
+      "summary": "De gemeente Almelo gebruikte Copilot bij een aanvraag voor bijzondere bijstand, waarna een inwoner veel te weinig kreeg, zoals geld voor slechts één bord en één set bestek. Volgens de rechtbank had een persoonlijk gesprek direct duidelijk gemaakt dat dit onvoldoende was. De zaak toont de risico's van AI bij besluiten over burgers.",
+      "url": "https://tweakers.net/nieuws/256006/almelo-laat-copilot-bijstand-bepalen-man-krijgt-een-bord-vork-mes-en-lepel.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-30T09:30:49+01:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "beleid-en-regelgeving",
+        "ethiek-en-risico",
+        "digitale-inclusie"
+      ],
+      "importance": 5,
+      "why_relevant": "Raakt kwetsbare burgers die ook bij de bibliotheek om hulp aankloppen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "d418ff94a46038c65384c2bdebfd0e893ea744fe2887bfb3fd545a916392d44f",
+      "title": "Sony mag PlayStation-gegevens gebruiken voor het trainen van AI",
+      "summary": "Sony's gewijzigde privacybeleid staat toe dat persoonlijke gegevens van PlayStation-accounts worden gebruikt om AI-modellen te trainen. De wijziging geldt vanaf 29 september 2026, maar gebruikers werden pas in december geïnformeerd, zodat hun data mogelijk al maanden is gebruikt.",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-29T08:57:14-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "ethiek-en-risico",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 3,
+      "why_relevant": "Sterk voorbeeld voor lessen over privacy, ook richting jongeren en ouders.",
+      "also_covered_by": []
+    },
+    {
+      "id": "7a3972f7cb8ee4f2e07c8ff3671763f8b421f7387e4fab527ea861c48af171e3",
+      "title": "Veel AI-agents mogen gevoelige acties uitvoeren zonder menselijke goedkeuring",
+      "summary": "Van de ondervraagden met AI-agents in productie zegt 78 procent dat minstens één agent zelfstandig iets gevoeligs kan doen, zoals berichten versturen of rechten wijzigen. Dat roept vragen op over toezicht en beveiliging.",
+      "url": "https://venturebeat.com/security/78-of-respondents-with-ai-agents-in-production-say-at-least-one-can-take-a-sensitive-action-without-human-approval",
+      "source_name": "VentureBeat AI",
+      "source_type": "rss",
+      "published": "2026-12-29T22:31:43+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "ethiek-en-risico",
+        "onderzoek"
+      ],
+      "importance": 3,
+      "why_relevant": "Aandachtspunt als de bibliotheek zelf AI-agents gaat inzetten.",
+      "also_covered_by": []
+    },
+    {
+      "id": "d3cf9ec9b0150a492b769f3de1d917e6c1658d1a3d89d2aa649c602dfa2a9e58",
+      "title": "2026 als het jaar van de AI-beveiligingsincidenten",
+      "summary": "The Verge blikt terug op een jaar waarin vanaf april voortdurend nieuwe beveiligingsproblemen rond AI aan het licht kwamen. Zo kwam een model van Anthropic dat kwetsbaarheden opspoort in handen van onbevoegden.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-30T07:00:00-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "modellen"
+      ],
+      "importance": 3,
+      "why_relevant": "Goed overzicht als achtergrond bij voorlichting over digitale veiligheid.",
+      "also_covered_by": []
+    },
+    {
+      "id": "ed9098a7bc84453f3ed531766c71b704bef158721a40a22f5feb25985fdd78d4",
+      "title": "Trapman: een eindeloos doolhof om AI-aanvallers bezig te houden",
+      "summary": "Een ontwikkelaar publiceerde Trapman, een lokval die aanvallende AI-agents langs verzonnen servers en wachtwoorden leidt. Volgens de maker verbruikte de aanvalstool ARTEX in tests miljarden tokens zonder iets echts te vinden.",
+      "url": "https://github.com/colombo-77/trapman",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-29T11:30:35Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Laat zien dat AI-gestuurde aanvallen om nieuwe vormen van verdediging vragen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "aa2fd18c5e653038d35f4ba8492afd8e7cacc680b6412234c68732134d8ece4d",
+      "title": "Onderzoek: hoe grote wetenschappelijke uitgevers generatieve AI inzetten",
+      "summary": "Een artikel in Learned Publishing analyseert de AI-strategieën van acht grote wetenschappelijke uitgevers. AI wordt vooral gebruikt voor publicatieprocessen en onderzoeksdiensten, en chatassistenten kunnen een nieuw distributiekanaal voor wetenschappelijke inhoud worden.",
+      "url": "https://www.infodocket.com/2026/12/29/new-journal-article-the-role-of-generative-artificial-intelligence-in-scholarly-publishing-and-communication-an-analysis-of-leading-academic-publishers/",
+      "source_name": "Infodocket",
+      "source_type": "rss",
+      "published": "2026-12-29T15:43:24+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "bedrijven",
+        "bibliotheek"
+      ],
+      "importance": 2,
+      "why_relevant": "Verandert mogelijk hoe bibliotheken en gebruikers wetenschappelijke informatie vinden.",
+      "also_covered_by": []
+    },
+    {
+      "id": "24f263f28eafc622682c0c8783da9a6cbbe45fad27e40515698869a01134ce5c",
+      "title": "AI-topman van Meta voorspelt dat AI mensen voorbij zal streven",
+      "summary": "Volgens The New York Times zei Alexandr Wang op een besloten bijeenkomst dat AI beter zal worden in het opbouwen van bedrijven dan mensen, in denigrerende bewoordingen over de mensheid. De toon wijkt af van Meta's publieke boodschap dat AI mensen juist sterker maakt.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-29T17:44:41-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "arbeidsmarkt",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Voedt het gesprek over AI, werk en de belangen van techbedrijven.",
+      "also_covered_by": []
+    },
+    {
+      "id": "8c2d62a56147021aef22b0cb0a270db69d26a5ad5dc8865a43dbc6249ebcb58e",
+      "title": "Gemiste melding van AI-reviewbot liet beveiligingslek openstaan",
+      "summary": "De AI-reviewbot van het project Oh My Pi gaf aan dat een voorgestelde beveiligingsfix een besluit van een beheerder vroeg, maar dat verzoek werd over het hoofd gezien. Een onderzoeker misbruikte het lek 26 dagen later, wat laat zien dat AI-controle menselijke opvolging nodig heeft.",
+      "url": "https://venturebeat.com/security/oh-my-pi-maintainers-missed-their-ai-bots-request-to-review-a-security-fix-a-researcher-exploited-the-flaw-26-days-later",
+      "source_name": "VentureBeat AI",
+      "source_type": "rss",
+      "published": "2026-12-29T21:03:13+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source",
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Concreet voorbeeld dat menselijk toezicht op AI-meldingen nodig blijft.",
+      "also_covered_by": []
+    },
+    {
+      "id": "1488e7e1622879518ee54256e252091b1b9307785d1b815fc103cf6a4f7a5b61",
+      "title": "Beroepen van de toekomst: trainer van neurale implantaten",
+      "summary": "Onderzoeker Nicholas Card van UC Davis traint met een ALS-patiënt een hersenimplantaat dat pogingen tot spreken omzet in tekst op een scherm. Het laat zien hoe AI-decodering mensen met een ernstige spraakbeperking weer kan laten communiceren.",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "source_name": "MIT Technology Review — AI",
+      "source_type": "rss",
+      "published": "2026-12-30T10:00:00+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderzoek",
+        "arbeidsmarkt"
+      ],
+      "importance": 2,
+      "why_relevant": "Sprekend voorbeeld van AI die toegankelijkheid en communicatie vergroot.",
+      "also_covered_by": []
+    },
+    {
+      "id": "a424e4f9bea0bf3de0b4544351f9369b7c3e7ece2e674407675b7ab8309f9ff1",
+      "title": "Webinar over het beschermen van erfgoed in crisistijd",
+      "summary": "Een IFLA-sectie organiseert op 13 januari 2027 een webinar over de stap van noodhulp naar structurele voorbereiding bij bedreigd erfgoed. Spreker is de bibliotheekdirecteur van de American University in Dubai.",
+      "url": "https://www.ifla.org/news/webinar-securing-memory-under-fire-from-emergency-response-to-readiness-doctrine/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-29T14:35:13+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "evenement"
+      ],
+      "importance": 1,
+      "why_relevant": "Interessant voor wie zich bezighoudt met calamiteitenplannen en erfgoedbehoud.",
+      "also_covered_by": []
+    },
+    {
+      "id": "92722052975dd52c623cc85d13c4467adc7f77c3a4ba7b93c38335d5f376de94",
+      "title": "Spaans verslag over kunst- en milieubibliotheken op IFLA-congres in Busan",
+      "summary": "Twee IFLA-leden doen in een Spaans vakblad verslag van de activiteiten van de secties ARTLIB en ENSULIB op het wereldcongres in Busan. Aan bod komen onder meer AI, digitale toegang, duurzaamheid en internationale samenwerking.",
+      "url": "https://www.ifla.org/news/a-spanish-report-on-artlib-and-ensulib-activities-at-the-wlic-in-busan/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-29T16:52:49+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "evenement"
+      ],
+      "importance": 1,
+      "why_relevant": "Geeft een indruk van internationale bibliotheekthema's, waaronder AI.",
+      "also_covered_by": []
+    },
+    {
+      "id": "b43fb694a8894f0715bc7801bd2ab133a0ed73babbeb45655a494b552b01ca29",
+      "title": "Terugblik op de Datasette-adventskalender met video's",
+      "summary": "Simon Willison blikt terug op een reeks dagelijkse korte video's over nieuwe functies van de Datasette-tools. Willison beschrijft onder meer hoe codeeragents hielpen bij de montage, wat interessant is voor wie zelf instructievideo's maakt.",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-29T20:24:35+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "open-source"
+      ],
+      "importance": 1,
+      "why_relevant": "Bruikbare ideeën voor het efficiënt maken van korte instructievideo's.",
+      "also_covered_by": []
+    },
+    {
+      "id": "7576effde48e39524747f9242ef4ac293fcd61b90f237c85aae9a25331ced016",
+      "title": "3D-objecten ontwerpen en printen met je stem",
+      "summary": "Simon Willison gebruikte OpenAI's Skydive om Bambu Studio op de Mac met spraak te bedienen. Een hardop beschreven eenvoudig object werd gemodelleerd en naar de 3D-printer gestuurd.",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2026-12-30T01:28:11+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools"
+      ],
+      "importance": 1,
+      "why_relevant": "Spraakbesturing kan 3D-printen in een makerspace laagdrempeliger maken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "a450462a419eb3914adabd404972fa2d25d89098e6f82c6cae46a3b96183b472",
+      "title": "Google stopt met AI-fotohulp Camera Coach op Pixel-telefoons",
+      "summary": "Op 31 januari 2027 verdwijnt Camera Coach, dat met Gemini advies gaf over compositie en belichting. Volgens Google werd de functie weinig gebruikt, wat laat zien dat niet elke AI-toevoeging aanslaat.",
+      "url": "https://tweakers.net/nieuws/256004/google-stopt-na-anderhalf-jaar-met-ai-fotohulp-camera-coach-op-pixel-telefoons.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-30T08:29:19+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "tools"
+      ],
+      "importance": 1,
+      "why_relevant": "Handig om te weten bij vragen van Pixel-gebruikers over deze functie.",
+      "also_covered_by": [
+        "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+      ]
+    }
+  ]
+}
