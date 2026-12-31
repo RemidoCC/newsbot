@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T12:50:06+00:00",
+  "stats": {
+    "batches": 1,
+    "onleesbaar": 0,
+    "objecten": 33,
+    "schema_fout": 0,
+    "onbekend_id": 0,
+    "gedropt": 18,
+    "geldig": 15,
+    "ai": 10,
+    "bieb": 5
+  },
+  "sources": [
+    "Computable",
+    "Hacker News",
+    "IFLA",
+    "Public Libraries Online",
+    "The Verge AI",
+    "Tweakers"
+  ],
+  "items": [
+    {
+      "id": "db46be93d487f0064e1d0b6494b57e18115652b2d16262fbcb52e98a804cea12",
+      "title": "FBI onderzoekt diefstal van code van Google's Gemini-modellen",
+      "summary": "Aanvallers drongen rond Kerst binnen in een cloudtestomgeving van Google en kopieerden code van Gemini 4 Hydrogen en Carbon; volgens de Financial Times is de FBI erbij betrokken. Onduidelijk is wat er precies is buitgemaakt, en er wordt gespeculeerd dat ook modelgewichten gestolen kunnen zijn.",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-30T09:28:47-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "ethiek-en-risico",
+        "bedrijven"
+      ],
+      "importance": 5,
+      "why_relevant": "Een mogelijk grote inbraak bij een AI-aanbieder waarvan veel mensen diensten gebruiken.",
+      "also_covered_by": [
+        "https://simonwillison.net/2026/Dec/30/helen-toner/"
+      ]
+    },
+    {
+      "id": "89104ee207cb5236cf961c50aba86a0e252a3a259e14677676d240178ad782f5",
+      "title": "Zo vallen aanvallers banken aan met geautomatiseerde AI-tools",
+      "summary": "Het Nationaal Cyber Security Centrum ziet een sterke toename van geautomatiseerde aanvallen op financiële instellingen, waarbij AI-tools op grote schaal klantaccounts aanmaken en beveiligingscontroles omzeilen. Het NCSC verwacht dat binnenkort ook organisaties buiten de financiële sector worden getroffen.",
+      "url": "https://www.computable.nl/2026/12/30/dit-zijn-de-aanvalsmethoden-die-de-banken-teisteren/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-30T18:18:56+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "ethiek-en-risico",
+        "tools"
+      ],
+      "importance": 4,
+      "why_relevant": "Bibliotheken kunnen ook getroffen worden en krijgen vragen over online bankveiligheid.",
+      "also_covered_by": []
+    },
+    {
+      "id": "492ecd6ad18c66f92345dd8adb1c3155c328b28c51cc0bea9b215bc13c38d943",
+      "title": "NSA noemt encryptiestandaarden die door AI kwetsbaar zouden worden",
+      "summary": "De Amerikaanse inlichtingendienst NSA geeft voorbeelden van versleutelingsalgoritmes die door de snelle vooruitgang van AI-modellen risico zouden lopen, weken na een eerdere, vagere waarschuwing. Het advies blijft om sneller over te stappen op postquantumencryptie.",
+      "url": "https://tweakers.net/nieuws/256028/nsa-maakt-bekend-welke-encryptiestandaarden-door-ai-onveilig-zijn.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-31T12:07:47+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "onderzoek"
+      ],
+      "importance": 4,
+      "why_relevant": "Raakt de beveiliging van systemen waarin bibliotheken gegevens van leden bewaren.",
+      "also_covered_by": []
+    },
+    {
+      "id": "990b5c8c6014cb463e463f94be5c8b04e1448cd1ac05c3e89b5b7f9681daa636",
+      "title": "Nvidia financierde een golf AI-bedrijven en laat ze mogelijk in de steek",
+      "summary": "Zogeheten neoclouds, die Nvidia-chips kopen en rekenkracht verhuren aan AI-bedrijven, gaan volgens The Verge een onstuimig 2027 tegemoet. Ze leunen sterk op Nvidia, dat in veel van deze bedrijven investeert en soms ook klant is, wat de sector kwetsbaar maakt.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-30T08:00:00-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Financiële onrust in de AI-sector kan gebruikte diensten en prijzen raken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "7f9c40718ca90d52d58709f2d11fd3639a6e201993ef21d6e4ea3ba9fa735b74",
+      "title": "Snapchat voert voor tieners een daglimiet van 90 minuten in",
+      "summary": "In een schikking met Amerikaanse staten belooft Snapchat een tijdslimiet, nachtelijke beperkingen en meer controle over de algoritmische feed voor tieners. Het bedrijf betaalt 350 miljoen dollar, oplopend tot 500 miljoen als meer staten meedoen, in een zaak over verslavend ontwerp.",
+      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-30T10:23:46-05:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "digitale-geletterdheid"
+      ],
+      "importance": 3,
+      "why_relevant": "Bruikbaar in gesprekken met ouders en jongeren over schermtijd en algoritmes.",
+      "also_covered_by": []
+    },
+    {
+      "id": "3ee57738c8292f8479890ddd45f446a3ad2d61330b3ed6236401518714376faa",
+      "title": "Verder dan de makerspace: 3D-printen als kerndienst van de bibliotheek",
+      "summary": "Public Libraries Online betoogt dat 3D-printers zo gebruiksvriendelijk zijn geworden dat bibliotheken hun aanbod moeten herzien. In plaats van een nieuwigheid kan printen een praktische dienst worden waarmee bezoekers alledaagse problemen oplossen, zoals een kapot onderdeel vervangen.",
+      "url": "https://publiclibrariesonline.org/2026/12/beyond-the-makerspace-making-3d-printing-a-core-library-service/?utm_source=rss&utm_medium=rss&utm_campaign=beyond-the-makerspace-making-3d-printing-a-core-library-service",
+      "source_name": "Public Libraries Online",
+      "source_type": "rss",
+      "published": "2026-12-30T17:08:24+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "tools"
+      ],
+      "importance": 3,
+      "why_relevant": "Aanleiding om het 3D-printaanbod in de eigen bibliotheek te heroverwegen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "c6e810f02b94ead23d86c099d6fef440a0e7de9f73e9beb2fbb22b056df0b3bd",
+      "title": "De grote machtsstrijd van 2026 ging om stroom voor datacenters",
+      "summary": "The Verge blikt terug op de invloed van AI-datacenters op het elektriciteitsnet, met als voorbeeld een Meta-complex in Louisiana waarvoor drie nieuwe gascentrales gepland werden. Omwonenden vreesden hogere energierekeningen en overlast door de bouw.",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-31T07:00:00-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Energieverbruik van AI komt vaak terug in vragen en gesprekken met bezoekers.",
+      "also_covered_by": []
+    },
+    {
+      "id": "df776ae752ff0ccc8ca1fd21c0217eb66d28ff5640c4bbc339f4ff3893c0bd6a",
+      "title": "Californië verbiedt gratis AI-tools die afbeeldingen niet labelen",
+      "summary": "Volgens Reclaim The Net verbiedt Californië gratis AI-diensten die gegenereerde beelden niet van een markering voorzien. Zulke labelplichten moeten AI-beelden herkenbaar maken; de precieze reikwijdte blijkt niet uit de beschikbare informatie.",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-31T08:00:01Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "beleid-en-regelgeving",
+        "tools"
+      ],
+      "importance": 3,
+      "why_relevant": "Herkenbaarheid van AI-beelden is een terugkerend thema bij mediawijsheid.",
+      "also_covered_by": []
+    },
+    {
+      "id": "93d807033d7313f870c08ab654e8a986f04018dbe91bc52351f9260c34b9bc46",
+      "title": "Sri Lankaanse 'academie' leert honderden mensen AI-haatcontent voor Britten maken",
+      "summary": "Volgens de Tamil Guardian leidt een zogeheten academie in Sri Lanka honderden mensen op om met AI gemaakte racistische content in Groot-Brittannië te verspreiden. Het laat zien dat desinformatie met generatieve AI op grote schaal georganiseerd kan worden.",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-31T09:16:33Z",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico",
+        "digitale-geletterdheid"
+      ],
+      "importance": 3,
+      "why_relevant": "Concreet voorbeeld voor lessen mediawijsheid over georganiseerde AI-desinformatie.",
+      "also_covered_by": []
+    },
+    {
+      "id": "c390f2dd9f5cc57fb23b7a36c29694f2b517bce86014d384663406e0ec776569",
+      "title": "NYT: SpaceX-medewerkers trainden Grok stiekem met Claude van Anthropic",
+      "summary": "Medewerkers van SpaceX en Tesla zouden de toegang tot Claude zijn kwijtgeraakt nadat Anthropic ontdekte dat ze er het concurrerende model Grok mee trainden. De gebruiksvoorwaarden van Anthropic verbieden zulk gebruik, wat de spanningen tussen AI-bedrijven over trainingsdata zichtbaar maakt.",
+      "url": "https://tweakers.net/nieuws/256026/nyt-spacex-medewerkers-trainden-grok-stiekem-met-anthropics-claude.html",
+      "source_name": "Tweakers",
+      "source_type": "rss",
+      "published": "2026-12-31T10:35:05+01:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "modellen",
+        "ethiek-en-risico"
+      ],
+      "importance": 3,
+      "why_relevant": "Laat zien hoe fel AI-bedrijven concurreren en hoe voorwaarden worden gehandhaafd.",
+      "also_covered_by": [
+        "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+      ]
+    },
+    {
+      "id": "f5323fd79f54ba3de2ef8a8808e26838a2446b53280a07760b68e9bbb4e955fa",
+      "title": "Kort: datalek bij de Efteling, hack bij salarissoftware en meer",
+      "summary": "Hackers kopieerden namen, adressen en contactgegevens van bezoekers, medewerkers en zakelijke relaties van de Efteling; volgens het park zijn geen wachtwoorden of betaalgegevens gestolen. Het overzicht meldt ook diefstal van salarisgegevens en telt 191 Nederlandse cyberincidenten in 2026 volgens Rootsec.",
+      "url": "https://www.computable.nl/2026/12/30/kort-efteling-getroffen-door-datalek-hack-bij-salarissoftware-code-google-gemini-gestolen-en-meer/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-30T13:23:54+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "ethiek-en-risico",
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Actueel voorbeeld om bezoekers te waarschuwen voor phishing na datalekken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "74467ee4d344684534e708cc67a4f7cd5f0c7ad97e16af2e1e47a4c569c3b600",
+      "title": "Spanje arresteert verdachte van AI-gestuurde cyberaanval op verkeersdienst",
+      "summary": "In Spanje is een man aangehouden die verdacht wordt van een cyberaanval op de nationale verkeersautoriteit waarbij AI zou zijn gebruikt. De zaak past in de zorg dat AI digitale aanvallen op publieke instellingen makkelijker maakt.",
+      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-30T15:42:51Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "ethiek-en-risico"
+      ],
+      "importance": 2,
+      "why_relevant": "Ook publieke organisaties zoals bibliotheken kunnen doelwit zijn van AI-aanvallen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "0e0505faf8fbf27d2ae88ffc2ba3844aecf6f0dadc086880df62b0d554f20285",
+      "title": "Amerikaanse milieudienst EPA houdt online archief voorlopig in de lucht",
+      "summary": "De EPA wilde haar doorzoekbare webarchief op 31 december sluiten, maar houdt het na protest van tientallen organisaties voorlopig open. Het bevat tienduizenden historische documenten over onderzoek en beleid sinds de jaren negentig.",
+      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2026-12-30T17:59:07-05:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 2,
+      "why_relevant": "Raakt aan duurzame toegang tot overheidsinformatie, een kerntaak van bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "4af70ba829ce0eb88c683d25836d7a71515656ef7abea873bcda798863ab01f0",
+      "title": "IFLA-nieuwsbrief over professionele ontwikkeling, december 2026, verschenen",
+      "summary": "De IFLA-sectie voor permanente professionele ontwikkeling (CPDWL) heeft nieuwsbrief nummer 44 uitgebracht. Daarin staat onder meer hoe de Turkse boekenclub Kütüphaneciler Okuyor uitgroeide tot een professionele leergemeenschap, naast updates over coaching, blogs en podcasts.",
+      "url": "https://www.ifla.org/news/ifla-cpdwl-december-2026-44-newsletter-published/",
+      "source_name": "IFLA",
+      "source_type": "rss",
+      "published": "2026-12-31T02:59:36+00:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek"
+      ],
+      "importance": 2,
+      "why_relevant": "Biedt ideeën voor deskundigheidsbevordering en leren met collega's in bibliotheken.",
+      "also_covered_by": []
+    },
+    {
+      "id": "9d36f3a80b2dfea2f4caa01fe98d058b6ad17666b39fa34a9f89877cf8ddb543",
+      "title": "SK Hynix bestelt in een jaar voor 13,4 miljard euro bij ASML",
+      "summary": "De Zuid-Koreaanse geheugenchipmaker SK Hynix bestelt voor ruim 6,5 miljard euro aan DUV-machines bij ASML, bovenop een eerdere EUV-order van 6,9 miljard. De aankopen moeten de productie ondersteunen nu de vraag naar geheugen voor AI groot is en schaarste aanhoudt.",
+      "url": "https://www.computable.nl/2026/12/31/sk-hynix-bestelt-in-een-jaar-voor-134-miljard-bij-asml/",
+      "source_name": "Computable",
+      "source_type": "rss",
+      "published": "2026-12-31T06:00:00+00:00",
+      "channel": "ai",
+      "region": "nl",
+      "topics": [
+        "bedrijven"
+      ],
+      "importance": 2,
+      "why_relevant": "Toont hoe de AI-vraag doorwerkt in de Nederlandse chipindustrie.",
+      "also_covered_by": []
+    }
+  ]
+}
