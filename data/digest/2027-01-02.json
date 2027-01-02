@@ -1,0 +1,207 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T11:52:29+00:00",
+  "stats": {
+    "batches": 1,
+    "onleesbaar": 0,
+    "objecten": 22,
+    "schema_fout": 0,
+    "onbekend_id": 0,
+    "gedropt": 12,
+    "geldig": 10,
+    "ai": 8,
+    "bieb": 2
+  },
+  "sources": [
+    "Ars Technica AI",
+    "Hacker News",
+    "Simon Willison",
+    "TLDR AI",
+    "The Verge AI"
+  ],
+  "items": [
+    {
+      "id": "aafb8bd68d2a675eb3edf592f137fc343c134558f629d40584bd3742f803c375",
+      "title": "LLM's in 2026: het jaar van tools in een lus",
+      "summary": "Simon Willison blikt terug op 2026, met als hoofdlijnen de doorbraak van AI-agents, de ingrijpende verandering van softwareontwikkeling en het verdienmodel dat AI-labs in programmeren vonden. Ook risico's komen aan bod, zoals op hol geslagen agents en een golf van beveiligingslekken. Het is een breed overzicht voor wie de stand van zaken wil begrijpen.",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2027-01-01T23:58:18+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "tools",
+        "bedrijven"
+      ],
+      "importance": 5,
+      "why_relevant": "Compact jaaroverzicht om collega's en bezoekers goed over AI te informeren.",
+      "also_covered_by": []
+    },
+    {
+      "id": "acc028d93b2df848939acef09b78d1e4fa02ffe178ec7fcad9f184b7f829cf28",
+      "title": "Eén woord aanpassen verandert oordeel van AI-detector Pangram van AI naar mens",
+      "summary": "Volgens The Decoder kan het wijzigen van één woord het oordeel van AI-detector Pangram omdraaien van volledig AI naar menselijk. Dat zet vraagtekens bij de betrouwbaarheid van zulke detectoren, bijvoorbeeld in het onderwijs.",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2026-12-31T15:09:57Z",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "tools",
+        "digitale-geletterdheid",
+        "ethiek-en-risico"
+      ],
+      "importance": 4,
+      "why_relevant": "Belangrijk bij mediawijsheidsvragen: AI-detectoren zijn geen sluitend bewijs.",
+      "also_covered_by": []
+    },
+    {
+      "id": "a6bf70dcb215c9b9027ee7ce4da0ea8aaa63e2c6ac5db2f59484a76ac48891f8",
+      "title": "Plaud meldt dat een hacker mogelijk toegang had tot privé-opnames en gesprekken",
+      "summary": "Plaud, maker van populaire AI-voicerecorders, meldt een datalek waarbij een hacker gegevens heeft ingezien. Het gaat mogelijk om opnames, transcripties en samenvattingen, ook van mensen die zelf geen gebruiker zijn. Het bedrijf zegt wereldwijd meer dan 3 miljoen gebruikers te hebben.",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2027-01-01T16:08:31-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "ethiek-en-risico",
+        "tools"
+      ],
+      "importance": 4,
+      "why_relevant": "Concreet voorbeeld van privacyrisico's bij AI-notulisten, ook op het werk.",
+      "also_covered_by": []
+    },
+    {
+      "id": "370867f0ec601c2d3e7729ba043d0f6d3c018a70355242def3e54196def9fab7",
+      "title": "Anthropic zegt onbedoeld chat- en locatiegegevens naar een derde partij te hebben gestuurd",
+      "summary": "Anthropic, de maker van Claude, zegt dat chat- en locatiegegevens onbedoeld bij een externe partij zijn beland. Dat raakt aan de privacy van gebruikers van AI-chatbots. Over de omvang en de gevolgen is op basis van alleen de kop niets te zeggen.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2027-01-01T17:20:37Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven",
+        "ethiek-en-risico"
+      ],
+      "importance": 4,
+      "why_relevant": "Relevant voor privacyadvies aan bezoekers en eigen gebruik van AI-chatbots.",
+      "also_covered_by": []
+    },
+    {
+      "id": "7788eae504e165e67ac4b82d765510b81ae357418944a160876428f42e94eeb1",
+      "title": "Dracula met Bela Lugosi en Frankenstein met Boris Karloff nu in het publieke domein",
+      "summary": "Op 1 januari 2027 zijn in de VS films, boeken, liedjes en kunstwerken uit 1931 en geluidsopnames uit 1926 vrij van auteursrecht geworden, waaronder de filmklassiekers Dracula en Frankenstein. Let op: dit geldt voor de VS; in Nederland en Vlaanderen gelden andere regels.",
+      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2027-01-01T09:00:00-05:00",
+      "channel": "bieb",
+      "region": "int",
+      "topics": [
+        "bibliotheek",
+        "beleid-en-regelgeving"
+      ],
+      "importance": 3,
+      "why_relevant": "Interessant voor programmering en vragen over auteursrecht en hergebruik.",
+      "also_covered_by": []
+    },
+    {
+      "id": "7a6c302c816e6e599aa12a217b2374033c9a724f48517c22b9b82c714eb1c980",
+      "title": "Grok 5 gelanceerd en zorgen over code-uploads door ChatGPT Desktop",
+      "summary": "Nieuwsbrief TLDR AI meldt de komst van Grok 5, een model voor moeilijke technische en wiskundige problemen. Volgens een beveiligingsanalyse stuurt ChatGPT Desktop bovendien lokale codewijzigingen naar OpenAI, ook als analytics en modeltraining uitstaan. Dat laatste is een serieus aandachtspunt voor de privacy.",
+      "url": "https://kill-the-newsletter.com/feeds/35239v3dqdizyh1pgb9o/entries/wp647dlx4a7bsmuoclswzj68qgi7uf6lfmmgguf9.html",
+      "source_name": "TLDR AI",
+      "source_type": "newsletter",
+      "published": "2027-01-01T14:03:47+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "ethiek-en-risico",
+        "bedrijven"
+      ],
+      "importance": 3,
+      "why_relevant": "Privacy-instellingen in AI-apps blijken mogelijk minder te beschermen dan gedacht.",
+      "also_covered_by": []
+    },
+    {
+      "id": "0e36a018a7a9aecaa657cd605e94736cf19cc6e1da03d54dc32f15fabcb57cea",
+      "title": "Vraag op Hacker News: hoe voorkom je afhankelijkheid van één AI-leverancier?",
+      "summary": "Een gebruiker van Hacker News vraagt welke tools en modellen anderen inzetten om niet vast te zitten aan één AI-aanbieder. Als redenen noemt de vraagsteller de snelle marktveranderingen, mogelijke verboden op open modellen en het risico op faillissementen. Het is een discussievraag, geen nieuwsfeit.",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "published": "2027-01-01T14:12:19Z",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "tools",
+        "bedrijven",
+        "open-source"
+      ],
+      "importance": 2,
+      "why_relevant": "Leveranciersafhankelijkheid speelt ook als bibliotheken AI-diensten inkopen.",
+      "also_covered_by": []
+    },
+    {
+      "id": "8b77aa5fb04a71cb707635a80fdc1790cbf11ce0fbd088c324d04f75c5cef7d7",
+      "title": "Geen triviale problemen meer",
+      "summary": "Programmeur Simon Willison merkt op dat het oude onderscheid tussen triviale en niet-triviale programmeerproblemen zijn betekenis verliest. Volgens Willison maken de krachtigste AI-modellen bijna alles bouwbaar, wat iets zegt over hoe snel softwareontwikkeling verandert.",
+      "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "source_name": "Simon Willison",
+      "source_type": "rss",
+      "published": "2027-01-02T09:01:52+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "modellen",
+        "arbeidsmarkt"
+      ],
+      "importance": 2,
+      "why_relevant": "Laat zien hoe AI de drempel om zelf software te maken verlaagt.",
+      "also_covered_by": []
+    },
+    {
+      "id": "7b4eed71bda5f74675fb17e6f44c30fc7ffd2bc40fe49f32fe522f23b569076e",
+      "title": "Google verhoogt prijzen van Pixel 11 met maximaal 350 dollar",
+      "summary": "Google heeft de Pixel 11-telefoons duurder gemaakt, vooral de Pro-modellen. De verhoging past in een bredere golf van prijsstijgingen doordat de vraag vanuit AI de markt voor geheugen en opslag onder druk zet.",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "source_name": "The Verge AI",
+      "source_type": "rss",
+      "published": "2027-01-01T13:03:32-05:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "bedrijven"
+      ],
+      "importance": 1,
+      "why_relevant": "Duurdere hardware door AI kan digitale toegankelijkheid onder druk zetten.",
+      "also_covered_by": []
+    },
+    {
+      "id": "38cf3dadcbeb78202845a486d8fc5ac71c00c05b1873716e87a95784724bc241",
+      "title": "De onbekende programmeursters van de NSA: de Queens of Code",
+      "summary": "In het boek Queens of Code belicht Eileen Buckholtz, zelf dertig jaar computerwetenschapper bij de NSA, vrouwen die daar van de jaren zestig tot tachtig programmeerden. Hun werk bleef door geheimhouding lang onzichtbaar en vult een gat in de computergeschiedenis.",
+      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "source_name": "Ars Technica AI",
+      "source_type": "rss",
+      "published": "2027-01-01T16:21:15+00:00",
+      "channel": "ai",
+      "region": "int",
+      "topics": [
+        "onderzoek"
+      ],
+      "importance": 1,
+      "why_relevant": "Bruikbaar voor collectie of programmering over vrouwen in de techniek.",
+      "also_covered_by": []
+    }
+  ]
+}
